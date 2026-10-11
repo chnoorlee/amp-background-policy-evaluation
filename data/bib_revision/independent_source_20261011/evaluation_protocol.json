@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-10-11T09:28:55.651877+00:00",
+  "status": "frozen_before_new_source_model_predictions",
+  "source_labels_inspected_for_feasibility": true,
+  "entire_study_prospectively_registered": false,
+  "study_id": "Nagarajan2019",
+  "source_doi": "10.3390/data4010027",
+  "candidate_inventory": [
+    "Das2021",
+    "Nagarajan2019",
+    "deepAMP",
+    "LLAMP",
+    "LBD"
+  ],
+  "primary_species_strains": {
+    "Escherichia coli": "K12 MG1655",
+    "Staphylococcus aureus": "MTCC 3160"
+  },
+  "endpoint_type": "MIC",
+  "unit": "ug/mL",
+  "primary_threshold": 32,
+  "secondary_thresholds": [
+    16,
+    64
+  ],
+  "mass_to_molar_conversion": false,
+  "blank_handling": "Nagarajan primary Table2 caption and section2.1 explicitly define blank as >128ug/mL; preserve raw blank plus source-specific bound. No rule applied to other studies.",
+  "source_roster": "all20publishedpeptides pertarget; all600cellsretained;100author-designatedMBC excluded from MICanalysis",
+  "primary_filter": "sequence70_disjoint",
+  "sensitivity_filter": "exact_disjoint",
+  "training_union": "results/bib_revision/background_robustness_20260914/prepared/universe.fasta",
+  "identity": 0.7,
+  "query_coverage": 0.8,
+  "target_coverage": 0.8,
+  "seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051
+  ],
+  "policies": [
+    "original_unmatched",
+    "length_only_matched",
+    "covariate_only_matched",
+    "fully_matched"
+  ],
+  "representations": [
+    "ESM_LR",
+    "descriptors35_LR",
+    "covariates_LR"
+  ],
+  "refitting": false,
+  "hyperparameter_tuning": false,
+  "primary_estimand": "mean of ten paired fully_matched-minus-original_unmatched AP differences on identical labeled endpoint members; not ensembleAP",
+  "secondary_metrics": [
+    "AUROC",
+    "P@10",
+    "P@20",
+    "top-kJaccard",
+    "Spearman"
+  ],
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "unit": "frozenexternal70percentsequencecomponent",
+    "interval_class_gate": 5,
+    "interval_component_gate": 5,
+    "primary_interval": "ESM_LR native32ug/mL",
+    "interpretation": "conditionalonfixedmodelsandselectedsource;descriptivepointwiseintervalsnotmultiplicityadjustedconfirmation"
+  },
+  "screening_budget_rule": "ifk>=nreportselect_all/degeneratedandneverrankingevidence",
+  "design_phase_reporting": "report original0000-0009 and laterfiltered0018-0055 counts and withinphase descriptive contrasts alongside pooledsource; phaseisnotrandomized",
+  "negative_and_null_results": "retain allestimableandundefinedtarget-threshold-filterconditions; nosourcedecisionbasedonmodeldirection",
+  "limitations": [
+    "only20distinctpeptidesbeforeoverlap",
+    "differentdesignphasesselectionconfounding",
+    "historicalpositive10previouslypublishedpotentialdatabaseoverlap",
+    "terminalchemistrynotresolved;sequenceonlyrepresentation",
+    "nativeunitsnotpooledwithmicromolarendpoints"
+  ],
+  "input_sha256": {
+    "Table_S1.csv": "fbf74292485e84ac3f3fe76c345914da99edb1f4a1182e4f43c9f7d783594a41",
+    "data-04-00027.xml": "4e2ef3d590a8f48700a3a5c7ac772e00b8696379e8445fa6665e5be62951e7a6",
+    "nagarajan2019_curated_measurements.csv": "63d5d9d7f61a379cd17e1a68aa7265b8372d90e6f69b6ee36463645b3da64278",
+    "universe.csv": "e4df27adff048730fe648286db69b66284ca6eb6678f7b3f7560870a5fad55a7",
+    "universe.fasta": "9dbad3d637fa91d7eefc943ceb5f39ed7b74a76d242c7c4c525baca09e18a91f"
+  },
+  "pre_scoring_correction": {
+    "utc": "2026-10-11T09:30:33.618683+00:00",
+    "reason": "corrected manuscript shorthand to exact frozen artifact policy names; no predictions generated or inspected"
+  }
+}

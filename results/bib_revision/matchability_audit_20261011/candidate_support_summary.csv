@@ -1,0 +1,4 @@
+group,n,zero_candidates,one_or_more_candidates,zero_candidate_percent,one_or_more_candidate_percent
+common_retained,1769,0,1769,0,100
+sampled_excluded,1231,179,1052,14.541023558082859,85.458976441917144
+not_sampled,127,6,121,4.7244094488188972,95.275590551181097

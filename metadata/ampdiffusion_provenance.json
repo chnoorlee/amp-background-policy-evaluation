@@ -1,0 +1,40 @@
+{
+  "source_article_doi": "10.1016/j.celbio.2025.100183",
+  "measurement_license": "CC-BY-4.0",
+  "attribution": "Torres et al. (2025); full notice in THIRD_PARTY_NOTICES.md",
+  "source_inputs": [
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/measurements.csv",
+      "sha256": "46e5917bc43ab81d778a673bfa973d73c83869d67bea4bb043c1a85eaa1f97d0"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/alignments/cohorts.csv",
+      "sha256": "7fe1b5f08963965fbeeabdb9a55bdb87136ff489eafb301a65eae3300931893f"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/predictions/probabilities.csv",
+      "sha256": "56a28ba82f94add178aeffaeb348a98123bb9ec7bc64e950f778853e19cce676"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/endpoint_metrics.csv",
+      "sha256": "611e6e7a395891070d34928f653470473c81c61087da413b7a9c96da8af628b2"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/construction_summary.csv",
+      "sha256": "edc61a607c09b866c9ca69161dda0ada9eb7a436256a1db4afa0e66fa36bbf3f"
+    },
+    {
+      "path": "data/bib_revision/qmap/README.md",
+      "sha256": "a78ed373bc0fa7e7758c0e8c91239b51e88bcb668c89dc7a807b901fa5129a21"
+    }
+  ],
+  "transformations": [
+    "Select AmpDiffusion2025 observations for Escherichia coli and Staphylococcus aureus only (220 cells,44 peptides,5 strains).",
+    "Preserve native uM concentrations, inequalities, original source IDs and DOI.",
+    "Replace sequence with its ASCII SHA-256; retain only scientific measurement/cohort fields.",
+    "Filter frozen120-model probabilities to those44identities and replace sequence with SHA-256.",
+    "Select expected per-model and mean-paired contrast rows at32uM and sequence70_disjoint filter."
+  ],
+  "historical_source_reconciliation": "484 original Figure2A MIC cells were independently reconciled before this five-strain subset; unsupported challenge rows45/46 excluded.",
+  "replay_scope": "AP/AUROC and mean10pairedcontrasts; no retraining,alignment,confidence-interval or source-image regeneration."
+}

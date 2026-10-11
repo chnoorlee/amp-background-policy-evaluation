@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-11",
+  "source_inputs": [
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/measurements.csv",
+      "sha256": "46e5917bc43ab81d778a673bfa973d73c83869d67bea4bb043c1a85eaa1f97d0",
+      "bytes": 2161749
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/alignments/cohorts.csv",
+      "sha256": "7fe1b5f08963965fbeeabdb9a55bdb87136ff489eafb301a65eae3300931893f",
+      "bytes": 5974
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/predictions/probabilities.csv",
+      "sha256": "56a28ba82f94add178aeffaeb348a98123bb9ec7bc64e950f778853e19cce676",
+      "bytes": 1003730
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/endpoint_membership.csv",
+      "sha256": "807eaf4e63db10bbd08b275247c4035b0b596fa2c256ad2ea7fca380611715df",
+      "bytes": 2806898
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/endpoint_metrics.csv",
+      "sha256": "611e6e7a395891070d34928f653470473c81c61087da413b7a9c96da8af628b2",
+      "bytes": 20140993
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/construction_summary.csv",
+      "sha256": "edc61a607c09b866c9ca69161dda0ada9eb7a436256a1db4afa0e66fa36bbf3f",
+      "bytes": 768471
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/per_construction.csv",
+      "sha256": "18183526da979fcd95129a203964c0b0c329e851f4a94d53b1d8aae236010c69",
+      "bytes": 153038
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/component_deletions.csv",
+      "sha256": "7f50e4e122f31991ecb61fde31ad8a5ea6617ca06f9943186c97b2112560e3a6",
+      "bytes": 150199
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/endpoint_influence.csv",
+      "sha256": "3a73690ca768e05aed4aa77eda027e3b7ac901059cb0dc2da091ea0992c47850",
+      "bytes": 21041
+    }
+  ],
+  "license_evidence": [
+    {
+      "source": "apex",
+      "doi": "10.1038/s41551-024-01201-x",
+      "official_url": "https://www.nature.com/articles/s41551-024-01201-x",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "verification_date": "2026-10-11",
+      "local_evidence_path": "data/bib_revision/external_extension_20260914/raw/apex_article.xml",
+      "local_evidence_sha256": "095d8bec94b500e39cad147568511b4c5097426342316a37010a0911d3a127a7",
+      "evidence_locator": "article/front/article-meta/permissions/license",
+      "verification": "Publisher article XML explicitly permits adaptation and redistribution with attribution; no separate restrictive credit line was identified for the released measurement tables."
+    },
+    {
+      "source": "hydramp",
+      "doi": "10.1038/s41467-023-36994-z",
+      "official_url": "https://www.nature.com/articles/s41467-023-36994-z",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "verification_date": "2026-10-11",
+      "local_evidence_path": "data/bib_revision/external_extension_20260914/raw/hydramp_article.xml",
+      "local_evidence_sha256": "a9f0e232ae428abe2fba01eefa294babbf11d20b3106bf2ba62d39dabe1cea62",
+      "evidence_locator": "article/front/article-meta/permissions/license",
+      "verification": "Publisher article XML explicitly permits adaptation and redistribution with attribution; no separate restrictive credit line was identified for the released measurement tables."
+    }
+  ],
+  "transformations": [
+    "Select E. coli and S. aureus records from AMP-Diffusion, APEX and HydrAMP only.",
+    "Replace canonical sequences with SHA-256 identities; omit raw sequences.",
+    "Retain all source cells and all eligibility/censoring exclusions, including non-numeric and unavailable outcomes.",
+    "Keep native concentration units; no ug/mL-to-uM conversion.",
+    "Restrict frozen alignment cohorts and all 120-model scores to permitted-source sequences.",
+    "Release all 29 primary endpoint aggregate inventory rows, including nine deepAMP rows without adapted record-level data.",
+    "Retain study, assay and strain keys; do not merge rounds or selection panels."
+  ],
+  "scope": {
+    "measurement_rows": 925,
+    "unique_scored_identities": 112,
+    "probability_rows": 13440,
+    "primary_inventory_endpoints": 29,
+    "replay_endpoints": 20,
+    "defined_AP_endpoints": 11
+  }
+}

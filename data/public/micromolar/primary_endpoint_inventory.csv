@@ -1,0 +1,30 @@
+study_id,assay_id,species,strain,n,n_positive,n_negative,n_components,full_mean,undefined_reason,record_level_replay,record_level_license,threshold_uM,filter
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,44,21,23,44,-0.1210338659373434,,True,CC-BY-4.0,32,sequence70_disjoint
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),44,18,26,44,-0.0849859171415712,,True,CC-BY-4.0,32,sequence70_disjoint
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,44,14,30,44,-0.0955235082025588,,True,CC-BY-4.0,32,sequence70_disjoint
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,44,12,32,44,-0.2136162495117992,,True,CC-BY-4.0,32,sequence70_disjoint
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),44,12,32,44,-0.193086918315157,,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,20,16,4,18,0.0350488650442694,,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,24,17,7,21,0.0621981292246271,,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,12,9,3,11,0.1091217732884399,,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,3,3,0,3,,one_class_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,5,5,0,5,,one_class_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,1,1,0,1,,one_class_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,1,0,1,1,,one_class_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,1,0,1,1,,one_class_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,0,0,0,0,,empty_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,0,0,0,0,,empty_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,0,0,0,0,,empty_endpoint,False,CC-BY-NC-ND-4.0; adapted observations omitted,32,sequence70_disjoint
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,0,0,0,0,,empty_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,0,0,0,0,,empty_endpoint,True,CC-BY-4.0,32,sequence70_disjoint
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,18,15,3,3,0.0598250268250268,,True,CC-BY-4.0,32,sequence70_disjoint
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,18,16,2,3,-0.0375557602120102,,True,CC-BY-4.0,32,sequence70_disjoint
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,18,15,3,3,0.0750752896341131,,True,CC-BY-4.0,32,sequence70_disjoint

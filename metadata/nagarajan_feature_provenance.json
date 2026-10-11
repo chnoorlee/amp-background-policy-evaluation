@@ -1,0 +1,39 @@
+{
+  "protocol_sha256": "ed8a46f966774d80181ba802c3b790283dedd048fc591319c0cb9c3c32f3b859",
+  "universe_sha256": "e4df27adff048730fe648286db69b66284ca6eb6678f7b3f7560870a5fad55a7",
+  "features_sha256": "70079381d295b01105956a2a578eead98ed76def5a770fb062392a2c4b23eab7",
+  "feature_extractor_sha256": "a475c2edd17f2b7d62cee9ac9630464e8f2b9ddc36b1782c684b0aba3c092136",
+  "ESM": {
+    "model": "facebook/esm2_t33_650M_UR50D",
+    "revision": "08e4846e537177426273712802403f7ba8261b6c",
+    "weights_sha256": {
+      "model.safetensors": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0"
+    },
+    "inherited_cache_sha256": "0ea934744cc483c8c3040c5c012c0e3ba0e53d55203b52ad7e7210f11c88714c",
+    "pooling": "last_hidden_state_mean_excluding_BOS_EOS_padding",
+    "dtype": "float32",
+    "tf32": false,
+    "device": "cpu",
+    "num_threads": 4,
+    "batch_size": 4,
+    "n_generated": 20,
+    "n_inherited": 0,
+    "cache_use": "verification_only",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.8.0",
+    "source_sha256": "73a6eaa0ab3159c4f8c016328882462d523a977dceb3b076d96cd8d08dc23ad9"
+  },
+  "cache_compatibility_check": {
+    "minimum_cosine": 0.9999999403953552,
+    "maximum_relative_error": 4.710187795353704e-07,
+    "passed": true,
+    "resolved_revision": "08e4846e537177426273712802403f7ba8261b6c",
+    "verification_sample_count": 10
+  },
+  "provenance": {
+    "source_receipt": "data/bib_revision/independent_source_20261011/features/receipt.json",
+    "source_receipt_sha256": "b50241ed9b80f3a475eaa02c447d0b55b258b95871c2590a7d083083572018df",
+    "transformation": "Explicit aggregate allowlist. Historical verification sequences and all per-sequence arrays are omitted. The inherited cache was used only for a numerical compatibility check; all twenty released-source embeddings were generated with the pinned model.",
+    "scope": "This receipt binds the later independent-source extraction, not the historically unrecorded revision that created the inherited training cache."
+  }
+}

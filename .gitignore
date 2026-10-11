@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+replay_output/
+.env
+.env.*
+*.pem
+*.key
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.zip

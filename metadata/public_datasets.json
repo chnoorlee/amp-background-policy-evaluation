@@ -1,0 +1,9 @@
+{
+  "datasets": [
+    "micromolar",
+    "nagarajan",
+    "reuse_control"
+  ],
+  "nagarajan_status": "Complete frozen 120-model scoring and evaluation; pooled and within-design-phase native-unit metric replay enabled.",
+  "reuse_control_status": "Complete sealed 50-model experiment; all five original stage receipts complete; independent saved-metric and stability replay enabled for twenty licensed source endpoints."
+}

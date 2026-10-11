@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "payload_files_scanned": 104,
+  "source_copy_mode": "Explicit code/aggregate/CC0 allowlist; attributed sequence-hashed CC BY micromolar and reuse derivatives",
+  "secret_and_private_path_matches": [],
+  "forbidden_binary_and_largefile_matches": [],
+  "non_CC0_sequence_matches": [],
+  "sequence_bearing_files_allowed_only_for": "Nagarajan2019 CC0 dataset and synthetic source-code fixtures",
+  "validation": {
+    "focused_pytest": "26 passed on final data integration",
+    "clean_python": "3.13.9; -I; no system site packages",
+    "public_replay": "All three datasets passed in clean isolated Python. Micromolar:2400 per-model rows,120 paired means,400 screening rows,870 deletion rows. Nagarajan:4320 per-model rows,216 pooled/phase paired means. Reuse:1000 metrics,100 condition summaries,4500 stability pairs. Maximum absolute error2.220446049250313e-16."
+  },
+  "limitations": [
+    "Regex and field scans are bounded checks, not proof against all possible secrets.",
+    "The packaging agent has not created or pushed a GitHub repository.",
+    "Nine deepAMP primary endpoint inventory rows have no adapted record-level release because of CC BY-NC-ND source terms.",
+    "Public replay recomputes metrics from saved scores; omitted training inputs prevent standalone refitting, alignment, and reuse mapping."
+  ],
+  "total_bytes": 10603156,
+  "largest_file": {
+    "path": "data/public/micromolar/probabilities.csv",
+    "bytes": 1613457
+  }
+}

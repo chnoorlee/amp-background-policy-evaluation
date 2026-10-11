@@ -1,0 +1,985 @@
+{
+  "scope": "Exact-input inventory from local retraining/replay archive; not a complete inventory of all historical project artifacts. No omitted file content is published.",
+  "files": [
+    {
+      "path": "data/apd3_natural_amps.fasta",
+      "bytes": 150144,
+      "sha256": "b2d30bbbe57a383220d5fa68fda5a73728d2345f88585a78aa5f9e9546cd3d66",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/external_extension_20260914/curated_measurements.csv",
+      "bytes": 1894700,
+      "sha256": "77dbca8079b7129badf4aedf0c0bb078db2f78d33c9eae425d496a1a03e09ec3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/external_extension_20260914/curation_audit.json",
+      "bytes": 19257,
+      "sha256": "0700e0e22b8f04c7f7c46d9f3fea577908bd5efa6bb6251e18abd3640315c36e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/external_extension_20260914/curation_manifest.json",
+      "bytes": 28884,
+      "sha256": "a6e327b12bfb684ad8e5c6fe4edb7ae64d011a93dcdf67a4ec53e68d20fd2968",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/external_extension_20260914/source_manifest.json",
+      "bytes": 14510,
+      "sha256": "6036777b707df41c440398ff11a10dae9878a0c29763793da0e3bb33c57efaec",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/qmap/ampdiffusion_assay_panel.csv",
+      "bytes": 166466,
+      "sha256": "694721739814cfbba9c1b549e85db7841d1ab09007e288c7177fc4af562b4d33",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/bib_revision/qmap/qmap_consensus_unique.csv",
+      "bytes": 5795920,
+      "sha256": "ff289e4dbe1a9284b69c56075d21e51c7b7d00cdc22e92a9071f62073e5798bd",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/uniprot_non_amps_curated.fasta",
+      "bytes": 7277680,
+      "sha256": "7a89d4a9954df2bfe47dc2b466e018afb7a71c37fc3be10dd0001cd7f942bde5",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "data/uniprot_non_amps_curated_metadata.json",
+      "bytes": 18003,
+      "sha256": "c0cf68fcdb7deb89c4d1c84bfea616142bed5a2b0f6a9bfe77b26f787d9e360c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/align.json",
+      "bytes": 1373,
+      "sha256": "0a17e6b6a2f985592ff1830bb7507c9d2c9b4c14da4fbeb873b663bdb3e6c0f1",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/alignments/cohorts.csv",
+      "bytes": 5974,
+      "sha256": "7fe1b5f08963965fbeeabdb9a55bdb87136ff489eafb301a65eae3300931893f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/analysis/endpoint_membership.csv",
+      "bytes": 2806898,
+      "sha256": "807eaf4e63db10bbd08b275247c4035b0b596fa2c256ad2ea7fca380611715df",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/analysis/endpoint_metrics.csv",
+      "bytes": 3337183,
+      "sha256": "2ae6e4b51aab63700e37b1bf006c6b0038186274f926bd13d081d868dddecdd2",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/analysis/paired_component_contrasts.csv",
+      "bytes": 1152983,
+      "sha256": "64701984b710a2c3625a19db6b43a4e132599196a086c46906bb6789ae26262b",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/evaluate.json",
+      "bytes": 933,
+      "sha256": "214e14db5d83dad21dc04c30f7f51e9a423568df767476caa8b6fa26ccd06a9d",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/predict.json",
+      "bytes": 579,
+      "sha256": "97c2450821a2cda75c7f05bd5fabbd05674aee6a21ae0817769166e8e87e3e3a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/predictions/probabilities.csv",
+      "bytes": 180947,
+      "sha256": "f84ce377823ef376814ad76b429edeeade1dae42d7722ee02fc3a9a99e2134a7",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepare.json",
+      "bytes": 4637,
+      "sha256": "529f71271c18b4642256c0485abc8187fb2047e7dcd60d3c47d3a469a719146b",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/embedding_cache_verification.json",
+      "bytes": 1435,
+      "sha256": "a0999fcba16a77887bf42298cd3109384ffb5c8a8f8ae7cb4de086faccaa67e3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/embedding_plan.json",
+      "bytes": 210,
+      "sha256": "c70cffb23e9c4d4f1853ffb7867db8e6ef2229687a23cda49759971ff4bf4373",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/feature_manifest.json",
+      "bytes": 2622,
+      "sha256": "55c2b3908578c6ca805798c2a48198ac5ed86785ffd98c86372be2028a3dab7c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/features.npz",
+      "bytes": 556034,
+      "sha256": "e057088f51f48cf3b9349d06b1aff2f05190a5eb6c9446c8f9e8f7c28674a121",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/measurements.csv",
+      "bytes": 2161749,
+      "sha256": "46e5917bc43ab81d778a673bfa973d73c83869d67bea4bb043c1a85eaa1f97d0",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/universe.csv",
+      "bytes": 3117,
+      "sha256": "f04ce77949b0ea7d7fc7fc2ff4278e832eef7464d0decbb0422c76c8ba603d7e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/prepared/universe.fasta",
+      "bytes": 3319,
+      "sha256": "162e5a04709569151aef3924a51130711ce4bab5d9f14cd79567ad1abcb6b33a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/assay_transfer_20260914/provenance.json",
+      "bytes": 21222,
+      "sha256": "a8e1916337f0498af7e9f3daa4ce6a5310afefa5d36d07693480a1ddfb36eac0",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/align.json",
+      "bytes": 970,
+      "sha256": "bf59cdbe22cf33ec20440e017873006e1dc0772a9de4917b63441cdce753fa08",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/alignments/cohorts.csv",
+      "bytes": 5974,
+      "sha256": "7fe1b5f08963965fbeeabdb9a55bdb87136ff489eafb301a65eae3300931893f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/construction_summary.csv",
+      "bytes": 768471,
+      "sha256": "edc61a607c09b866c9ca69161dda0ada9eb7a436256a1db4afa0e66fa36bbf3f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/endpoint_membership.csv",
+      "bytes": 2806898,
+      "sha256": "807eaf4e63db10bbd08b275247c4035b0b596fa2c256ad2ea7fca380611715df",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/endpoint_metrics.csv",
+      "bytes": 20140993,
+      "sha256": "611e6e7a395891070d34928f653470473c81c61087da413b7a9c96da8af628b2",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/analysis/individual_contrasts.csv",
+      "bytes": 6718954,
+      "sha256": "4723b4185b3fa5cf3099e6b482aada16056ee117adf816cf36642e5c47017be6",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/evaluate.json",
+      "bytes": 1647,
+      "sha256": "f32354082d0901dcc1072abe1981f5e82884a1d3ca8a3eebe617f77e3af5453c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/predict.json",
+      "bytes": 583,
+      "sha256": "b2151d9379d6e3a90ddc40ce954c580196597d3e9f5088c90238cbe747cf65a5",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/predictions/probabilities.csv",
+      "bytes": 1003730,
+      "sha256": "56a28ba82f94add178aeffaeb348a98123bb9ec7bc64e950f778853e19cce676",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/prepare.json",
+      "bytes": 395,
+      "sha256": "fed1eb158dfc5e1f3ddfbd5ce950d3d2fd53b05400014c0d1cc43740f0e16489",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_assay_transfer_20260914/provenance.json",
+      "bytes": 119970,
+      "sha256": "0227492c9206992e3c8cea7b121d4ce06b1d852c63faafc62358b0ddd67e5218",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/embedding_cache_verification.json",
+      "bytes": 1435,
+      "sha256": "a0999fcba16a77887bf42298cd3109384ffb5c8a8f8ae7cb4de086faccaa67e3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/embedding_metadata.json",
+      "bytes": 2187,
+      "sha256": "a9b08eea15e85e4c300d845b29c67034b25327effcd7d356dae965b861416d7f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/embedding_plan.json",
+      "bytes": 218,
+      "sha256": "e21670be03a2efc3724f0e3dc8da8f5298db0f3bc61f9ce7380e49302485725a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/features.npz",
+      "bytes": 130999574,
+      "sha256": "39df21c076ebab62095022819f1dbedcd359b263f5b9ceca434e1bf11ebe8b11",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/features_receipt.json",
+      "bytes": 552,
+      "sha256": "908e2dabb5db3aae22bb6f35b88816ddbf7cfbdeb6eb185b73cd00e7f1cc5b72",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1042/fully_matched/ESM_LR/result.json",
+      "bytes": 1247,
+      "sha256": "6e8ede7500de884ee3eff5f57e5aabd80c671ccb239dc365a04f79f3df63f5d4",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1042/original_unmatched/ESM_LR/result.json",
+      "bytes": 1251,
+      "sha256": "45c5fd1b821c3a71199c789ad4125febdeba66a05537a9847f994aec5201e5e6",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1043/fully_matched/ESM_LR/result.json",
+      "bytes": 1245,
+      "sha256": "a86b5d8df599c573a5f3970b203bf3099ea2676b254534345764d879274fa4d8",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1043/original_unmatched/ESM_LR/result.json",
+      "bytes": 1254,
+      "sha256": "bfe4d5f26389e40731bacd35863ed7a9ad8fc0527b45c3a38f3f2855b125a14f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1044/fully_matched/ESM_LR/result.json",
+      "bytes": 1246,
+      "sha256": "8a1973a7c79c98be73f278900c0bdc1984456fc28beaced16de135ab7a65f67e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1044/original_unmatched/ESM_LR/result.json",
+      "bytes": 1250,
+      "sha256": "53d85c545c783cba02fe69402f98bde9137a81172778be5dc6f25279e458bf9e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1045/fully_matched/ESM_LR/result.json",
+      "bytes": 1246,
+      "sha256": "9bddadb63174837a94aa712aa72c39de753ddc25dd7e9e0ca3ebf32afa395419",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1045/original_unmatched/ESM_LR/result.json",
+      "bytes": 1253,
+      "sha256": "f7b3eb2fb3d3de3e73f1a5530f68c86a74ed4a804a6725ad2b2823b790abaadf",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1046/fully_matched/ESM_LR/result.json",
+      "bytes": 1247,
+      "sha256": "f3cf317e2878afa75ba1f41f52ae25729a1a55b21e4e37e886251b69e3d34fc3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1046/original_unmatched/ESM_LR/result.json",
+      "bytes": 1253,
+      "sha256": "5035f5d4b91a572617ca3537dda33d362f400eda7448690c0141b0250747684f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1047/fully_matched/ESM_LR/result.json",
+      "bytes": 1247,
+      "sha256": "dd7eb928611268537da4310d8ec394159103655a64d512eb2d10e3c748e1f3b6",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1047/original_unmatched/ESM_LR/result.json",
+      "bytes": 1254,
+      "sha256": "65d8b0fe7b884cbeefc28f459f968b33111aef22ad5c3fe9c5406b729a6ea813",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1048/fully_matched/ESM_LR/result.json",
+      "bytes": 1249,
+      "sha256": "9ca81fee973959b833f234e433c68d7f91734985a4b9703890f13d288f5660ef",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1048/original_unmatched/ESM_LR/result.json",
+      "bytes": 1250,
+      "sha256": "73c4b51fb2a80b6ca14b2b09ef15883db8ed4826a3696c7d8c750f2bee61cf3c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1049/fully_matched/ESM_LR/result.json",
+      "bytes": 1248,
+      "sha256": "e332d73a3535e2ff0b15276f62047485a0274e88150cc5658f7bf5c294220df7",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1049/original_unmatched/ESM_LR/result.json",
+      "bytes": 1251,
+      "sha256": "4d92a5f887fdb5b45d39eec9e98510d4944e1f9e013f607e6d3271ac0df7671e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1050/fully_matched/ESM_LR/result.json",
+      "bytes": 1246,
+      "sha256": "57d550510ac0695e31c86e28fe7c985d5694db3e9aa2485e118b43ef52a48c84",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1050/original_unmatched/ESM_LR/result.json",
+      "bytes": 1254,
+      "sha256": "d5794f177f41fa99131ecce8a6d0ba843ff5338949712fd9f9a0105bd406fc6a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1051/fully_matched/ESM_LR/result.json",
+      "bytes": 1246,
+      "sha256": "10b76220d3c07e0581e95ec0a978ac0f579eeb649f9650bb65607a67d68db0b7",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/models/1051/original_unmatched/ESM_LR/result.json",
+      "bytes": 1255,
+      "sha256": "a4c35c1721ad7b6020c7f1946b63adbf90e7340312bd3f4ab6f904412976f7ff",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/protocol.json",
+      "bytes": 6038,
+      "sha256": "cbc1e94fcedd3cf50abeec18cacad54726e3208a99175d0f6c79661b77bd8d41",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_esm_20260914_run2/training_completion.json",
+      "bytes": 15472,
+      "sha256": "40af2efed5bced8747af3259a3aae6d6f9d18db71f86a56eb06cd7bfa9e2ae2e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1042/fully_matched.csv",
+      "bytes": 317395,
+      "sha256": "f0f003fc39e6204d6e7a574a8a353607b913523a123c49daa5376b4eec50b9b6",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1042/original_unmatched.csv",
+      "bytes": 381172,
+      "sha256": "f2a4ffce06fc1cf9dd55c5021cf56cf25d2b937bbc72b3571d227efd62e5313f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1043/fully_matched.csv",
+      "bytes": 317375,
+      "sha256": "786b80ced2f82d077f81b26b92c6ad9d03bf0d6d22b0cfccf2ebb221692b4f77",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1043/original_unmatched.csv",
+      "bytes": 380026,
+      "sha256": "b5998d2e86689165f12100940374350b04f8ca87e5a79baa40a9e361b02a7a9b",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1044/fully_matched.csv",
+      "bytes": 317339,
+      "sha256": "6924d207c1f37883460d0c1e5177c0d9cee6bf52ed3f4ead40ada4082c323443",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1044/original_unmatched.csv",
+      "bytes": 381110,
+      "sha256": "b3af7ead05f039e91fed66a9db313baa801b76594ee140ba801bb22785ec9b67",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1045/fully_matched.csv",
+      "bytes": 317171,
+      "sha256": "5e600c829a49c3840f36e3afb6f493f570b9005cd5dea2cc0e17ceef0af53904",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1045/original_unmatched.csv",
+      "bytes": 381510,
+      "sha256": "def8f07bd6fdda9b155ee2c3655ea4ee49ea2e7d0a03f30477f6271c128e88ad",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1046/fully_matched.csv",
+      "bytes": 317288,
+      "sha256": "9ead7cc47df1be033a8e5cbbbd5f18b0df74dfd0da8d2fd9c60e4a4bf831b6b3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1046/original_unmatched.csv",
+      "bytes": 380376,
+      "sha256": "2bbd29adb511bccb2e6723ec19a9dca949f252c7e7f5685aecdad75bd7d59f64",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1047/fully_matched.csv",
+      "bytes": 317175,
+      "sha256": "f7879a5ba8dae0f7c6c411ca867843956bed8adfbf8c14a32b7905185b0bb23c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1047/original_unmatched.csv",
+      "bytes": 382192,
+      "sha256": "5741d5bc1f998a800d5bb1ec9aa638e8ad13be5f005527edd9e8285825b07fa9",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1048/fully_matched.csv",
+      "bytes": 317260,
+      "sha256": "99b57c97b880326b1e573d8d503d2018217efca02f5186966693cede7d569604",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1048/original_unmatched.csv",
+      "bytes": 380148,
+      "sha256": "643cc51682b823d757fce3ea0300e09ae1a875b0860439f755cad1192c63c684",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1049/fully_matched.csv",
+      "bytes": 317399,
+      "sha256": "99f7a711bf112c6b814f4b4f60167f1c63df6aff771b7a07bed4691d9bd91fc9",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1049/original_unmatched.csv",
+      "bytes": 381178,
+      "sha256": "e8f0f8bf64768e2f2d65940dee60b90f51f194fa1628bf471f8f07be445a8e4e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1050/fully_matched.csv",
+      "bytes": 317239,
+      "sha256": "18f2645fc898f8087fc8f64b15801e6162566e1b3bc3149dff8d939db1a772c9",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1050/original_unmatched.csv",
+      "bytes": 381194,
+      "sha256": "e7950b3035e52739ce7bbd479b712135e8669fce20e6f7042cdeb8240cb0a207",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1051/fully_matched.csv",
+      "bytes": 317365,
+      "sha256": "56c1f0d54fa7df6cfaa462db71625e667a3cf123f4872d200e0860438d13a01d",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/cohorts/1051/original_unmatched.csv",
+      "bytes": 381710,
+      "sha256": "e187976883d9ed902e7858502d89276cbc01933cae3ff129fc3eddd2256a25ca",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/prepared/universe.csv",
+      "bytes": 2067415,
+      "sha256": "51a2bc1fb69743544827180e9cfdd118d9ec0bf5cdde04be6e38599faf70e661",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1042/fully_matched.csv",
+      "bytes": 56772,
+      "sha256": "873cf3479c87efa0e8cc13d984f94e378a55fa651ceb2317eb675deb64aba6bd",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1042/original_unmatched.csv",
+      "bytes": 56740,
+      "sha256": "9d37de855e32dc6118d6dd90797e506927f3c21fe800a0dc01f6aa020b97ea84",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1043/fully_matched.csv",
+      "bytes": 56741,
+      "sha256": "75d41a7f7d1cd0bba8f6be0bf633c30f1be6ad8f686aba027a0541ba8a01a406",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1043/original_unmatched.csv",
+      "bytes": 56793,
+      "sha256": "b29a51b4f72146b9fe0e04727f445d31e095adff896cd265888d9a41322cd23d",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1044/fully_matched.csv",
+      "bytes": 56753,
+      "sha256": "c965af58b23ae2eb4ccae854691294e17cddfcc4b84c7ede936be3295a4359e2",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1044/original_unmatched.csv",
+      "bytes": 56759,
+      "sha256": "3ebf12e0a59928aa2a9ba0855e703ac94155a87cadc844838d2b0f7850dde92a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1045/fully_matched.csv",
+      "bytes": 56754,
+      "sha256": "3fd683c4944abda45a0071b9b372bb41e44eb59cab2be5a9080f4fe13ea71343",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1045/original_unmatched.csv",
+      "bytes": 56757,
+      "sha256": "a22ea3df2d2d44be9e8418c2cd975246fb79e3fff838b5e43595c656a2521939",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1046/fully_matched.csv",
+      "bytes": 56742,
+      "sha256": "fdd932918188caeb9d4f57beda551480669e95e23d88afd242f0fbfa977e10e8",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1046/original_unmatched.csv",
+      "bytes": 56748,
+      "sha256": "4dc044a03b62c1ebd9ae3da327e6cae50911900934b31eae41806d86cbfab36b",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1047/fully_matched.csv",
+      "bytes": 56739,
+      "sha256": "740c43f4f102fea60774194e0a82f7e2047f53d03f62ab46fbe8cb11873e787c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1047/original_unmatched.csv",
+      "bytes": 56730,
+      "sha256": "ffede85a6241ce33df1855dcbbd0becf83b21bb5d453faef6f1de89ca7e24b06",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1048/fully_matched.csv",
+      "bytes": 56750,
+      "sha256": "349e86f6f4e0e15ef93c4e78291645bbb297805c03435fb1c557aea60482f127",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1048/original_unmatched.csv",
+      "bytes": 56775,
+      "sha256": "62439d8ebfdd9adba0567205495ea3903e91ae1b3a0c178f4d4e66d35f220028",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1049/fully_matched.csv",
+      "bytes": 56744,
+      "sha256": "bd0a3003d3ba98062ff2936c51f358f1c66f7110715f265bc1cb0afc08dc1598",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1049/original_unmatched.csv",
+      "bytes": 56739,
+      "sha256": "bfa290fe433b4f78a2297c98c4abde633ab6cee16bd8a26b3ee4b0393039c23c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1050/fully_matched.csv",
+      "bytes": 56742,
+      "sha256": "f85cc00e4c30714f7576429df2e95ae42a1646c37c9305695072a254244e7054",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1050/original_unmatched.csv",
+      "bytes": 56771,
+      "sha256": "adacfa7a112cc7adf05d7610ae5662b8d94c91e1c3e8a31ec75eaedb8ba3fdd3",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1051/fully_matched.csv",
+      "bytes": 56754,
+      "sha256": "516e45ccec5c75dbc3ac1316213f771b3d60c8705f3e5f44d39b1cb30e94b641",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/1051/original_unmatched.csv",
+      "bytes": 56742,
+      "sha256": "8b50d47857cfaf8b9a99788cbb26701727551abf6b25cbc0f462e68dbe4ba517",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/background_robustness_20260914/splits/common.csv",
+      "bytes": 439252,
+      "sha256": "565966e8be96e05bb7142c4321be7a8a3d6512b410a3a0beee949cf62761eb96",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/cohort_membership.csv",
+      "bytes": 477557,
+      "sha256": "38cfc9e59f5063843e2b8d65f859b4e4ee466f2f7b53ffab82b25c2b0c8dc999",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/completion.json",
+      "bytes": 121,
+      "sha256": "5de20096e50ea257e5546eda75fd87cb72162cb1daa63898a40d135ed80c64aa",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/endpoint_metrics.csv",
+      "bytes": 452271,
+      "sha256": "4aedbb59ec5f45d3f57ca817fc9cbfe220d75730a42e5898bf23264443409956",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/manifest.json",
+      "bytes": 1835,
+      "sha256": "f988181ffa408dcfbe33aaf34d898f7c5f674c58d4cae3d2e9ab1be4282d3a37",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/paired_bootstrap.csv",
+      "bytes": 10637,
+      "sha256": "a682e6d0ff32e5b394c492f5f3094aa327a6c78a83df0a1ea0800eb02c15d357",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/external/runs/edf5011484ac5a9b/probabilities.csv",
+      "bytes": 15304455,
+      "sha256": "ab5fc6e5108268ce07bd8b87e2d2e3aadb6a713b8deed793a1106c44f4980dae",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/apd3_matchability_membership.csv",
+      "bytes": 420731,
+      "sha256": "0e161e256c35aec973eaca8785110009255c6ff198248b1af2039953257f9a6e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/manifest.json",
+      "bytes": 4046,
+      "sha256": "22af795d51d37b99227f9fb438f9a27dfb775a5f06d46ad81bd279545734dec2",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/verification.json",
+      "bytes": 464,
+      "sha256": "97b69ecd7f6f575a8beb50c4fc50f4d9b2dda58819ed6b2561bc72b4b71f3f2c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/aggregate_metrics.csv",
+      "bytes": 20478,
+      "sha256": "3725cee76bffd0f4177b6deb0ffd4b8086ad82c8a2812e2e03078c9a6c59bd53",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/fold_metrics.csv",
+      "bytes": 200993,
+      "sha256": "f9180241ba88282efaa35058863f606330d85fce568aba4788b7ec502786000c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/manifest.json",
+      "bytes": 1398,
+      "sha256": "b206b143318f4725db52281dc7f246d0dec365be2fc54cd476b3d6464e5b2673",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/oof_predictions.csv",
+      "bytes": 78254552,
+      "sha256": "4f51837709252b2dcdacbffe6d380bc6027adec4bd2a3e07cdfe52126b42263d",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/preflight.json",
+      "bytes": 21176,
+      "sha256": "9e5be19a33e834205119bb618e8b2da5b56032aeb924fd60a35e942d40aa9ef6",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/runs/3f8be24a7267496e/seed_metrics.csv",
+      "bytes": 35570,
+      "sha256": "3283224ee2e3a5d5713d6f78f6927c63e09998fcb9773c773d7850d5c42d48c5",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/candidate_pairwise_jaccard.csv",
+      "bytes": 396930,
+      "sha256": "33ec2b34151b67af80e1bcf4dd0b8735406084da7d5ef9d511d09c277857fed5",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/candidate_selections.csv",
+      "bytes": 876047,
+      "sha256": "0a38800c99e359ac5ae08c83bbe6714f7b2ea8ac2e472c860307ed707be10159",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/manifest.json",
+      "bytes": 2564,
+      "sha256": "a45bd221d6028cb333afb1d67c393092093745805dcc2acf176d748653bccb20",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/per_construction.csv",
+      "bytes": 153038,
+      "sha256": "18183526da979fcd95129a203964c0b0c329e851f4a94d53b1d8aae236010c69",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/rank_pairwise_spearman.csv",
+      "bytes": 191388,
+      "sha256": "39de00ce8237d6eef559e45342b9e88cc98415f476320531e299795fa7e4e282",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/verification.json",
+      "bytes": 1683,
+      "sha256": "6bb323c18ed51d26830dc0316b26e986994369cd024812a85f2772241917fa5a",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/aggregate_metrics.csv",
+      "bytes": 6631,
+      "sha256": "8f967174ea704b4511bc718aaa5fabe4172d6c63eb08086f95abe942163a6976",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/completion.json",
+      "bytes": 105888,
+      "sha256": "4fe4edfd549e3a60a15a68de2df27b716dfe083dbd47e80b43ee7c4c2ed2eaf5",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/components.csv",
+      "bytes": 955680,
+      "sha256": "e70b8ae17976c663efad70f3c15539ff38707f5746f5d8cfd53ce68aa85460f9",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/fold_metrics.csv",
+      "bytes": 60427,
+      "sha256": "4e45a22207ffd5f2a133ac41c9a90c1e2a932301c1fce92243011b58c9965d7e",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/manifest.json",
+      "bytes": 2581,
+      "sha256": "8360acea6dd684cea5a063937f2acc9a645529c5e75b072dd38b536d79c0be7f",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/oof_predictions.csv",
+      "bytes": 16304608,
+      "sha256": "c5a816d985dfe870a119766196f390709da7dd78f5b7fd4e30a2420f6027f575",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/pair_contrasts.csv",
+      "bytes": 3186,
+      "sha256": "05cfd68cff6335fb1d824397879ba116b08f0d1c147576d17f8588ba68c7c865",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/preflight.json",
+      "bytes": 190847,
+      "sha256": "17fbfbf63d20d4d27da612ab99948410cecc8a44e88bd0e5b2e3353974b86a18",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/bib_revision/sensitivity/runs/ace7b4a4a4ce34b0/seed_metrics.csv",
+      "bytes": 17166,
+      "sha256": "dd4603bd9233f6755be58c9654a312f860769367705882504d8e48332f24a0cd",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/reproducibility/covariate_only_matched_pairs.csv",
+      "bytes": 638079,
+      "sha256": "cf9fb210d164b0d11999fd356297427e2356fe029244bd1e16e806fd471adc7c",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/reproducibility/fully_matched_pairs.csv",
+      "bytes": 545823,
+      "sha256": "987a45e20e0e18d9ea22046fec8be1e325fa96751b7ef5cb4f3e4ded97a2529b",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/reproducibility/length_only_matched_pairs.csv",
+      "bytes": 523243,
+      "sha256": "33c1f6e270e13220c262754720d03422b7d09a77084704d7559ace03c6aba77d",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    },
+    {
+      "path": "results/reproducibility/original_unmatched_pairs.csv",
+      "bytes": 616643,
+      "sha256": "43a3f4893721b93ad9feb40f71c9d8cd1b2b9e79b37da2df61d40bd86094ddfd",
+      "status": "not_distributed",
+      "reason": "restricted_or_unverified_upstream_rights_or_nonpublic_training_derivative; reacquire_under_source_terms"
+    }
+  ]
+}

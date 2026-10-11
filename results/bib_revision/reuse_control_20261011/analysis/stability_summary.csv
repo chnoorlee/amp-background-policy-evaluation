@@ -1,0 +1,146 @@
+study_id,assay_id,species,strain,condition,n,mean_Spearman,mean_Jaccard_10,mean_Jaccard_20
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,fully_matched,44,0.9733208049487118,0.8047138047138047,0.9122655122655122
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,original_unmatched,44,0.897370605277582,0.6423206423206423,0.7655126837735534
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,reuse_random_21011,44,0.9537577323623835,0.7448329448329449,0.8887843235669323
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,reuse_random_21012,44,0.9283251115809255,0.7197025197025196,0.7957253696384132
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,reuse_random_21013,44,0.886505363714666,0.6024568024568024,0.7639718091892006
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),fully_matched,44,0.9733208049487118,0.8047138047138047,0.9122655122655122
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),original_unmatched,44,0.897370605277582,0.6423206423206423,0.7655126837735534
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),reuse_random_21011,44,0.9537577323623835,0.7448329448329449,0.8887843235669323
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),reuse_random_21012,44,0.9283251115809255,0.7197025197025196,0.7957253696384132
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),reuse_random_21013,44,0.886505363714666,0.6024568024568024,0.7639718091892006
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,fully_matched,44,0.9733208049487118,0.8047138047138047,0.9122655122655122
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,original_unmatched,44,0.897370605277582,0.6423206423206423,0.7655126837735534
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21011,44,0.9537577323623835,0.7448329448329449,0.8887843235669323
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21012,44,0.9283251115809255,0.7197025197025196,0.7957253696384132
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21013,44,0.886505363714666,0.6024568024568024,0.7639718091892006
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,fully_matched,44,0.9733208049487118,0.8047138047138047,0.9122655122655122
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,original_unmatched,44,0.897370605277582,0.6423206423206423,0.7655126837735534
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21011,44,0.9537577323623835,0.7448329448329449,0.8887843235669323
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21012,44,0.9283251115809255,0.7197025197025196,0.7957253696384132
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21013,44,0.886505363714666,0.6024568024568024,0.7639718091892006
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),fully_matched,44,0.9733208049487118,0.8047138047138047,0.9122655122655122
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),original_unmatched,44,0.897370605277582,0.6423206423206423,0.7655126837735534
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),reuse_random_21011,44,0.9537577323623835,0.7448329448329449,0.8887843235669323
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),reuse_random_21012,44,0.9283251115809255,0.7197025197025196,0.7957253696384132
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),reuse_random_21013,44,0.886505363714666,0.6024568024568024,0.7639718091892006
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,fully_matched,20,0.9753049289891395,0.9030303030303031,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,original_unmatched,20,0.9284878863826231,0.7984977984977984,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21011,20,0.9525480367585629,0.8195286195286197,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21012,20,0.940985797827903,0.7793317793317794,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21013,20,0.9189640768588135,0.7552447552447552,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,fully_matched,24,0.9666280193236715,0.8303030303030303,0.9322751322751321
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,original_unmatched,24,0.9004057971014491,0.6590890590890591,0.928042328042328
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21011,24,0.9322898550724636,0.8303030303030303,0.9201539201539202
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21012,24,0.9333719806763284,0.8161616161616162,0.9164983164983165
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21013,24,0.9180289855072462,0.7268065268065268,0.8982202982202983
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,fully_matched,12,0.9571095571095571,0.8666666666666667,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,original_unmatched,12,0.8643356643356644,1.0,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21011,12,0.8829836829836831,0.8835016835016835,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21012,12,0.8363636363636364,0.9353535353535354,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21013,12,0.8247086247086247,1.0,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,fully_matched,3,1.0,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,original_unmatched,3,0.8222222222222222,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21011,3,0.8222222222222222,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21012,3,0.7222222222222222,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21013,3,0.7666666666666667,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,fully_matched,5,0.9444444444444443,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,original_unmatched,5,0.8155555555555555,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21011,5,0.8022222222222221,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21012,5,0.8599999999999999,,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21013,5,0.7,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,fully_matched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,original_unmatched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21011,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21012,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,reuse_random_21013,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,fully_matched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,original_unmatched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21011,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21012,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,reuse_random_21013,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,fully_matched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,original_unmatched,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21011,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21012,1,,,
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,reuse_random_21013,1,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,fully_matched,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,original_unmatched,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21011,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21012,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,reuse_random_21013,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,fully_matched,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,original_unmatched,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21011,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21012,0,,,
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,reuse_random_21013,0,,,
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,fully_matched,0,,,
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,original_unmatched,0,,,
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21011,0,,,
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21012,0,,,
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21013,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,fully_matched,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,original_unmatched,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21011,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21012,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21013,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,fully_matched,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,original_unmatched,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21011,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21012,0,,,
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21013,0,,,
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,fully_matched,0,,,
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,original_unmatched,0,,,
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21011,0,,,
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21012,0,,,
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21013,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,fully_matched,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,original_unmatched,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21011,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21012,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21013,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,fully_matched,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,original_unmatched,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21011,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21012,0,,,
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21013,0,,,
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,fully_matched,0,,,
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,original_unmatched,0,,,
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21011,0,,,
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21012,0,,,
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,reuse_random_21013,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,fully_matched,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,original_unmatched,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21011,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21012,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,reuse_random_21013,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,fully_matched,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,original_unmatched,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21011,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21012,0,,,
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,reuse_random_21013,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,fully_matched,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,original_unmatched,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21011,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21012,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21013,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,fully_matched,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,original_unmatched,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,reuse_random_21011,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,reuse_random_21012,0,,,
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,reuse_random_21013,0,,,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,fully_matched,18,0.8673546611627108,0.7388241388241388,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,original_unmatched,18,0.636005045292971,0.5808080808080808,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21011,18,0.9603256507281275,0.8215488215488216,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21012,18,0.8640522875816994,0.7282125282125281,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,reuse_random_21013,18,0.7919504643962848,0.6863506863506863,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,fully_matched,18,0.8673546611627108,0.7388241388241388,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,original_unmatched,18,0.636005045292971,0.5808080808080808,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,reuse_random_21011,18,0.9603256507281275,0.8215488215488216,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,reuse_random_21012,18,0.8640522875816994,0.7282125282125281,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,reuse_random_21013,18,0.7919504643962848,0.6863506863506863,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,fully_matched,18,0.8673546611627108,0.7388241388241388,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,original_unmatched,18,0.636005045292971,0.5808080808080808,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,reuse_random_21011,18,0.9603256507281275,0.8215488215488216,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,reuse_random_21012,18,0.8640522875816994,0.7282125282125281,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,reuse_random_21013,18,0.7919504643962848,0.6863506863506863,

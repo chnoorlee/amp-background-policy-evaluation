@@ -1,0 +1,70 @@
+{
+  "conditions": [
+    "original_unmatched",
+    "fully_matched",
+    "reuse_random_21011",
+    "reuse_random_21012",
+    "reuse_random_21013"
+  ],
+  "mapping_seeds": [
+    21011,
+    21012,
+    21013
+  ],
+  "runtime": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "python": "3.13.9",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051
+  ],
+  "source_sha256": {
+    "code/bib_alignments.py": "e0a64e9c039409f3da2eb417462a6a8dd99cfff17e3e0a5c0654a7c12c3a2752",
+    "code/bib_assay_transfer.py": "8605e4e9fb7333f85862a99862aad4267997c35799b524dc4337cef392e5d1a3",
+    "code/bib_background_robustness.py": "ba07402aa86b3a188da2e8cb7f2044077e5ef942ce2699230da73c68fc42d837",
+    "code/bib_benchmark.py": "3111a4afd371b55897f80911166e9dba9211fd18f30871ab3112f299b00758db",
+    "code/bib_external_evaluation.py": "3fc336e6545850d9df70f5a1bd619a7abdd092d7d779d47f6d598f6738cd7455",
+    "code/bib_reuse_control.py": "acc1705de9c845a0af3bacb6cbd7d182d2acb2b6def35bb588bd4c5751ff29fe",
+    "docs/bib_revision/reuse_control_protocol_20261011.md": "e2fa06ca782e5bbb8fcb0265a67bb823a6f76fd7f1d54556569dbbf6c645e1d6",
+    "results/bib_revision/assay_transfer_20260914/alignments/external/edges.tsv": "ca19283993d2eb7d602c3caaf84fc450738765d3d51c8afa7e114eb2a24645f6",
+    "results/bib_revision/assay_transfer_20260914/prepared/measurements.csv": "46e5917bc43ab81d778a673bfa973d73c83869d67bea4bb043c1a85eaa1f97d0",
+    "results/bib_revision/assay_transfer_20260914/prepared/universe.csv": "f04ce77949b0ea7d7fc7fc2ff4278e832eef7464d0decbb0422c76c8ba603d7e",
+    "results/bib_revision/assay_transfer_20260914/prepared/universe.fasta": "162e5a04709569151aef3924a51130711ce4bab5d9f14cd79567ad1abcb6b33a",
+    "results/bib_revision/background_robustness_20260914/prepared/candidate_pool.csv": "d0e8ff32539d962f4b7c8e9b7c1938e48fbc75d464fb72ae6ab4528beddceddc",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1042/fully_matched.csv": "f0f003fc39e6204d6e7a574a8a353607b913523a123c49daa5376b4eec50b9b6",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1042/original_unmatched.csv": "f2a4ffce06fc1cf9dd55c5021cf56cf25d2b937bbc72b3571d227efd62e5313f",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1043/fully_matched.csv": "786b80ced2f82d077f81b26b92c6ad9d03bf0d6d22b0cfccf2ebb221692b4f77",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1043/original_unmatched.csv": "b5998d2e86689165f12100940374350b04f8ca87e5a79baa40a9e361b02a7a9b",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1044/fully_matched.csv": "6924d207c1f37883460d0c1e5177c0d9cee6bf52ed3f4ead40ada4082c323443",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1044/original_unmatched.csv": "b3af7ead05f039e91fed66a9db313baa801b76594ee140ba801bb22785ec9b67",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1045/fully_matched.csv": "5e600c829a49c3840f36e3afb6f493f570b9005cd5dea2cc0e17ceef0af53904",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1045/original_unmatched.csv": "def8f07bd6fdda9b155ee2c3655ea4ee49ea2e7d0a03f30477f6271c128e88ad",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1046/fully_matched.csv": "9ead7cc47df1be033a8e5cbbbd5f18b0df74dfd0da8d2fd9c60e4a4bf831b6b3",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1046/original_unmatched.csv": "2bbd29adb511bccb2e6723ec19a9dca949f252c7e7f5685aecdad75bd7d59f64",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1047/fully_matched.csv": "f7879a5ba8dae0f7c6c411ca867843956bed8adfbf8c14a32b7905185b0bb23c",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1047/original_unmatched.csv": "5741d5bc1f998a800d5bb1ec9aa638e8ad13be5f005527edd9e8285825b07fa9",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1048/fully_matched.csv": "99b57c97b880326b1e573d8d503d2018217efca02f5186966693cede7d569604",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1048/original_unmatched.csv": "643cc51682b823d757fce3ea0300e09ae1a875b0860439f755cad1192c63c684",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1049/fully_matched.csv": "99f7a711bf112c6b814f4b4f60167f1c63df6aff771b7a07bed4691d9bd91fc9",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1049/original_unmatched.csv": "e8f0f8bf64768e2f2d65940dee60b90f51f194fa1628bf471f8f07be445a8e4e",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1050/fully_matched.csv": "18f2645fc898f8087fc8f64b15801e6162566e1b3bc3149dff8d939db1a772c9",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1050/original_unmatched.csv": "e7950b3035e52739ce7bbd479b712135e8669fce20e6f7042cdeb8240cb0a207",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1051/fully_matched.csv": "56c1f0d54fa7df6cfaa462db71625e667a3cf123f4872d200e0860438d13a01d",
+    "results/bib_revision/background_robustness_20260914/prepared/cohorts/1051/original_unmatched.csv": "e187976883d9ed902e7858502d89276cbc01933cae3ff129fc3eddd2256a25ca",
+    "results/bib_revision/background_robustness_20260914/prepared/fixed_positives.csv": "50ee6315b189771d5d6d4a13661f0ae1e6852487c3dbf56191f936456a94bd7d"
+  }
+}

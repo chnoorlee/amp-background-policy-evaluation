@@ -1,0 +1,5 @@
+study_id,n_reported,n_eligible,n_eligible_sequences,n_sequence70_cells,n_sequence70_sequences
+AmpDiffusion2025,484,484,44,484,44
+apex_2024,1298,166,45,166,45
+deepamp_2024,160,0,0,0,0
+hydramp_2023,177,111,23,90,18

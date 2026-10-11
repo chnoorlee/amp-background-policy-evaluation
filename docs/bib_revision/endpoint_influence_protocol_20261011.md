@@ -1,0 +1,29 @@
+# Frozen-cohort endpoint influence and outcome availability
+
+Date: 2026-10-11. This is a post hoc diagnostic protocol written before running this diagnostic; the historical results were already known. It does not replace historical analysis protocols or establish prospective registration.
+
+## Target and fixed inputs
+
+Use the saved repeated-background prediction table and endpoint membership table from `background_assay_transfer_20260914`, together with the 2,119-row prepared measurement audit. The primary inventory is all E. coli and S. aureus endpoints at MIC <=32 micromolar, with the common 70%-training-neighbor exclusion. Preserve all 29 endpoints, including empty and one-class endpoints. The primary representation is ESM_LR, and the paired constructions are seeds 1042 through 1051. The contrast is fully matched minus original unmatched. No fitting, relabeling, re-clustering or source exclusion is performed.
+
+## Component deletion diagnostic
+
+For every nonempty endpoint, remove each observed frozen external component70 in turn from both policies and all ten paired constructions. Recompute AP separately for each fitted model and average the ten paired differences. Never compute AP from averaged probabilities. Empty or one-class AP cohorts remain undefined. The primary diagnostic summary reports full-cohort effect, deletion minimum/maximum, defined and undefined deletions, strict direction reversals (product of full and deleted means <0), zero contrasts, maximum absolute influence, and the deleted component's positive/negative support. List every component deletion and all ten underlying differences, so these summaries can be independently reconstructed. The full contrast is checked against the historical construction summary to absolute tolerance 1e-12.
+
+Also diagnose P@10 and P@20 using descending score and sequence ID as a deterministic tie-break. Its effective budget is min(k,n); if k>=n>0 the outcome equals prevalence and is explicitly exhaustive. Such cases are retained but excluded from non-exhaustive ranking-evidence summaries. One-class P@k remains defined, unlike AP. A deletion range is neither a confidence interval nor a hypothesis test. Ten constructions and overlapping endpoints are not biological replicates. No result direction determines inclusion.
+
+## Availability and source checks
+
+Report all original candidate measurement cells, not only admitted records. A numeric/censored reported value confirms that a result was supplied, not that a whole candidate panel was completely tested. N.A., blanks and other unresolved nonnumeric entries retain unknown measurement/absence meaning unless the source audit explicitly establishes it. In particular, APEX N.A. is not called inactive, untested or a censored high MIC. Do not fill missing outcomes, estimate observation probabilities, or pool strains to manufacture independent sample size.
+
+Create source- and endpoint-level flow tables. Preserve candidate-row counts separately from unique nonempty sequence counts. Audit flags (unresolved sequence, mass-only unit, contradictory strain or source values) can overlap and are not an exclusive attrition partition. The exclusive flow is total cells -> source eligible -> threshold determinable -> training-neighbor excluded -> included. Final class and component counts are endpoint-specific. Overall source totals must not be interpreted as independent biological observations.
+
+For the most influential AP deletion at each estimable endpoint, retain exact measurement IDs, peptide IDs, sequences, original units/censoring, source pointers, and source-curation notes. Check XLSX sequence and measurement cells against source bytes where pointers resolve. AMP-Diffusion comparisons use the archived row-resolved original Figure 2A and Table S1 reconciliation; automated agreement is not a fresh blinded re-reading of the heatmap. Preserve source inconsistencies as cautions rather than editing a label based on influence.
+
+## Deliverables and verification
+
+New script and tests only; write all results into `results/bib_revision/endpoint_influence_20261011/`. Preserve historical inputs. Include endpoint and deletion summaries, per-construction deletion effects, component members, influential source records/checks, availability records and flow tables, a diagnostic plot, and a hash manifest. Bind the protocol, code, tests, exact input bytes, and raw evidence files used. Verification must check hashes, reconstruct all tabular outputs, reconcile all full-cohort AP means and endpoint inventories to the frozen reference, and fail on changed inputs or missing model pairs. The verification file is hash-bound after successful build; later verify mode validates it without rewriting outputs. Plot is descriptive. Local replay and tests are not external replication or acceptance evidence.
+
+Saved AP bootstrap valid/requested counts and interval reasons are copied from the frozen construction summary, not re-estimated as part of this deletion diagnostic. Attempted counts follow the saved gating reason: if the class/component minimum was not met, zero resamples were attempted even though 2,000 were requested, and the undefined fraction is missing rather than 100%. For attempted resampling, the undefined fraction is 1-valid/attempted. These intervals condition on fixed fitted models and the selected source.
+
+Replay: `.venv-bib/Scripts/python.exe code/bib_endpoint_influence.py verify`. Initial generation uses `build` and refuses an occupied output directory. Behavioral tests: set `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1` and run `.venv-bib/Scripts/python.exe -m pytest tests/test_bib_endpoint_influence.py -q`. The existing virtual environment inherits some user-site numerical packages; disabling all user-site imports breaks that historical environment. Exact imported package versions are recorded in the manifest. This run alone is not clean-environment validation.

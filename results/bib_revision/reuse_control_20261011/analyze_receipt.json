@@ -1,0 +1,20 @@
+{
+  "binding_sha256": "574d153505201cb9a4c7f9fb20ef0d0277f76db8cda96f2acb8f9b289e4cb293",
+  "dependencies": {
+    "align": "e9b99bc9453129e581924a14fc4fabc8af57eda9263021fb8b228a46730fb339",
+    "features": "196a9ecd970fa0210774dd55b9b4c3ec79a0e6400f06eb5aadcf8f8885c41e93",
+    "prepare": "48f746aa02390f04b6bbd94b3bf68901f0fc7bd23a97851b0db2b1c6a48c971f",
+    "train": "d45b8f52e113a5806a0329ae23f046149ef5660cdd469c29b2eea2ef510f3c0f"
+  },
+  "endpoints": 29,
+  "interpretation": "descriptive_post_hoc_diagnostic_no_independent_biological_replication",
+  "output_sha256": {
+    "analysis/endpoint_membership.csv": "0adca3abb77c17a2124ef707ba1331acf7098cab6c95bc8f119ac9703787763f",
+    "analysis/endpoint_summary.csv": "de65cfd43a1de477e08841502d0042cf8b532da99e5099f86086329b90b7c830",
+    "analysis/paired_contrasts.csv": "97bb22419dee4814457a4754603e76af948a6bf29f2f986499c2832d35a28838",
+    "analysis/per_construction.csv": "9bd2e53204c469f50494cc751ac51d74d9596d4d1f8d15d500ff6f9b2177c455",
+    "analysis/stability_pairs.csv": "b5e8c230c1e3453ede19a44905cf80b9796ed6ff3ca1345d325c9076b2748c79",
+    "analysis/stability_summary.csv": "bdafc93c055c9d5421a1cfb03fd3190a6619cbf7550fe70d076e7f38f6a2653a"
+  },
+  "status": "complete"
+}

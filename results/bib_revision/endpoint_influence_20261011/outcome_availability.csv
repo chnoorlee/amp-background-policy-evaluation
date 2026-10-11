@@ -1,0 +1,56 @@
+study_id,assay_id,species,strain,n_candidate_measurement_cells,n_candidate_peptide_ids,n_nonempty_sequence_strings,n_reported_numeric_or_censored_cells,n_unresolved_or_absent_reason_unknown,n_source_sequence_unresolved,n_source_strain_conflict,n_source_unit_incompatible,n_source_value_conflict,n_source_eligible,n_censoring_ambiguous_among_eligible,n_known_label_among_eligible,n_exact_training_overlap,n_direct70_additional_excluded,n_included,n_positive,n_negative,n_components,complete_tested_candidate_population_known,n_actually_tested_total,untested_or_unreported_distinction
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,29,15,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,5,39,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,33,11,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,21,23,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,18,26,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,14,30,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,22,22,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,15,29,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,13,31,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,12,32,44,False,,not_identified_by_frozen_cell_audit
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),44,44,44,44,0,0,0,0,0,44,0,44,0,0,44,12,32,44,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,69,69,69,30,39,0,0,0,0,30,0,30,0,0,30,24,6,27,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,69,69,69,10,59,0,0,0,0,10,0,10,0,0,10,6,4,8,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,69,69,69,29,40,0,0,0,0,29,0,29,0,0,29,22,7,26,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,69,69,69,20,49,0,0,0,0,20,0,20,0,0,20,16,4,18,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,69,69,69,24,45,0,0,0,0,24,0,24,0,0,24,17,7,21,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,69,69,69,12,57,0,0,0,0,12,0,12,0,0,12,9,3,11,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,69,69,69,8,61,0,0,0,0,8,0,8,0,0,8,4,4,8,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,69,69,69,12,57,0,0,0,0,12,0,12,0,0,12,8,4,12,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,69,69,69,4,65,0,0,0,0,4,0,4,0,0,4,2,2,4,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,69,69,69,3,66,0,0,0,0,3,0,3,0,0,3,3,0,3,False,,not_identified_by_frozen_cell_audit
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,69,69,69,5,64,0,0,0,0,5,0,5,0,0,5,5,0,5,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,49,49,49,2,47,34,0,0,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,49,49,49,1,48,34,0,0,0,1,0,1,0,0,1,0,1,1,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,49,49,49,9,40,34,0,0,0,4,0,4,0,0,4,2,2,4,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,49,49,49,2,47,34,0,0,0,1,0,1,0,0,1,1,0,1,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,49,49,49,2,47,34,0,0,0,1,0,1,0,0,1,0,1,1,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,49,49,49,2,47,34,0,0,0,1,0,1,0,0,1,0,1,1,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,49,49,49,0,49,34,0,0,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,49,49,49,2,47,34,0,0,0,1,0,1,0,0,1,0,1,1,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,49,49,49,0,49,34,0,0,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,49,49,49,2,47,34,0,0,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,49,49,49,1,48,34,0,0,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,3,3,1,3,0,2,0,3,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,3,3,1,3,0,2,0,3,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,3,3,1,3,0,2,0,3,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,3,3,1,3,0,2,0,3,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,3,3,1,3,0,2,0,3,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,18,18,18,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,18,18,18,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,18,18,18,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,18,18,18,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,18,18,18,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,11,11,11,11,0,0,0,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,11,11,11,11,0,0,11,11,0,0,0,0,0,0,0,0,0,0,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,31,31,31,31,0,0,0,7,1,23,0,23,0,5,18,14,4,3,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,31,31,31,31,0,0,0,7,1,23,0,23,0,5,18,15,3,3,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,31,31,31,31,0,0,0,7,1,23,0,23,0,5,18,16,2,3,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,31,31,31,31,0,0,0,7,2,22,0,22,0,4,18,14,4,3,False,,not_identified_by_frozen_cell_audit
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,31,31,31,31,0,0,0,7,4,20,0,20,0,2,18,15,3,3,False,,not_identified_by_frozen_cell_audit

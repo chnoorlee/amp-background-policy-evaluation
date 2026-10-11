@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "purpose": "Saved-prediction replay for a separately frozen negative-pool reuse diagnostic. No remapping, alignment, feature extraction, fitting, or uncertainty intervals are recomputed by the public replay.",
+  "conditions": [
+    "original_unmatched",
+    "fully_matched",
+    "reuse_random_21011",
+    "reuse_random_21012",
+    "reuse_random_21013"
+  ],
+  "construction_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051
+  ],
+  "model": "ESM_LR",
+  "n_frozen_fits": 50,
+  "source_records": [
+    {
+      "source": "results/bib_revision/reuse_control_20261011/alignments/cohorts.csv",
+      "source_sha256": "a10e3f8bdf4c8ec455c47262c8b1b80121d2f29d94cf6a37dded276de5523a5e",
+      "released_path": "data/public/reuse_control/cohorts.csv",
+      "transformation": "Replace sequence by canonical SHA-256; preserve original sequence lexicographic tie order by integer ordinal. Frozen membership is unchanged."
+    },
+    {
+      "source": "results/bib_revision/reuse_control_20261011/predictions/probabilities.csv",
+      "source_sha256": "f43d573d4ea6e07d0533ec41387fff28b9726b465204379d0a648e47ddd6f806",
+      "released_path": "data/public/reuse_control/probabilities.csv",
+      "transformation": "Explicit score allowlist; replace canonical sequence by SHA-256."
+    },
+    {
+      "source": "results/bib_revision/reuse_control_20261011/analysis/endpoint_membership.csv",
+      "source_sha256": "0adca3abb77c17a2124ef707ba1331acf7098cab6c95bc8f119ac9703787763f",
+      "released_path": "data/public/reuse_control/endpoint_membership.csv",
+      "transformation": "Explicit included-record allowlist for the three CC BY 4.0 sources. Replace canonical sequence by SHA-256; source cells/native eligibility remain in micromolar/measurements.csv."
+    },
+    {
+      "source": "results/bib_revision/reuse_control_20261011/analysis/per_construction.csv",
+      "source_sha256": "9bd2e53204c469f50494cc751ac51d74d9596d4d1f8d15d500ff6f9b2177c455",
+      "released_path": "data/public/reuse_control/expected_per_construction.csv",
+      "transformation": "Retain all columns for the three CC BY 4.0 source endpoint keys; original empty and undefined values retained."
+    },
+    {
+      "source": "results/bib_revision/reuse_control_20261011/analysis/endpoint_summary.csv",
+      "source_sha256": "de65cfd43a1de477e08841502d0042cf8b532da99e5099f86086329b90b7c830",
+      "released_path": "data/public/reuse_control/expected_endpoint_summary.csv",
+      "transformation": "Retain all columns for the three CC BY 4.0 source endpoint keys; original empty and undefined values retained."
+    },
+    {
+      "source": "results/bib_revision/reuse_control_20261011/analysis/stability_pairs.csv",
+      "source_sha256": "b5e8c230c1e3453ede19a44905cf80b9796ed6ff3ca1345d325c9076b2748c79",
+      "released_path": "data/public/reuse_control/expected_stability_pairs.csv",
+      "transformation": "Retain all columns for the three CC BY 4.0 source endpoint keys; original empty and undefined values retained."
+    }
+  ],
+  "observation_license": "CC BY 4.0; source DOI, row identifiers, and license verification in metadata/micromolar_provenance.json and THIRD_PARTY_NOTICES.md",
+  "omissions": "No original or remapped training sequence, incidence mapping sequence identities, raw experimental source files, estimator, embedding, or cache is redistributed. DeepAMP record-level data omitted; all 29 endpoint aggregate rows retained.",
+  "tie_rule": "Descending probability then original canonical-sequence lexicographic order, preserved by sequence_sort_rank without exposing sequence strings."
+}

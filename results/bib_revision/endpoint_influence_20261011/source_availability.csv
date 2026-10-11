@@ -1,0 +1,5 @@
+study_id,n_candidate_peptide_ids,n_nonempty_sequence_strings,n_endpoints,n_included_unique_sequences,complete_tested_candidate_population_known,n_actually_tested_total,count_unit,n_candidate_measurement_cells,n_reported_numeric_or_censored_cells,n_unresolved_or_absent_reason_unknown,n_source_sequence_unresolved,n_source_strain_conflict,n_source_unit_incompatible,n_source_value_conflict,n_source_eligible,n_censoring_ambiguous_among_eligible,n_known_label_among_eligible,n_exact_training_overlap,n_direct70_additional_excluded,n_included,n_positive,n_negative
+AmpDiffusion2025,44,44,11,44,False,,measurement_cells_except_explicit_candidate_or_sequence_counts,484,484,0,0,0,0,0,484,0,484,0,0,484,194,290
+apex_2024,118,118,22,45,False,,measurement_cells_except_explicit_candidate_or_sequence_counts,1298,180,1118,374,0,0,0,166,0,166,0,0,166,119,47
+deepamp_2024,32,30,15,0,False,,measurement_cells_except_explicit_candidate_or_sequence_counts,160,160,0,10,0,160,0,0,0,0,0,0,0,0,0
+hydramp_2023,39,39,7,18,False,,measurement_cells_except_explicit_candidate_or_sequence_counts,177,177,0,0,11,57,9,111,0,111,0,21,90,74,16

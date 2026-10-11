@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "study_id": "Nagarajan2019",
+  "n_external_peptides": 20,
+  "native_unit": "ug/mL",
+  "mass_molar_pooling": false,
+  "fitting_performed": false,
+  "protocol_sha256": "ed8a46f966774d80181ba802c3b790283dedd048fc591319c0cb9c3c32f3b859",
+  "prediction_receipt_sha256": "cd251e9d2ba115af2f0770344ee23dba1d216b35802d520653a2f7bccba32b50",
+  "cohorts_sha256": "a001d6d444bcc06bf3f06987a5e6f9ccd55174702289f37c6e22ed03ae3ea453",
+  "code_sha256": "73a6eaa0ab3159c4f8c016328882462d523a977dceb3b076d96cd8d08dc23ad9",
+  "files": {
+    "endpoint_summary.csv": "974a09980d36fe46fec3029c85fb4ffee7ee8129a5c714fde04653c155e502bf",
+    "per_model_metrics.csv": "0aa46e24fdeb37da349e32671b0e190e4a7a352f3c063aa8dfc1fff46c4e8247",
+    "screening_per_model.csv": "cf4fff4ea59627d1419b0909b81aef702c26507b010ad997df0f965ba369de26",
+    "stability_pairs.csv": "bc0cc5ce75d77ea0797382ad68b867542b597ccdea69693817dd526ed4d78196",
+    "endpoint_membership.csv": "17c3f4d22ccedbb7a95c7a52620298de947a519c0b98667f53237e57be0d29fc",
+    "component_influence.csv": "4c9720284967ba1be47aef578121a14a459444ac1c7788e766ba44e2309ebe9a"
+  },
+  "limitations": [
+    "only20distinctpeptidesbeforeoverlap",
+    "differentdesignphasesselectionconfounding",
+    "historicalpositive10previouslypublishedpotentialdatabaseoverlap",
+    "terminalchemistrynotresolved;sequenceonlyrepresentation",
+    "nativeunitsnotpooledwithmicromolarendpoints"
+  ],
+  "uncertainty": "pointwise conditional descriptive; not independent prospective replication"
+}

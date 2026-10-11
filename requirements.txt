@@ -1,0 +1,13 @@
+# Validated lightweight public replay/test environment; Python 3.13.9.
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+joblib==1.6.0
+threadpoolctl==3.6.0
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzdata==2026.3
+narwhals==2.25.0
+cloudpickle==3.1.2
+pytest==9.1.1

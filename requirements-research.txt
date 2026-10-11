@@ -1,0 +1,9 @@
+# Additional versions recorded in the original research environment.
+# Not needed by the lightweight public replay; torch CUDA wheel selection is platform-specific.
+-r requirements.txt
+lightgbm==4.7.0
+matplotlib==3.11.1
+openpyxl==3.1.5
+torch==2.11.0+cu128
+transformers==5.8.0
+huggingface-hub==1.27.0

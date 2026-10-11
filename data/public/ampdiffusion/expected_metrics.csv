@@ -1,0 +1,601 @@
+study_id,assay_id,species,strain,threshold_uM,filter,replicate_seed,model,policy,n,n_positive,n_negative,AP,AUROC
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,covariates_LR,original_unmatched,44,21,23,0.4766179510999505,0.5238095238095238
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,covariates_LR,length_only_matched,44,21,23,0.4854099898658592,0.4492753623188406
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,covariates_LR,covariate_only_matched,44,21,23,0.6088882377855936,0.6273291925465839
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,covariates_LR,fully_matched,44,21,23,0.4836317427247089,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,covariates_LR,original_unmatched,44,21,23,0.4753767821177377,0.5196687370600414
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,covariates_LR,length_only_matched,44,21,23,0.4909277525264791,0.4534161490683229
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,covariates_LR,covariate_only_matched,44,21,23,0.6116131914034043,0.6335403726708075
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,covariates_LR,fully_matched,44,21,23,0.4875263919822614,0.4513457556935817
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,covariates_LR,original_unmatched,44,21,23,0.4744647933906229,0.5196687370600414
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,covariates_LR,length_only_matched,44,21,23,0.4838473579977779,0.4679089026915114
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,covariates_LR,covariate_only_matched,44,21,23,0.6215730533635115,0.6376811594202899
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,covariates_LR,fully_matched,44,21,23,0.4836317427247089,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,covariates_LR,original_unmatched,44,21,23,0.4947922464874995,0.5383022774327122
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,covariates_LR,length_only_matched,44,21,23,0.4678862778721012,0.4492753623188406
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,covariates_LR,covariate_only_matched,44,21,23,0.6136992570282047,0.639751552795031
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,covariates_LR,fully_matched,44,21,23,0.4909277525264791,0.4534161490683229
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,covariates_LR,original_unmatched,44,21,23,0.4817531057697874,0.5300207039337473
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,covariates_LR,length_only_matched,44,21,23,0.4854099898658592,0.4492753623188406
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,covariates_LR,covariate_only_matched,44,21,23,0.6120603500359115,0.6356107660455487
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,covariates_LR,fully_matched,44,21,23,0.4875263919822614,0.4513457556935817
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,covariates_LR,original_unmatched,44,21,23,0.4872476449579356,0.5341614906832297
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,covariates_LR,length_only_matched,44,21,23,0.5242467823424484,0.505175983436853
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,covariates_LR,covariate_only_matched,44,21,23,0.6194911954680863,0.639751552795031
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,covariates_LR,fully_matched,44,21,23,0.487492585307356,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,covariates_LR,original_unmatched,44,21,23,0.4825169999554194,0.5238095238095238
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,covariates_LR,length_only_matched,44,21,23,0.4690200647201737,0.4513457556935817
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,covariates_LR,covariate_only_matched,44,21,23,0.6124440331688231,0.6335403726708074
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,covariates_LR,fully_matched,44,21,23,0.4662989762847996,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,covariates_LR,original_unmatched,44,21,23,0.4830443426754531,0.525879917184265
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,covariates_LR,length_only_matched,44,21,23,0.4826491274563794,0.4472049689440993
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,covariates_LR,covariate_only_matched,44,21,23,0.6147964564995829,0.639751552795031
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,covariates_LR,fully_matched,44,21,23,0.4836317427247089,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,covariates_LR,original_unmatched,44,21,23,0.4750602737320749,0.5196687370600414
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,covariates_LR,length_only_matched,44,21,23,0.4758548836893714,0.4596273291925466
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,covariates_LR,covariate_only_matched,44,21,23,0.6170888940386389,0.6418219461697722
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,covariates_LR,fully_matched,44,21,23,0.4843517888076582,0.4492753623188405
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,covariates_LR,original_unmatched,44,21,23,0.4817531057697874,0.5300207039337473
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,covariates_LR,length_only_matched,44,21,23,0.4832715942641193,0.4658385093167702
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,covariates_LR,covariate_only_matched,44,21,23,0.6097337008021092,0.629399585921325
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,covariates_LR,fully_matched,44,21,23,0.4836317427247089,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,descriptors35_LR,original_unmatched,44,21,23,0.570798575206946,0.4761904761904761
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,descriptors35_LR,length_only_matched,44,21,23,0.51925342744165,0.5031055900621118
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,descriptors35_LR,covariate_only_matched,44,21,23,0.5659084614916834,0.5424430641821946
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,descriptors35_LR,fully_matched,44,21,23,0.4628511507048387,0.4037267080745341
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,descriptors35_LR,original_unmatched,44,21,23,0.5026078313290626,0.4492753623188406
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,descriptors35_LR,length_only_matched,44,21,23,0.583088366511439,0.5403726708074534
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,descriptors35_LR,covariate_only_matched,44,21,23,0.5719651361389047,0.5590062111801242
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,descriptors35_LR,fully_matched,44,21,23,0.4605412527953614,0.4057971014492753
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,descriptors35_LR,original_unmatched,44,21,23,0.5740852281171138,0.4948240165631469
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,descriptors35_LR,length_only_matched,44,21,23,0.5640863059196872,0.515527950310559
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,descriptors35_LR,covariate_only_matched,44,21,23,0.5739961457320262,0.5403726708074533
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,descriptors35_LR,fully_matched,44,21,23,0.4615753538007691,0.3995859213250518
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,descriptors35_LR,original_unmatched,44,21,23,0.5580933978392317,0.4513457556935817
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,descriptors35_LR,length_only_matched,44,21,23,0.521501537320961,0.4616977225672878
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,descriptors35_LR,covariate_only_matched,44,21,23,0.5528031450652862,0.5196687370600414
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,descriptors35_LR,fully_matched,44,21,23,0.5152636191112695,0.4244306418219461
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,descriptors35_LR,original_unmatched,44,21,23,0.5165181313233307,0.4741200828157349
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,descriptors35_LR,length_only_matched,44,21,23,0.5584210608316296,0.5320910973084886
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,descriptors35_LR,covariate_only_matched,44,21,23,0.5446374006716925,0.515527950310559
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,descriptors35_LR,fully_matched,44,21,23,0.4615994538535625,0.4057971014492754
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,descriptors35_LR,original_unmatched,44,21,23,0.5292420281399713,0.4699792960662526
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,descriptors35_LR,length_only_matched,44,21,23,0.4990760727797537,0.4865424430641821
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,descriptors35_LR,covariate_only_matched,44,21,23,0.5682295670877793,0.5300207039337473
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,descriptors35_LR,fully_matched,44,21,23,0.4655841370863395,0.4140786749482401
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,descriptors35_LR,original_unmatched,44,21,23,0.4979515200197107,0.432712215320911
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,descriptors35_LR,length_only_matched,44,21,23,0.4718982952949828,0.4513457556935818
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,descriptors35_LR,covariate_only_matched,44,21,23,0.5484099110424827,0.5134575569358177
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,descriptors35_LR,fully_matched,44,21,23,0.4944012439325855,0.4182194616977225
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,descriptors35_LR,original_unmatched,44,21,23,0.5670296115286322,0.4679089026915113
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,descriptors35_LR,length_only_matched,44,21,23,0.5334297827497954,0.4865424430641821
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,descriptors35_LR,covariate_only_matched,44,21,23,0.5548529386774159,0.5238095238095237
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,descriptors35_LR,fully_matched,44,21,23,0.507828943609367,0.4182194616977225
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,descriptors35_LR,original_unmatched,44,21,23,0.5621201323334564,0.4409937888198757
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,descriptors35_LR,length_only_matched,44,21,23,0.5430570260950724,0.5072463768115941
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,descriptors35_LR,covariate_only_matched,44,21,23,0.56486345161409,0.525879917184265
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,descriptors35_LR,fully_matched,44,21,23,0.4606507161930445,0.4037267080745341
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,descriptors35_LR,original_unmatched,44,21,23,0.5879048003827079,0.4968944099378881
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,descriptors35_LR,length_only_matched,44,21,23,0.5435404978212974,0.5072463768115941
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,descriptors35_LR,covariate_only_matched,44,21,23,0.5842114596372714,0.5300207039337475
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,descriptors35_LR,fully_matched,44,21,23,0.4622882194391424,0.4016563146997929
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,ESM_LR,original_unmatched,44,21,23,0.5430749252037893,0.525879917184265
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,ESM_LR,length_only_matched,44,21,23,0.5798361502913614,0.5175983436853002
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,ESM_LR,covariate_only_matched,44,21,23,0.4524007483417637,0.4679089026915113
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1042,ESM_LR,fully_matched,44,21,23,0.4130191678128018,0.3892339544513457
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,ESM_LR,original_unmatched,44,21,23,0.5981602793921994,0.5817805383022774
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,ESM_LR,length_only_matched,44,21,23,0.5521953978817189,0.536231884057971
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,ESM_LR,covariate_only_matched,44,21,23,0.5043361018480591,0.5320910973084887
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1043,ESM_LR,fully_matched,44,21,23,0.4467953997963289,0.4265010351966873
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,ESM_LR,original_unmatched,44,21,23,0.606016875855443,0.577639751552795
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,ESM_LR,length_only_matched,44,21,23,0.5357153106113552,0.4989648033126294
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,ESM_LR,covariate_only_matched,44,21,23,0.472774871301794,0.4472049689440994
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1044,ESM_LR,fully_matched,44,21,23,0.4551272594100293,0.4265010351966873
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,ESM_LR,original_unmatched,44,21,23,0.543063185478227,0.505175983436853
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,ESM_LR,length_only_matched,44,21,23,0.4630073106563405,0.4389233954451346
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,ESM_LR,covariate_only_matched,44,21,23,0.4554496126497867,0.4658385093167701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1045,ESM_LR,fully_matched,44,21,23,0.4490926519087023,0.4182194616977225
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,ESM_LR,original_unmatched,44,21,23,0.5776119754037019,0.5424430641821947
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,ESM_LR,length_only_matched,44,21,23,0.5716182296624255,0.5486542443064182
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,ESM_LR,covariate_only_matched,44,21,23,0.4770500571092246,0.484472049689441
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1046,ESM_LR,fully_matched,44,21,23,0.4489012770520236,0.4244306418219461
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,ESM_LR,original_unmatched,44,21,23,0.5545991580157587,0.5445134575569358
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,ESM_LR,length_only_matched,44,21,23,0.4736732138236387,0.4575569358178054
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,ESM_LR,covariate_only_matched,44,21,23,0.4875365082676215,0.505175983436853
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1047,ESM_LR,fully_matched,44,21,23,0.4475166312240499,0.4368530020703933
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,ESM_LR,original_unmatched,44,21,23,0.6037566142037671,0.5320910973084886
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,ESM_LR,length_only_matched,44,21,23,0.5151539834134486,0.5031055900621118
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,ESM_LR,covariate_only_matched,44,21,23,0.50599833220596,0.5010351966873705
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1048,ESM_LR,fully_matched,44,21,23,0.4424879030644723,0.4182194616977225
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,ESM_LR,original_unmatched,44,21,23,0.5561054253687223,0.515527950310559
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,ESM_LR,length_only_matched,44,21,23,0.4911816827028061,0.4513457556935817
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,ESM_LR,covariate_only_matched,44,21,23,0.4630918304591084,0.4658385093167702
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1049,ESM_LR,fully_matched,44,21,23,0.4546364646210261,0.4161490683229814
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,ESM_LR,original_unmatched,44,21,23,0.5353848807447843,0.4927536231884057
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,ESM_LR,length_only_matched,44,21,23,0.6180221214950978,0.6045548654244306
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,ESM_LR,covariate_only_matched,44,21,23,0.4442087673520992,0.4430641821946169
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1050,ESM_LR,fully_matched,44,21,23,0.4527035985084822,0.4409937888198758
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,ESM_LR,original_unmatched,44,21,23,0.5387218483061775,0.5072463768115942
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,ESM_LR,length_only_matched,44,21,23,0.5632894361182292,0.494824016563147
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,ESM_LR,covariate_only_matched,44,21,23,0.4860953086264658,0.4679089026915113
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,1051,ESM_LR,fully_matched,44,21,23,0.4358761552012201,0.4140786749482401
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,covariates_LR,original_unmatched,44,18,26,0.429553656296032,0.5470085470085471
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,covariates_LR,length_only_matched,44,18,26,0.4450984886454299,0.4679487179487179
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,covariates_LR,covariate_only_matched,44,18,26,0.5857857027870733,0.653846153846154
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,covariates_LR,fully_matched,44,18,26,0.4431358741492133,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,covariates_LR,original_unmatched,44,18,26,0.4266067614185894,0.5384615384615384
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,covariates_LR,length_only_matched,44,18,26,0.451535878416153,0.4722222222222222
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,covariates_LR,covariate_only_matched,44,18,26,0.5865978331947918,0.6581196581196582
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,covariates_LR,fully_matched,44,18,26,0.4475676244478991,0.4700854700854701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,covariates_LR,original_unmatched,44,18,26,0.4275234101293557,0.5405982905982907
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,covariates_LR,length_only_matched,44,18,26,0.4409952879411213,0.4850427350427351
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,covariates_LR,covariate_only_matched,44,18,26,0.5960967576242718,0.6602564102564104
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,covariates_LR,fully_matched,44,18,26,0.4431358741492133,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,covariates_LR,original_unmatched,44,18,26,0.4521365568916252,0.5641025641025641
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,covariates_LR,length_only_matched,44,18,26,0.4248713840097231,0.4679487179487179
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,covariates_LR,covariate_only_matched,44,18,26,0.5910831480652988,0.670940170940171
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,covariates_LR,fully_matched,44,18,26,0.451535878416153,0.4722222222222222
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,covariates_LR,original_unmatched,44,18,26,0.4371653305339046,0.5555555555555556
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,covariates_LR,length_only_matched,44,18,26,0.4450984886454299,0.4679487179487179
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,covariates_LR,covariate_only_matched,44,18,26,0.5896708921035753,0.6645299145299145
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,covariates_LR,fully_matched,44,18,26,0.4475676244478991,0.4700854700854701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,covariates_LR,original_unmatched,44,18,26,0.4434152586966429,0.5598290598290598
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,covariates_LR,length_only_matched,44,18,26,0.4773473596002105,0.5128205128205128
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,covariates_LR,covariate_only_matched,44,18,26,0.5909901359533712,0.6623931623931624
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,covariates_LR,fully_matched,44,18,26,0.4480178708075257,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,covariates_LR,original_unmatched,44,18,26,0.4391008101434482,0.5512820512820513
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,covariates_LR,length_only_matched,44,18,26,0.4260618602001993,0.4700854700854701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,covariates_LR,covariate_only_matched,44,18,26,0.587831487533285,0.6623931623931625
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,covariates_LR,fully_matched,44,18,26,0.4232510136393527,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,covariates_LR,original_unmatched,44,18,26,0.4411183671270905,0.5576923076923077
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,covariates_LR,length_only_matched,44,18,26,0.4418572145372202,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,covariates_LR,covariate_only_matched,44,18,26,0.5920990232615452,0.6666666666666666
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,covariates_LR,fully_matched,44,18,26,0.4431358741492133,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,covariates_LR,original_unmatched,44,18,26,0.4266138313840645,0.5405982905982906
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,covariates_LR,length_only_matched,44,18,26,0.4332464711043272,0.4764957264957264
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,covariates_LR,covariate_only_matched,44,18,26,0.5892567585486096,0.6666666666666667
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,covariates_LR,fully_matched,44,18,26,0.4438639207441953,0.4679487179487179
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,covariates_LR,original_unmatched,44,18,26,0.4371653305339046,0.5555555555555556
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,covariates_LR,length_only_matched,44,18,26,0.4404421031774102,0.4829059829059829
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,covariates_LR,covariate_only_matched,44,18,26,0.5873175655321713,0.6581196581196582
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,covariates_LR,fully_matched,44,18,26,0.4431358741492133,0.4658119658119658
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,descriptors35_LR,original_unmatched,44,18,26,0.543770140556539,0.4957264957264957
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,descriptors35_LR,length_only_matched,44,18,26,0.4873249022933427,0.5341880341880342
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,descriptors35_LR,covariate_only_matched,44,18,26,0.5275642272663579,0.5576923076923077
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,descriptors35_LR,fully_matched,44,18,26,0.4269987157806539,0.4337606837606838
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,descriptors35_LR,original_unmatched,44,18,26,0.4691686199768093,0.4829059829059829
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,descriptors35_LR,length_only_matched,44,18,26,0.5663130680639369,0.5747863247863247
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,descriptors35_LR,covariate_only_matched,44,18,26,0.5366011088955436,0.5705128205128205
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,descriptors35_LR,fully_matched,44,18,26,0.4241371352542767,0.4358974358974359
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,descriptors35_LR,original_unmatched,44,18,26,0.5531943952613805,0.5213675213675213
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,descriptors35_LR,length_only_matched,44,18,26,0.5466271105819962,0.5555555555555556
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,descriptors35_LR,covariate_only_matched,44,18,26,0.5407084130339944,0.5512820512820513
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,descriptors35_LR,fully_matched,44,18,26,0.4279850406523708,0.4337606837606838
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,descriptors35_LR,original_unmatched,44,18,26,0.5383771400297027,0.4829059829059828
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,descriptors35_LR,length_only_matched,44,18,26,0.4964561955774762,0.4978632478632479
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,descriptors35_LR,covariate_only_matched,44,18,26,0.5221429577669818,0.5448717948717948
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,descriptors35_LR,fully_matched,44,18,26,0.4881158467692585,0.4508547008547008
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,descriptors35_LR,original_unmatched,44,18,26,0.4799161863560666,0.5042735042735043
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,descriptors35_LR,length_only_matched,44,18,26,0.5367702133378427,0.5683760683760684
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,descriptors35_LR,covariate_only_matched,44,18,26,0.5059273822524514,0.5256410256410257
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,descriptors35_LR,fully_matched,44,18,26,0.4265393732886986,0.4358974358974359
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,descriptors35_LR,original_unmatched,44,18,26,0.4948256858432573,0.4978632478632478
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,descriptors35_LR,length_only_matched,44,18,26,0.4662602957678947,0.5192307692307693
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,descriptors35_LR,covariate_only_matched,44,18,26,0.5377927519957281,0.5470085470085471
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,descriptors35_LR,fully_matched,44,18,26,0.4306089391472989,0.4465811965811966
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,descriptors35_LR,original_unmatched,44,18,26,0.4556453608887757,0.4594017094017094
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,descriptors35_LR,length_only_matched,44,18,26,0.4394115440115207,0.4935897435897435
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,descriptors35_LR,covariate_only_matched,44,18,26,0.5137832788202763,0.5277777777777778
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,descriptors35_LR,fully_matched,44,18,26,0.4666803244596216,0.4508547008547009
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,descriptors35_LR,original_unmatched,44,18,26,0.5373485104850239,0.4871794871794872
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,descriptors35_LR,length_only_matched,44,18,26,0.5049751783797042,0.5149572649572649
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,descriptors35_LR,covariate_only_matched,44,18,26,0.512108482472757,0.5363247863247863
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,descriptors35_LR,fully_matched,44,18,26,0.4796651055438178,0.4508547008547009
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,descriptors35_LR,original_unmatched,44,18,26,0.541610105558494,0.4722222222222222
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,descriptors35_LR,length_only_matched,44,18,26,0.519584671236233,0.5427350427350427
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,descriptors35_LR,covariate_only_matched,44,18,26,0.5269316288737848,0.5341880341880342
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,descriptors35_LR,fully_matched,44,18,26,0.4236156409598706,0.4316239316239316
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,descriptors35_LR,original_unmatched,44,18,26,0.5654172410947479,0.5192307692307693
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,descriptors35_LR,length_only_matched,44,18,26,0.5195991668803978,0.5448717948717948
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,descriptors35_LR,covariate_only_matched,44,18,26,0.5517212327424664,0.5384615384615385
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,descriptors35_LR,fully_matched,44,18,26,0.4276088391197353,0.4316239316239316
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,ESM_LR,original_unmatched,44,18,26,0.4745842206932466,0.5213675213675213
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,ESM_LR,length_only_matched,44,18,26,0.5777973831927784,0.5833333333333334
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,ESM_LR,covariate_only_matched,44,18,26,0.408510100310838,0.4957264957264957
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1042,ESM_LR,fully_matched,44,18,26,0.3774710957108008,0.4316239316239316
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,ESM_LR,original_unmatched,44,18,26,0.4691608003397491,0.5662393162393162
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,ESM_LR,length_only_matched,44,18,26,0.5090514182830571,0.5470085470085471
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,ESM_LR,covariate_only_matched,44,18,26,0.4660992301064097,0.5641025641025641
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1043,ESM_LR,fully_matched,44,18,26,0.4160112215889586,0.4700854700854701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,ESM_LR,original_unmatched,44,18,26,0.5280351021488793,0.5790598290598291
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,ESM_LR,length_only_matched,44,18,26,0.5220795254054746,0.5512820512820513
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,ESM_LR,covariate_only_matched,44,18,26,0.4243176431283169,0.4615384615384615
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1044,ESM_LR,fully_matched,44,18,26,0.4263295012192488,0.4722222222222222
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,ESM_LR,original_unmatched,44,18,26,0.4825911318775986,0.5128205128205128
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,ESM_LR,length_only_matched,44,18,26,0.4342139207611843,0.4807692307692307
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,ESM_LR,covariate_only_matched,44,18,26,0.4196168888293868,0.5042735042735043
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1045,ESM_LR,fully_matched,44,18,26,0.416371513434417,0.4551282051282051
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,ESM_LR,original_unmatched,44,18,26,0.5362236196681439,0.5534188034188035
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,ESM_LR,length_only_matched,44,18,26,0.558409910138748,0.594017094017094
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,ESM_LR,covariate_only_matched,44,18,26,0.4424212938783848,0.517094017094017
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1046,ESM_LR,fully_matched,44,18,26,0.4172233377994242,0.4636752136752137
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,ESM_LR,original_unmatched,44,18,26,0.4982451460844551,0.5491452991452991
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,ESM_LR,length_only_matched,44,18,26,0.4495561908284312,0.5064102564102564
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,ESM_LR,covariate_only_matched,44,18,26,0.4400255269964684,0.52991452991453
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1047,ESM_LR,fully_matched,44,18,26,0.4160402981503057,0.4807692307692307
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,ESM_LR,original_unmatched,44,18,26,0.4973264396682954,0.5106837606837606
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,ESM_LR,length_only_matched,44,18,26,0.4790297112622679,0.5277777777777778
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,ESM_LR,covariate_only_matched,44,18,26,0.4410932456364042,0.5192307692307693
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1048,ESM_LR,fully_matched,44,18,26,0.4091689967494311,0.4594017094017094
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,ESM_LR,original_unmatched,44,18,26,0.5296669171351014,0.5363247863247863
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,ESM_LR,length_only_matched,44,18,26,0.4724594849928203,0.5064102564102564
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,ESM_LR,covariate_only_matched,44,18,26,0.4232245155626413,0.4978632478632478
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1049,ESM_LR,fully_matched,44,18,26,0.4297779867890913,0.4700854700854701
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,ESM_LR,original_unmatched,44,18,26,0.4975395787339403,0.5128205128205128
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,ESM_LR,length_only_matched,44,18,26,0.5913484291670735,0.6196581196581197
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,ESM_LR,covariate_only_matched,44,18,26,0.3825787052492251,0.4423076923076924
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1050,ESM_LR,fully_matched,44,18,26,0.4238929303160651,0.4893162393162393
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,ESM_LR,original_unmatched,44,18,26,0.4707571867616732,0.4978632478632478
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,ESM_LR,length_only_matched,44,18,26,0.5489309761798726,0.5384615384615384
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,ESM_LR,covariate_only_matched,44,18,26,0.4486366901558461,0.4957264957264957
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,1051,ESM_LR,fully_matched,44,18,26,0.4019840899376273,0.4529914529914529
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,covariates_LR,original_unmatched,44,14,30,0.3359324922965835,0.5333333333333334
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,covariates_LR,length_only_matched,44,14,30,0.4409005752072722,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,covariates_LR,covariate_only_matched,44,14,30,0.3939211587465208,0.5333333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,covariates_LR,fully_matched,44,14,30,0.4393132736199706,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,covariates_LR,original_unmatched,44,14,30,0.3321061371931386,0.5261904761904762
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,covariates_LR,length_only_matched,44,14,30,0.4491772191982018,0.5928571428571429
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,covariates_LR,covariate_only_matched,44,14,30,0.3920041419397981,0.5333333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,covariates_LR,fully_matched,44,14,30,0.4440751783818754,0.5904761904761904
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,covariates_LR,original_unmatched,44,14,30,0.3306788996314472,0.5238095238095237
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,covariates_LR,length_only_matched,44,14,30,0.4335087896657694,0.6023809523809524
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,covariates_LR,covariate_only_matched,44,14,30,0.3924801475594373,0.5333333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,covariates_LR,fully_matched,44,14,30,0.4393132736199706,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,covariates_LR,original_unmatched,44,14,30,0.3399969215110455,0.5309523809523811
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,covariates_LR,length_only_matched,44,14,30,0.4167096867306694,0.5928571428571429
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,covariates_LR,covariate_only_matched,44,14,30,0.3879478687720725,0.55
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,covariates_LR,fully_matched,44,14,30,0.4497164592844803,0.5952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,covariates_LR,original_unmatched,44,14,30,0.3332205902889015,0.5261904761904762
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,covariates_LR,length_only_matched,44,14,30,0.4409005752072722,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,covariates_LR,covariate_only_matched,44,14,30,0.3975456155648955,0.5452380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,covariates_LR,fully_matched,44,14,30,0.4440751783818754,0.5904761904761904
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,covariates_LR,original_unmatched,44,14,30,0.3361626605339274,0.5261904761904762
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,covariates_LR,length_only_matched,44,14,30,0.4804600083510107,0.6333333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,covariates_LR,covariate_only_matched,44,14,30,0.3793578870942316,0.5357142857142857
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,covariates_LR,fully_matched,44,14,30,0.4455901264663723,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,covariates_LR,original_unmatched,44,14,30,0.3574183502009471,0.5571428571428572
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,covariates_LR,length_only_matched,44,14,30,0.4182402989755673,0.5952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,covariates_LR,covariate_only_matched,44,14,30,0.3808407529678538,0.5333333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,covariates_LR,fully_matched,44,14,30,0.4146263533973361,0.5904761904761905
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,covariates_LR,original_unmatched,44,14,30,0.3574930770613882,0.5571428571428572
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,covariates_LR,length_only_matched,44,14,30,0.4376692826902654,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,covariates_LR,covariate_only_matched,44,14,30,0.4034369640397693,0.5499999999999999
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,covariates_LR,fully_matched,44,14,30,0.4393132736199706,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,covariates_LR,original_unmatched,44,14,30,0.3388419427900676,0.5380952380952382
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,covariates_LR,length_only_matched,44,14,30,0.4249440759014758,0.5976190476190476
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,covariates_LR,covariate_only_matched,44,14,30,0.3776014743948495,0.5380952380952382
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,covariates_LR,fully_matched,44,14,30,0.4393132736199706,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,covariates_LR,original_unmatched,44,14,30,0.3324288943001611,0.5238095238095238
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,covariates_LR,length_only_matched,44,14,30,0.4335087896657694,0.6023809523809524
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,covariates_LR,covariate_only_matched,44,14,30,0.3953654864776133,0.5380952380952382
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,covariates_LR,fully_matched,44,14,30,0.4393132736199706,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,descriptors35_LR,original_unmatched,44,14,30,0.5291172346529489,0.5833333333333333
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,descriptors35_LR,length_only_matched,44,14,30,0.4368394548730212,0.6095238095238095
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,descriptors35_LR,covariate_only_matched,44,14,30,0.4555997087181755,0.5857142857142857
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,descriptors35_LR,fully_matched,44,14,30,0.3488477958211988,0.4666666666666666
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,descriptors35_LR,original_unmatched,44,14,30,0.4029193374539498,0.5523809523809524
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,descriptors35_LR,length_only_matched,44,14,30,0.5391287923135786,0.6404761904761904
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,descriptors35_LR,covariate_only_matched,44,14,30,0.5029310585012593,0.6285714285714286
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,descriptors35_LR,fully_matched,44,14,30,0.3550931650248931,0.4809523809523809
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,descriptors35_LR,original_unmatched,44,14,30,0.528041792373177,0.5952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,descriptors35_LR,length_only_matched,44,14,30,0.5178485960290908,0.6238095238095238
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,descriptors35_LR,covariate_only_matched,44,14,30,0.5078517606424583,0.6261904761904762
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,descriptors35_LR,fully_matched,44,14,30,0.3582114627794202,0.480952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,descriptors35_LR,original_unmatched,44,14,30,0.5148181320595113,0.5642857142857143
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,descriptors35_LR,length_only_matched,44,14,30,0.4415358310072009,0.5595238095238095
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,descriptors35_LR,covariate_only_matched,44,14,30,0.4989687977761191,0.6285714285714286
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,descriptors35_LR,fully_matched,44,14,30,0.448431866194095,0.5119047619047619
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,descriptors35_LR,original_unmatched,44,14,30,0.4427625843979227,0.5952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,descriptors35_LR,length_only_matched,44,14,30,0.5062568347811756,0.6428571428571429
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,descriptors35_LR,covariate_only_matched,44,14,30,0.4626985867891183,0.5833333333333334
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,descriptors35_LR,fully_matched,44,14,30,0.3553727465544746,0.4785714285714285
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,descriptors35_LR,original_unmatched,44,14,30,0.4372978874822192,0.5571428571428572
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,descriptors35_LR,length_only_matched,44,14,30,0.4069251825213313,0.5761904761904761
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,descriptors35_LR,covariate_only_matched,44,14,30,0.5034674412581389,0.6166666666666666
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,descriptors35_LR,fully_matched,44,14,30,0.3638928464439971,0.4976190476190476
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,descriptors35_LR,original_unmatched,44,14,30,0.3749351940597518,0.5047619047619047
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,descriptors35_LR,length_only_matched,44,14,30,0.366981539189415,0.5380952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,descriptors35_LR,covariate_only_matched,44,14,30,0.481175383475533,0.5928571428571429
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,descriptors35_LR,fully_matched,44,14,30,0.4035588791541986,0.4928571428571429
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,descriptors35_LR,original_unmatched,44,14,30,0.5347053105981676,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,descriptors35_LR,length_only_matched,44,14,30,0.4578313859962274,0.5880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,descriptors35_LR,covariate_only_matched,44,14,30,0.4705525849539088,0.6
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,descriptors35_LR,fully_matched,44,14,30,0.4153066272044677,0.5047619047619047
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,descriptors35_LR,original_unmatched,44,14,30,0.5122724289077671,0.5476190476190477
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,descriptors35_LR,length_only_matched,44,14,30,0.4657429182187662,0.6
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,descriptors35_LR,covariate_only_matched,44,14,30,0.5011062976094088,0.6047619047619047
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,descriptors35_LR,fully_matched,44,14,30,0.3508612277988768,0.4809523809523809
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,descriptors35_LR,original_unmatched,44,14,30,0.5425642785398882,0.6023809523809525
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,descriptors35_LR,length_only_matched,44,14,30,0.4709561949349898,0.6095238095238096
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,descriptors35_LR,covariate_only_matched,44,14,30,0.467318722252277,0.5857142857142856
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,descriptors35_LR,fully_matched,44,14,30,0.356850054853372,0.4761904761904762
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,ESM_LR,original_unmatched,44,14,30,0.4212108382954705,0.5404761904761906
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,ESM_LR,length_only_matched,44,14,30,0.4372994207961123,0.5952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,ESM_LR,covariate_only_matched,44,14,30,0.3061332479322943,0.4571428571428571
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1042,ESM_LR,fully_matched,44,14,30,0.3058820564056509,0.4595238095238095
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,ESM_LR,original_unmatched,44,14,30,0.396940679053579,0.5523809523809524
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,ESM_LR,length_only_matched,44,14,30,0.4843324345144586,0.5857142857142857
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,ESM_LR,covariate_only_matched,44,14,30,0.3690609412412036,0.5404761904761904
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1043,ESM_LR,fully_matched,44,14,30,0.3384944969890789,0.4857142857142857
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,ESM_LR,original_unmatched,44,14,30,0.4819644369832339,0.5785714285714285
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,ESM_LR,length_only_matched,44,14,30,0.4704436163180004,0.5761904761904761
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,ESM_LR,covariate_only_matched,44,14,30,0.3417882516093798,0.4404761904761904
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1044,ESM_LR,fully_matched,44,14,30,0.3344937068077606,0.4809523809523809
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,ESM_LR,original_unmatched,44,14,30,0.4409859031202787,0.5357142857142857
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,ESM_LR,length_only_matched,44,14,30,0.3621313969507494,0.4976190476190475
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,ESM_LR,covariate_only_matched,44,14,30,0.3368628791553706,0.5
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1045,ESM_LR,fully_matched,44,14,30,0.3312170710854131,0.4809523809523809
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,ESM_LR,original_unmatched,44,14,30,0.4731040368330284,0.5738095238095238
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,ESM_LR,length_only_matched,44,14,30,0.5231924165933777,0.6285714285714287
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,ESM_LR,covariate_only_matched,44,14,30,0.3494473896503085,0.5166666666666666
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1046,ESM_LR,fully_matched,44,14,30,0.3374611174326486,0.4809523809523809
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,ESM_LR,original_unmatched,44,14,30,0.4459598501524964,0.5642857142857143
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,ESM_LR,length_only_matched,44,14,30,0.3519122780691224,0.5142857142857142
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,ESM_LR,covariate_only_matched,44,14,30,0.3281888904354829,0.4880952380952381
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1047,ESM_LR,fully_matched,44,14,30,0.3457384048853562,0.4928571428571427
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,ESM_LR,original_unmatched,44,14,30,0.4020039079463817,0.5047619047619047
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,ESM_LR,length_only_matched,44,14,30,0.4334361238917889,0.5619047619047619
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,ESM_LR,covariate_only_matched,44,14,30,0.3444101258863657,0.4928571428571428
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1048,ESM_LR,fully_matched,44,14,30,0.330848988211652,0.4571428571428572
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,ESM_LR,original_unmatched,44,14,30,0.4349437016101141,0.5761904761904761
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,ESM_LR,length_only_matched,44,14,30,0.3515651302257415,0.5
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,ESM_LR,covariate_only_matched,44,14,30,0.3143926010888885,0.4666666666666667
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1049,ESM_LR,fully_matched,44,14,30,0.3286039547863314,0.469047619047619
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,ESM_LR,original_unmatched,44,14,30,0.4486333740315892,0.5166666666666666
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,ESM_LR,length_only_matched,44,14,30,0.5338485593923776,0.6285714285714286
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,ESM_LR,covariate_only_matched,44,14,30,0.2806182866554383,0.3952380952380952
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1050,ESM_LR,fully_matched,44,14,30,0.3385121326199288,0.5142857142857143
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,ESM_LR,original_unmatched,44,14,30,0.332910897059275,0.4785714285714285
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,ESM_LR,length_only_matched,44,14,30,0.4821200925986743,0.5571428571428572
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,ESM_LR,covariate_only_matched,44,14,30,0.3726650056850391,0.4976190476190476
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,1051,ESM_LR,fully_matched,44,14,30,0.3321706138360381,0.4738095238095238
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,covariates_LR,original_unmatched,44,12,32,0.2950070957795472,0.5651041666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,covariates_LR,length_only_matched,44,12,32,0.236103408021371,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,covariates_LR,covariate_only_matched,44,12,32,0.3192846944781966,0.5130208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,covariates_LR,fully_matched,44,12,32,0.2372832168624702,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,covariates_LR,original_unmatched,44,12,32,0.2953252932339676,0.5677083333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,covariates_LR,length_only_matched,44,12,32,0.2399393868573499,0.3958333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,covariates_LR,covariate_only_matched,44,12,32,0.3196218087364359,0.5104166666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,covariates_LR,fully_matched,44,12,32,0.2379552598732229,0.3932291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,covariates_LR,original_unmatched,44,12,32,0.2971206223495955,0.5729166666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,covariates_LR,length_only_matched,44,12,32,0.2434010433607314,0.3958333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,covariates_LR,covariate_only_matched,44,12,32,0.328085143241437,0.5182291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,covariates_LR,fully_matched,44,12,32,0.2372832168624702,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,covariates_LR,original_unmatched,44,12,32,0.3010823627696692,0.5807291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,covariates_LR,length_only_matched,44,12,32,0.2430846522691687,0.3984375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,covariates_LR,covariate_only_matched,44,12,32,0.3181326624041098,0.5182291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,covariates_LR,fully_matched,44,12,32,0.2399393868573499,0.3958333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,covariates_LR,original_unmatched,44,12,32,0.300049751449279,0.5755208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,covariates_LR,length_only_matched,44,12,32,0.236103408021371,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,covariates_LR,covariate_only_matched,44,12,32,0.3173401620458592,0.5130208333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,covariates_LR,fully_matched,44,12,32,0.2379552598732229,0.3932291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,covariates_LR,original_unmatched,44,12,32,0.2996393613266678,0.578125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,covariates_LR,length_only_matched,44,12,32,0.2448459406389621,0.4010416666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,covariates_LR,covariate_only_matched,44,12,32,0.3255785769610107,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,covariates_LR,fully_matched,44,12,32,0.2392673438465972,0.3932291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,covariates_LR,original_unmatched,44,12,32,0.2988400912953343,0.5651041666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,covariates_LR,length_only_matched,44,12,32,0.2430846522691687,0.3984375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,covariates_LR,covariate_only_matched,44,12,32,0.3226134094125099,0.5208333333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,covariates_LR,fully_matched,44,12,32,0.2430846522691687,0.3984375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,covariates_LR,original_unmatched,44,12,32,0.2988563669695047,0.5651041666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,covariates_LR,length_only_matched,44,12,32,0.2362250158042691,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,covariates_LR,covariate_only_matched,44,12,32,0.3135012871801489,0.5052083333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,covariates_LR,fully_matched,44,12,32,0.2372832168624702,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,covariates_LR,original_unmatched,44,12,32,0.2934164025221872,0.5598958333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,covariates_LR,length_only_matched,44,12,32,0.2426150238247119,0.3984375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,covariates_LR,covariate_only_matched,44,12,32,0.3237471610239964,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,covariates_LR,fully_matched,44,12,32,0.2379552598732229,0.3932291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,covariates_LR,original_unmatched,44,12,32,0.3019826837130936,0.5807291666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,covariates_LR,length_only_matched,44,12,32,0.2439641064237945,0.3984375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,covariates_LR,covariate_only_matched,44,12,32,0.3159193881895031,0.5078125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,covariates_LR,fully_matched,44,12,32,0.2372832168624702,0.390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,descriptors35_LR,original_unmatched,44,12,32,0.3214756225447015,0.4661458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,descriptors35_LR,length_only_matched,44,12,32,0.3001351608549751,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,descriptors35_LR,covariate_only_matched,44,12,32,0.3091222930038719,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,descriptors35_LR,fully_matched,44,12,32,0.3232043754213409,0.4322916666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,descriptors35_LR,original_unmatched,44,12,32,0.3124753629397592,0.4921875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,descriptors35_LR,length_only_matched,44,12,32,0.3085101091755756,0.4453124999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,descriptors35_LR,covariate_only_matched,44,12,32,0.3106091098157661,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,descriptors35_LR,fully_matched,44,12,32,0.3009065119944452,0.4296875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,descriptors35_LR,original_unmatched,44,12,32,0.3252051022659732,0.4661458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,descriptors35_LR,length_only_matched,44,12,32,0.3014073191393285,0.4557291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,descriptors35_LR,covariate_only_matched,44,12,32,0.3166065845632409,0.4661458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,descriptors35_LR,fully_matched,44,12,32,0.3038829957636119,0.4322916666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,descriptors35_LR,original_unmatched,44,12,32,0.344156656821243,0.4921875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,descriptors35_LR,length_only_matched,44,12,32,0.298882155033282,0.4609374999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,descriptors35_LR,covariate_only_matched,44,12,32,0.3072802881095415,0.4557291666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,descriptors35_LR,fully_matched,44,12,32,0.3037430479192164,0.4453125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,descriptors35_LR,original_unmatched,44,12,32,0.3177967013493329,0.4947916666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,descriptors35_LR,length_only_matched,44,12,32,0.299506417896322,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,descriptors35_LR,covariate_only_matched,44,12,32,0.3052232689427811,0.4348958333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,descriptors35_LR,fully_matched,44,12,32,0.298955453793387,0.4244791666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,descriptors35_LR,original_unmatched,44,12,32,0.3264130969050674,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,descriptors35_LR,length_only_matched,44,12,32,0.2946395535211324,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,descriptors35_LR,covariate_only_matched,44,12,32,0.3080448191327524,0.4505208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,descriptors35_LR,fully_matched,44,12,32,0.2971036019415352,0.4296875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,descriptors35_LR,original_unmatched,44,12,32,0.3502431020876143,0.4791666666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,descriptors35_LR,length_only_matched,44,12,32,0.3095143694677411,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,descriptors35_LR,covariate_only_matched,44,12,32,0.3117499773122028,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,descriptors35_LR,fully_matched,44,12,32,0.3017545990925323,0.4348958333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,descriptors35_LR,original_unmatched,44,12,32,0.3174052019351132,0.4739583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,descriptors35_LR,length_only_matched,44,12,32,0.3060229674006763,0.4713541666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,descriptors35_LR,covariate_only_matched,44,12,32,0.310751682133261,0.4765624999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,descriptors35_LR,fully_matched,44,12,32,0.309022943891365,0.4401041666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,descriptors35_LR,original_unmatched,44,12,32,0.3721808858624312,0.4921875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,descriptors35_LR,length_only_matched,44,12,32,0.3038657439973229,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,descriptors35_LR,covariate_only_matched,44,12,32,0.3058588659644351,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,descriptors35_LR,fully_matched,44,12,32,0.3095234443918654,0.4427083333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,descriptors35_LR,original_unmatched,44,12,32,0.324274489944862,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,descriptors35_LR,length_only_matched,44,12,32,0.3008520909836699,0.4557291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,descriptors35_LR,covariate_only_matched,44,12,32,0.3365629157967868,0.4687499999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,descriptors35_LR,fully_matched,44,12,32,0.3045951844331176,0.4348958333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,ESM_LR,original_unmatched,44,12,32,0.5451336894998422,0.6614583333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,ESM_LR,length_only_matched,44,12,32,0.4549736751399155,0.5182291666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,ESM_LR,covariate_only_matched,44,12,32,0.3229116571906134,0.5494791666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1042,ESM_LR,fully_matched,44,12,32,0.2784336946836946,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,ESM_LR,original_unmatched,44,12,32,0.4167166845480389,0.6458333333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,ESM_LR,length_only_matched,44,12,32,0.4359440434075268,0.5703125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,ESM_LR,covariate_only_matched,44,12,32,0.3411012823664954,0.5572916666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1043,ESM_LR,fully_matched,44,12,32,0.3119530026960491,0.4661458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,ESM_LR,original_unmatched,44,12,32,0.4516626331691311,0.6484375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,ESM_LR,length_only_matched,44,12,32,0.3637177581417295,0.4895833333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,ESM_LR,covariate_only_matched,44,12,32,0.3868025174059656,0.5885416666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1044,ESM_LR,fully_matched,44,12,32,0.301527589064536,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,ESM_LR,original_unmatched,44,12,32,0.5614383774593278,0.6744791666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,ESM_LR,length_only_matched,44,12,32,0.3944510259824484,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,ESM_LR,covariate_only_matched,44,12,32,0.311219273824843,0.5364583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1045,ESM_LR,fully_matched,44,12,32,0.305638969925354,0.4557291666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,ESM_LR,original_unmatched,44,12,32,0.4415073352573352,0.640625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,ESM_LR,length_only_matched,44,12,32,0.4093077549318999,0.5911458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,ESM_LR,covariate_only_matched,44,12,32,0.3842560645159346,0.5729166666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1046,ESM_LR,fully_matched,44,12,32,0.2887410262410262,0.4505208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,ESM_LR,original_unmatched,44,12,32,0.6072758396287808,0.6927083333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,ESM_LR,length_only_matched,44,12,32,0.3192890899077109,0.515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,ESM_LR,covariate_only_matched,44,12,32,0.3515470817457402,0.5442708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1047,ESM_LR,fully_matched,44,12,32,0.2931536603599554,0.4739583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,ESM_LR,original_unmatched,44,12,32,0.5219889848312671,0.6822916666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,ESM_LR,length_only_matched,44,12,32,0.3605306528730641,0.5052083333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,ESM_LR,covariate_only_matched,44,12,32,0.4139041320075803,0.6119791666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1048,ESM_LR,fully_matched,44,12,32,0.3012705570998104,0.4453125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,ESM_LR,original_unmatched,44,12,32,0.585602427808723,0.6380208333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,ESM_LR,length_only_matched,44,12,32,0.4181081376964229,0.5625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,ESM_LR,covariate_only_matched,44,12,32,0.3655101379891534,0.5442708333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1049,ESM_LR,fully_matched,44,12,32,0.3116822654340186,0.4557291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,ESM_LR,original_unmatched,44,12,32,0.4753427445524158,0.6510416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,ESM_LR,length_only_matched,44,12,32,0.5079272377696491,0.6536458333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,ESM_LR,covariate_only_matched,44,12,32,0.3632766924128343,0.609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1050,ESM_LR,fully_matched,44,12,32,0.3242808590908523,0.4869791666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,ESM_LR,original_unmatched,44,12,32,0.5277913888922892,0.6770833333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,ESM_LR,length_only_matched,44,12,32,0.4543051080331781,0.5416666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,ESM_LR,covariate_only_matched,44,12,32,0.373145353748802,0.578125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,1051,ESM_LR,fully_matched,44,12,32,0.2816159859338623,0.4479166666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,covariates_LR,original_unmatched,44,12,32,0.2718253245927731,0.5052083333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,covariates_LR,length_only_matched,44,12,32,0.2264822250321914,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,covariates_LR,covariate_only_matched,44,12,32,0.3272212024147045,0.5182291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,covariates_LR,fully_matched,44,12,32,0.2277460392496347,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,covariates_LR,original_unmatched,44,12,32,0.2733159793342018,0.5104166666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,covariates_LR,length_only_matched,44,12,32,0.2303182038681703,0.3567708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,covariates_LR,covariate_only_matched,44,12,32,0.3275583166729438,0.515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,covariates_LR,fully_matched,44,12,32,0.2283340768840433,0.3541666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,covariates_LR,original_unmatched,44,12,32,0.2744414911355701,0.515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,covariates_LR,length_only_matched,44,12,32,0.2334475668940971,0.3567708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,covariates_LR,covariate_only_matched,44,12,32,0.3360216511779449,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,covariates_LR,fully_matched,44,12,32,0.2277460392496347,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,covariates_LR,original_unmatched,44,12,32,0.2788094367864104,0.5260416666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,covariates_LR,length_only_matched,44,12,32,0.2336263887977474,0.359375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,covariates_LR,covariate_only_matched,44,12,32,0.3260691703406177,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,covariates_LR,fully_matched,44,12,32,0.2303182038681703,0.3567708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,covariates_LR,original_unmatched,44,12,32,0.277834226299917,0.5208333333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,covariates_LR,length_only_matched,44,12,32,0.2264822250321914,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,covariates_LR,covariate_only_matched,44,12,32,0.3252766699823671,0.5182291666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,covariates_LR,fully_matched,44,12,32,0.2283340768840433,0.3541666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,covariates_LR,original_unmatched,44,12,32,0.2790087988278777,0.5286458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,covariates_LR,length_only_matched,44,12,32,0.235211538957459,0.3645833333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,covariates_LR,covariate_only_matched,44,12,32,0.3335150848975187,0.5286458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,covariates_LR,fully_matched,44,12,32,0.2297301662337617,0.3541666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,covariates_LR,original_unmatched,44,12,32,0.2740008242093681,0.4973958333333332
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,covariates_LR,length_only_matched,44,12,32,0.2336263887977474,0.359375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,covariates_LR,covariate_only_matched,44,12,32,0.3270776951267956,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,covariates_LR,fully_matched,44,12,32,0.2336263887977474,0.359375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,covariates_LR,original_unmatched,44,12,32,0.2745639419695483,0.5
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,covariates_LR,length_only_matched,44,12,32,0.2266878381914336,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,covariates_LR,covariate_only_matched,44,12,32,0.3169735094023712,0.5078125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,covariates_LR,fully_matched,44,12,32,0.2277460392496347,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,covariates_LR,original_unmatched,44,12,32,0.2697586920383357,0.4973958333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,covariates_LR,length_only_matched,44,12,32,0.2320739405204707,0.3567708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,covariates_LR,covariate_only_matched,44,12,32,0.3344614467382821,0.53125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,covariates_LR,fully_matched,44,12,32,0.2283340768840433,0.3541666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,covariates_LR,original_unmatched,44,12,32,0.279692886430636,0.5260416666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,covariates_LR,length_only_matched,44,12,32,0.2339480673945976,0.359375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,covariates_LR,covariate_only_matched,44,12,32,0.3238558961260111,0.5130208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,covariates_LR,fully_matched,44,12,32,0.2277460392496347,0.3515625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,descriptors35_LR,original_unmatched,44,12,32,0.3220386856077645,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,descriptors35_LR,length_only_matched,44,12,32,0.3024385559215281,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,descriptors35_LR,covariate_only_matched,44,12,32,0.3134964947918668,0.4765625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,descriptors35_LR,fully_matched,44,12,32,0.3297451498727949,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,descriptors35_LR,original_unmatched,44,12,32,0.3096242428915768,0.4791666666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,descriptors35_LR,length_only_matched,44,12,32,0.3095902381968811,0.4505208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,descriptors35_LR,covariate_only_matched,44,12,32,0.3161465099610094,0.484375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,descriptors35_LR,fully_matched,44,12,32,0.3075368921806662,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,descriptors35_LR,original_unmatched,44,12,32,0.3262944268847096,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,descriptors35_LR,length_only_matched,44,12,32,0.300878218610228,0.453125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,descriptors35_LR,covariate_only_matched,44,12,32,0.3199834908813237,0.4817708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,descriptors35_LR,fully_matched,44,12,32,0.3093562287216786,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,descriptors35_LR,original_unmatched,44,12,32,0.343000895797061,0.4869791666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,descriptors35_LR,length_only_matched,44,12,32,0.301185550099835,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,descriptors35_LR,covariate_only_matched,44,12,32,0.308819489648743,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,descriptors35_LR,fully_matched,44,12,32,0.3087383419115277,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,descriptors35_LR,original_unmatched,44,12,32,0.3160316179090248,0.4869791666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,descriptors35_LR,length_only_matched,44,12,32,0.2990162218178906,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,descriptors35_LR,covariate_only_matched,44,12,32,0.3085301472496594,0.4505208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,descriptors35_LR,fully_matched,44,12,32,0.3061605466232862,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,descriptors35_LR,original_unmatched,44,12,32,0.3247831775119901,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,descriptors35_LR,length_only_matched,44,12,32,0.2979530495977864,0.4739583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,descriptors35_LR,covariate_only_matched,44,12,32,0.3121664956682221,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,descriptors35_LR,fully_matched,44,12,32,0.3038237601191321,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,descriptors35_LR,original_unmatched,44,12,32,0.3513827652699604,0.484375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,descriptors35_LR,length_only_matched,44,12,32,0.3118200405234121,0.4713541666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,descriptors35_LR,covariate_only_matched,44,12,32,0.3144996434869164,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,descriptors35_LR,fully_matched,44,12,32,0.3077043203319653,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,descriptors35_LR,original_unmatched,44,12,32,0.3161939704607238,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,descriptors35_LR,length_only_matched,44,12,32,0.3066156653617953,0.4739583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,descriptors35_LR,covariate_only_matched,44,12,32,0.3124365436865436,0.4843749999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,descriptors35_LR,fully_matched,44,12,32,0.3150768969423468,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,descriptors35_LR,original_unmatched,44,12,32,0.3702847589663043,0.484375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,descriptors35_LR,length_only_matched,44,12,32,0.3054481036679178,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,descriptors35_LR,covariate_only_matched,44,12,32,0.3075112536462345,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,descriptors35_LR,fully_matched,44,12,32,0.3150519223710013,0.46875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,descriptors35_LR,original_unmatched,44,12,32,0.326577885011415,0.4817708333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,descriptors35_LR,length_only_matched,44,12,32,0.3041655870603239,0.4713541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,descriptors35_LR,covariate_only_matched,44,12,32,0.3382464174802885,0.4765624999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,descriptors35_LR,fully_matched,44,12,32,0.3105983244759695,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,ESM_LR,original_unmatched,44,12,32,0.5254683834894275,0.6145833333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,ESM_LR,length_only_matched,44,12,32,0.4474990649071531,0.4921875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,ESM_LR,covariate_only_matched,44,12,32,0.3220716034271726,0.546875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1042,ESM_LR,fully_matched,44,12,32,0.2817296245421245,0.4765624999999999
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,ESM_LR,original_unmatched,44,12,32,0.3937175041475427,0.6015625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,ESM_LR,length_only_matched,44,12,32,0.4186261049395404,0.5338541666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,ESM_LR,covariate_only_matched,44,12,32,0.3353139662343516,0.5390625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1043,ESM_LR,fully_matched,44,12,32,0.3145329820562142,0.4765625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,ESM_LR,original_unmatched,44,12,32,0.4367609132674112,0.609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,ESM_LR,length_only_matched,44,12,32,0.3612724652552602,0.4791666666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,ESM_LR,covariate_only_matched,44,12,32,0.3822247197247198,0.5729166666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1044,ESM_LR,fully_matched,44,12,32,0.3021889647259116,0.4739583333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,ESM_LR,original_unmatched,44,12,32,0.5362209029167624,0.6171875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,ESM_LR,length_only_matched,44,12,32,0.3902029196208826,0.5078125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,ESM_LR,covariate_only_matched,44,12,32,0.2987931854557721,0.5052083333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1045,ESM_LR,fully_matched,44,12,32,0.3070006256987745,0.4609375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,ESM_LR,original_unmatched,44,12,32,0.4145526541359874,0.578125
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,ESM_LR,length_only_matched,44,12,32,0.3899316408499034,0.546875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,ESM_LR,covariate_only_matched,44,12,32,0.378042954854549,0.5520833333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1046,ESM_LR,fully_matched,44,12,32,0.2907283076400723,0.4583333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,ESM_LR,original_unmatched,44,12,32,0.5815925360043007,0.640625
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,ESM_LR,length_only_matched,44,12,32,0.3186634642820852,0.5130208333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,ESM_LR,covariate_only_matched,44,12,32,0.3458333147574634,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1047,ESM_LR,fully_matched,44,12,32,0.2945966618029569,0.4791666666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,ESM_LR,original_unmatched,44,12,32,0.5115904735749127,0.6484375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,ESM_LR,length_only_matched,44,12,32,0.352856749978573,0.4791666666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,ESM_LR,covariate_only_matched,44,12,32,0.4075978029925398,0.5885416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1048,ESM_LR,fully_matched,44,12,32,0.3057025278014119,0.4635416666666667
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,ESM_LR,original_unmatched,44,12,32,0.5773374489421356,0.6067708333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,ESM_LR,length_only_matched,44,12,32,0.4141222970170339,0.546875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,ESM_LR,covariate_only_matched,44,12,32,0.3600590357169305,0.5234375
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1049,ESM_LR,fully_matched,44,12,32,0.3135333812557226,0.4635416666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,ESM_LR,original_unmatched,44,12,32,0.4562568021934471,0.6041666666666666
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,ESM_LR,length_only_matched,44,12,32,0.4625147798571911,0.5911458333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,ESM_LR,covariate_only_matched,44,12,32,0.3550449312398967,0.5833333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1050,ESM_LR,fully_matched,44,12,32,0.324942234752228,0.4895833333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,ESM_LR,original_unmatched,44,12,32,0.5166728634189249,0.6458333333333333
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,ESM_LR,length_only_matched,44,12,32,0.4471925420125662,0.5208333333333334
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,ESM_LR,covariate_only_matched,44,12,32,0.366059336317957,0.5546875
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,1051,ESM_LR,fully_matched,44,12,32,0.284345988663865,0.4583333333333333

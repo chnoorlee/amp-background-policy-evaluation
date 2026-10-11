@@ -1,0 +1,15 @@
+{
+  "all_regenerated": true,
+  "binding_sha256": "574d153505201cb9a4c7f9fb20ef0d0277f76db8cda96f2acb8f9b289e4cb293",
+  "dependencies": {
+    "align": "e9b99bc9453129e581924a14fc4fabc8af57eda9263021fb8b228a46730fb339",
+    "prepare": "48f746aa02390f04b6bbd94b3bf68901f0fc7bd23a97851b0db2b1c6a48c971f"
+  },
+  "n_vectors": 26685,
+  "output_sha256": {
+    "features/embedding_metadata.json": "9ecdc99397a5522a76e369f7e1786be2e46f20812a440a09bd1488841a340f29",
+    "features/external.npz": "40210a0e0afdc667f466a5f01b9dcbc5afc8bcf3b4665f090eff9817823e198a",
+    "features/training.npz": "9f2a23aeb9abc1d5972f76f424a4e0c2b400e6d2264d34f2fa057258befd57a3"
+  },
+  "status": "complete"
+}

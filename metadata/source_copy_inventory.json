@@ -1,0 +1,344 @@
+{
+  "files": [
+    {
+      "path": "code/bib_alignments.py",
+      "source_sha256": "e0a64e9c039409f3da2eb417462a6a8dd99cfff17e3e0a5c0654a7c12c3a2752",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_assay_transfer.py",
+      "source_sha256": "8605e4e9fb7333f85862a99862aad4267997c35799b524dc4337cef392e5d1a3",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_background_assay_transfer.py",
+      "source_sha256": "778eb510724a5770a27a73cad59253b6dee8e6e1ff0e411521644f2d45d9fb11",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_background_esm.py",
+      "source_sha256": "fb15ae123b752e7acc569af4e9eed48adbe8e106f7b33069710ed5f88383ef06",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_background_robustness.py",
+      "source_sha256": "ba07402aa86b3a188da2e8cb7f2044077e5ef942ce2699230da73c68fc42d837",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_benchmark.py",
+      "source_sha256": "3111a4afd371b55897f80911166e9dba9211fd18f30871ab3112f299b00758db",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_bmc_reproducibility.py",
+      "source_sha256": "a07111d85d92fe6276a85f6e27cec9cd0460fa6940b0a14eb2fb287d6f01e5e8",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_endpoint_influence.py",
+      "source_sha256": "cb9e16d39dc091174662d8ffd5eb76e65cc113c70b096db69becc0f28b3866d6",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_extension_package.py",
+      "source_sha256": "4cd3b14264f4a038ca548de45664d3dfe93931ebc97eacba57984749be57c158",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_extension_reporting.py",
+      "source_sha256": "608da026a65d02a6f36df000d5514830fae0ab06791e63cf6bd8ece8f54eb43f",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_external_data.py",
+      "source_sha256": "3b53f7c9abebb67285912a14ab0c23c9326836fc9c26066d16c50446eda24188",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_external_evaluation.py",
+      "source_sha256": "3fc336e6545850d9df70f5a1bd619a7abdd092d7d779d47f6d598f6738cd7455",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_independent_source.py",
+      "source_sha256": "73a6eaa0ab3159c4f8c016328882462d523a977dceb3b076d96cd8d08dc23ad9",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_matchability_audit.py",
+      "source_sha256": "23d7a8f064b1d7efe5049c491574c16b677da0d26e20b3d4f2a1b92d9989b772",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_package.py",
+      "source_sha256": "0693f7aeaa40bda2f96ebeaea0f972ea9ccbf73b0e69753420780c8c72370477",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_reporting.py",
+      "source_sha256": "a7f7a32543eed2b22392609819754fe4fcec49ae9e47f7794c919c1c340881f7",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_reuse_control.py",
+      "source_sha256": "acc1705de9c845a0af3bacb6cbd7d182d2acb2b6def35bb588bd4c5751ff29fe",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_screening_utility.py",
+      "source_sha256": "df40500532312124ac9e6c8ce1e50b835fd2214a438cb76bce028d7f8143b449",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_sensitivity.py",
+      "source_sha256": "2aec1a91308eb11fa1393e5b5e3c0bbcfbd6bce2ccd1924af0dfeeb7899e28ec",
+      "transformation": "none"
+    },
+    {
+      "path": "code/bib_sensitivity_reporting.py",
+      "source_sha256": "9859aa6649c9624e72ea0f1c7ad3301188ccf88902e0893f91b1700d91e336dd",
+      "transformation": "none"
+    },
+    {
+      "path": "code/feature_extraction.py",
+      "source_sha256": "a475c2edd17f2b7d62cee9ac9630464e8f2b9ddc36b1782c684b0aba3c092136",
+      "transformation": "none"
+    },
+    {
+      "path": "code/real_data_pipeline.py",
+      "source_sha256": "1099f5aced5dccc5ac0cbaaf281dff89bcc2714baf9ee308189e41e6e296918d",
+      "transformation": "none"
+    },
+    {
+      "path": "code/reproducibility_data.py",
+      "source_sha256": "40721d36bec54c6b51d1e471a8b3567f456cad737121d71b1a7a55d6da30f599",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/Table_S1.csv",
+      "source_sha256": "fbf74292485e84ac3f3fe76c345914da99edb1f4a1182e4f43c9f7d783594a41",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/cohorts.csv",
+      "source_sha256": "a001d6d444bcc06bf3f06987a5e6f9ccd55174702289f37c6e22ed03ae3ea453",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/component_influence.csv",
+      "source_sha256": "4c9720284967ba1be47aef578121a14a459444ac1c7788e766ba44e2309ebe9a",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/endpoint_membership.csv",
+      "source_sha256": "17c3f4d22ccedbb7a95c7a52620298de947a519c0b98667f53237e57be0d29fc",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/endpoint_summary.csv",
+      "source_sha256": "974a09980d36fe46fec3029c85fb4ffee7ee8129a5c714fde04653c155e502bf",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/evaluation_protocol.json",
+      "source_sha256": "ed8a46f966774d80181ba802c3b790283dedd048fc591319c0cb9c3c32f3b859",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/evaluation_receipt.json",
+      "source_sha256": "b0ef5b2181c66938fed25cb9eba44d3bcaf4593ceb83b711c5d169b1df905b9d",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/nagarajan2019_curated_measurements.csv",
+      "source_sha256": "63d5d9d7f61a379cd17e1a68aa7265b8372d90e6f69b6ee36463645b3da64278",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/per_model_metrics.csv",
+      "source_sha256": "0aa46e24fdeb37da349e32671b0e190e4a7a352f3c063aa8dfc1fff46c4e8247",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/prediction_receipt.json",
+      "source_sha256": "cd251e9d2ba115af2f0770344ee23dba1d216b35802d520653a2f7bccba32b50",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/probabilities.csv",
+      "source_sha256": "19f89f7e1aa62bc122eb0e5238e53725e871fc2408787f6f23ac07b51df5eaa1",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/screening_per_model.csv",
+      "source_sha256": "cf4fff4ea59627d1419b0909b81aef702c26507b010ad997df0f965ba369de26",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/stability_pairs.csv",
+      "source_sha256": "bc0cc5ce75d77ea0797382ad68b867542b597ccdea69693817dd526ed4d78196",
+      "transformation": "none"
+    },
+    {
+      "path": "data/bib_revision/independent_source_20261011/universe.csv",
+      "source_sha256": "e4df27adff048730fe648286db69b66284ca6eb6678f7b3f7560870a5fad55a7",
+      "transformation": "none"
+    },
+    {
+      "path": "docs/bib_revision/endpoint_influence_protocol_20261011.md",
+      "source_sha256": "fe564aa844a184160e7cb8fe95c3915268af16a21883e85b859dbf1db3ab6e13",
+      "transformation": "none"
+    },
+    {
+      "path": "docs/bib_revision/external_source_audit_20261011.md",
+      "source_sha256": "39cef10bbb17413a455861ef7b6a38e88dde868619c81e2c82ec39a05d97114f",
+      "transformation": "none"
+    },
+    {
+      "path": "docs/bib_revision/reuse_control_protocol_20261011.md",
+      "source_sha256": "e2fa06ca782e5bbb8fcb0265a67bb823a6f76fd7f1d54556569dbbf6c645e1d6",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/endpoint_influence.csv",
+      "source_sha256": "3a73690ca768e05aed4aa77eda027e3b7ac901059cb0dc2da091ea0992c47850",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/endpoint_influence.pdf",
+      "source_sha256": "2d6fda2e8230a88e8bc10f7c71eb139e7d9c892582978306b2be8b809f68dd16",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/outcome_availability.csv",
+      "source_sha256": "4788c26d1442b0836c984640fa137b92430c57d8b451aad0c04c5f6afe523151",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/endpoint_influence_20261011/source_availability.csv",
+      "source_sha256": "1779eae19e363e3dcbee565c12a4ea2061dffd382af53cf31f7a7127bca84f56",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/extension_report_20260914/original_primary_contrasts.csv",
+      "source_sha256": "fdea03723aa9611cefaebf65f8a8095f365e97d590b92cbd53363b3430cb2c18",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/extension_report_20260914/original_primary_endpoint_metrics.csv",
+      "source_sha256": "00ab1f5cc3b647858d577d3a6ff5cdb471999a978fe6d5646e05ca98f3108c27",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/extension_report_20260914/repeated_primary_contrasts.csv",
+      "source_sha256": "2cc26b8de482623287ba617b26a5fcd5e75f381e0ac373eb306a3c58a73a0da1",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/extension_report_20260914/repeated_primary_endpoint_metrics.csv",
+      "source_sha256": "cc97dbfa9abedecb84446f8f3a815ccfa765a7cece199b92ed87620d24917d51",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/extension_report_20260914/source_admission.csv",
+      "source_sha256": "09513e02dcf519a618c7f208cd6d2db51d82c2f052776cb79a5bebde3680b25b",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/candidate_support_summary.csv",
+      "source_sha256": "20c8d1de87e20b4d93dc5d936ed1c74b15b32e5410af5809de3c8527794881e6",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/group_summary.csv",
+      "source_sha256": "4f6b88fbf98eacdd33a57b140a573a550c76fb4911c07312768cb59d7ca3b411",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/matchability_audit_20261011/standardized_differences.csv",
+      "source_sha256": "5ad5b6a7b5c4c6a7f329080f6d1c590a3a614c6701dcbbc311bdda85d9d30860",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/align_receipt.json",
+      "source_sha256": "e9b99bc9453129e581924a14fc4fabc8af57eda9263021fb8b228a46730fb339",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/analysis/endpoint_summary.csv",
+      "source_sha256": "de65cfd43a1de477e08841502d0042cf8b532da99e5099f86086329b90b7c830",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/analysis/paired_contrasts.csv",
+      "source_sha256": "97bb22419dee4814457a4754603e76af948a6bf29f2f986499c2832d35a28838",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/analysis/stability_summary.csv",
+      "source_sha256": "bdafc93c055c9d5421a1cfb03fd3190a6619cbf7550fe70d076e7f38f6a2653a",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/analyze_receipt.json",
+      "source_sha256": "78057f87fce4e5edd8711076c1f4aac7af65661dfd7d72b11504f3957a407fe3",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/features_receipt.json",
+      "source_sha256": "196a9ecd970fa0210774dd55b9b4c3ec79a0e6400f06eb5aadcf8f8885c41e93",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/prepare_receipt.json",
+      "source_sha256": "48f746aa02390f04b6bbd94b3bf68901f0fc7bd23a97851b0db2b1c6a48c971f",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/prepared/background_overlap.csv",
+      "source_sha256": "4dac4af8bbb798bdb4b913e1dedf9c1c7cb6bf13b6821b987177c58ebf264637",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/prepared/covariates.csv",
+      "source_sha256": "4cf14e6d14eb1b98e2ae0b3f66a24e42a5c3cbc3056a3e4b3a14dabe64dcfd19",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/protocol_binding.json",
+      "source_sha256": "574d153505201cb9a4c7f9fb20ef0d0277f76db8cda96f2acb8f9b289e4cb293",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/reuse_control_20261011/train_receipt.json",
+      "source_sha256": "d45b8f52e113a5806a0329ae23f046149ef5660cdd469c29b2eea2ef510f3c0f",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/candidate_stability_summary.csv",
+      "source_sha256": "96a4ca0f0dd02a5b61cfa9eb5605537bb6dd9bf837d4ce1f298c66099a8be545",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/rank_stability_summary.csv",
+      "source_sha256": "751153ab4a3ef9fe8fb8fe8ac996425d0ce2789b1abc83c0bbc58b549721ed32",
+      "transformation": "none"
+    },
+    {
+      "path": "results/bib_revision/screening_utility_20261011/screening_summary.csv",
+      "source_sha256": "9b59348253e59ce96eac06940fd1d95dd742d508388ff6949423c677a627efcb",
+      "transformation": "none"
+    },
+    {
+      "path": "tests/test_bib_endpoint_influence.py",
+      "source_sha256": "4e63b1ab80435590b14e403fa1fa113c42ed5c781fd1b57c9ea6783d924d6447",
+      "transformation": "none"
+    },
+    {
+      "path": "tests/test_bib_reuse_control.py",
+      "source_sha256": "9b369c891e70642fe60e6f469a9751551792bd23bd6ca3253751a10b10c167c2",
+      "transformation": "none"
+    }
+  ]
+}

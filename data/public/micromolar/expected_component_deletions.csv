@@ -1,0 +1,871 @@
+study_id,assay_id,species,strain,metric,omitted_component70,n_removed,n_removed_positive,n_removed_negative,n_remaining,n_remaining_positive,n_remaining_negative,n_remaining_components,full_mean,deleted_mean,change_from_full,strict_sign_flip,undefined_reason,is_exhaustive,ranking_comparison_informative,n_defined_pairs
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,4,1,0,1,43,21,22,43,-0.1210338659373434,-0.1226580999304872,-0.0016242339931438,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,5,1,1,0,43,20,23,43,-0.1210338659373434,-0.0968879103952621,0.0241459555420813,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,8,1,1,0,43,20,23,43,-0.1210338659373434,-0.1018596967788132,0.0191741691585302,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,13,1,0,1,43,21,22,43,-0.1210338659373434,-0.1334056466250275,-0.0123717806876841,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,14,1,1,0,43,20,23,43,-0.1210338659373434,-0.117417262993381,0.0036166029439624,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,21,1,0,1,43,21,22,43,-0.1210338659373434,-0.1205910576836058,0.0004428082537375,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,25,1,1,0,43,20,23,43,-0.1210338659373434,-0.1221344081785245,-0.0011005422411811,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,27,1,1,0,43,20,23,43,-0.1210338659373434,-0.1399493716316458,-0.0189155056943024,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,32,1,0,1,43,21,22,43,-0.1210338659373434,-0.1289082991917627,-0.0078744332544193,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,34,1,0,1,43,21,22,43,-0.1210338659373434,-0.1111045242614758,0.0099293416758675,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,39,1,1,0,43,20,23,43,-0.1210338659373434,-0.1195281949473113,0.001505670990032,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,40,1,1,0,43,20,23,43,-0.1210338659373434,-0.1071889098826313,0.013844956054712,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,41,1,0,1,43,21,22,43,-0.1210338659373434,-0.1208126488817935,0.0002212170555498,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,44,1,1,0,43,20,23,43,-0.1210338659373434,-0.1300728268999895,-0.0090389609626461,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,45,1,0,1,43,21,22,43,-0.1210338659373434,-0.1148365464336579,0.0061973195036855,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,46,1,0,1,43,21,22,43,-0.1210338659373434,-0.1461555446696391,-0.0251216787322957,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,48,1,1,0,43,20,23,43,-0.1210338659373434,-0.1007028852119531,0.0203309807253902,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,49,1,0,1,43,21,22,43,-0.1210338659373434,-0.1116344308623367,0.0093994350750066,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,50,1,1,0,43,20,23,43,-0.1210338659373434,-0.1402527350700712,-0.0192188691327278,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,51,1,1,0,43,20,23,43,-0.1210338659373434,-0.1260163204877958,-0.0049824545504524,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,52,1,0,1,43,21,22,43,-0.1210338659373434,-0.1153806811425874,0.0056531847947559,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,53,1,1,0,43,20,23,43,-0.1210338659373434,-0.1186956580256373,0.002338207911706,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,54,1,0,1,43,21,22,43,-0.1210338659373434,-0.1211397035504805,-0.0001058376131371,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,55,1,0,1,43,21,22,43,-0.1210338659373434,-0.1327602002633139,-0.0117263343259705,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,56,1,0,1,43,21,22,43,-0.1210338659373434,-0.122259593343045,-0.0012257274057016,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,57,1,0,1,43,21,22,43,-0.1210338659373434,-0.1210338659373433,4.163336342344337e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,58,1,0,1,43,21,22,43,-0.1210338659373434,-0.1234224783981231,-0.0023886124607797,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,59,1,1,0,43,20,23,43,-0.1210338659373434,-0.1217107440175035,-0.0006768780801601,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,60,1,1,0,43,20,23,43,-0.1210338659373434,-0.127830139995404,-0.0067962740580605,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,61,1,1,0,43,20,23,43,-0.1210338659373434,-0.126009758834061,-0.0049758928967176,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,62,1,1,0,43,20,23,43,-0.1210338659373434,-0.1263090079735604,-0.0052751420362169,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,63,1,1,0,43,20,23,43,-0.1210338659373434,-0.1244015090336081,-0.0033676430962646,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,64,1,1,0,43,20,23,43,-0.1210338659373434,-0.1260864536067094,-0.005052587669366,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,65,1,1,0,43,20,23,43,-0.1210338659373434,-0.1284383032715735,-0.0074044373342301,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,66,1,0,1,43,21,22,43,-0.1210338659373434,-0.1182361578415836,0.0027977080957597,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,67,1,0,1,43,21,22,43,-0.1210338659373434,-0.1298628924622207,-0.0088290265248773,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,68,1,1,0,43,20,23,43,-0.1210338659373434,-0.1213174067955661,-0.0002835408582227,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,69,1,0,1,43,21,22,43,-0.1210338659373434,-0.1043343226845554,0.0166995432527879,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,70,1,0,1,43,21,22,43,-0.1210338659373434,-0.1120995840396068,0.0089342818977365,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,71,1,0,1,43,21,22,43,-0.1210338659373434,-0.115492823236241,0.0055410427011023,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,72,1,1,0,43,20,23,43,-0.1210338659373434,-0.1256266069362514,-0.004592740998908,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,77,1,0,1,43,21,22,43,-0.1210338659373434,-0.1146952566233244,0.0063386093140189,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,78,1,0,1,43,21,22,43,-0.1210338659373434,-0.104834973706211,0.0161988922311323,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,AP,81,1,0,1,43,21,22,43,-0.1210338659373434,-0.1155694559750295,0.0054644099623138,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,4,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,5,1,1,0,43,20,23,43,-0.1599999999999999,-0.0599999999999999,0.0999999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,8,1,1,0,43,20,23,43,-0.1599999999999999,-0.13,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,13,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,14,1,1,0,43,20,23,43,-0.1599999999999999,-0.1499999999999999,0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,21,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,25,1,1,0,43,20,23,43,-0.1599999999999999,-0.14,0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,27,1,1,0,43,20,23,43,-0.1599999999999999,-0.1799999999999999,-0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,32,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,34,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,39,1,1,0,43,20,23,43,-0.1599999999999999,-0.15,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,40,1,1,0,43,20,23,43,-0.1599999999999999,-0.0799999999999999,0.0799999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,41,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,44,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,45,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,46,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,48,1,1,0,43,20,23,43,-0.1599999999999999,-0.0699999999999999,0.09,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,49,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,50,1,1,0,43,20,23,43,-0.1599999999999999,-0.2099999999999999,-0.0499999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,51,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,52,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,53,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,54,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,55,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,56,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,57,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,58,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,59,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,60,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,61,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,62,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,63,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,64,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,65,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,66,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,67,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,68,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,69,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,70,1,0,1,43,21,22,43,-0.1599999999999999,-0.1499999999999999,0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,71,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,72,1,1,0,43,20,23,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,77,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,78,1,0,1,43,21,22,43,-0.1599999999999999,-0.1299999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@10,81,1,0,1,43,21,22,43,-0.1599999999999999,-0.1599999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,4,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,5,1,1,0,43,20,23,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,8,1,1,0,43,20,23,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,13,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,14,1,1,0,43,20,23,43,-0.0799999999999999,-0.0599999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,21,1,0,1,43,21,22,43,-0.0799999999999999,-0.0849999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,25,1,1,0,43,20,23,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,27,1,1,0,43,20,23,43,-0.0799999999999999,-0.125,-0.045,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,32,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,34,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,39,1,1,0,43,20,23,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,40,1,1,0,43,20,23,43,-0.0799999999999999,-0.0549999999999999,0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,41,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,44,1,1,0,43,20,23,43,-0.0799999999999999,-0.125,-0.045,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,45,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,46,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,48,1,1,0,43,20,23,43,-0.0799999999999999,-0.0599999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,49,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,50,1,1,0,43,20,23,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,51,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,52,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,53,1,1,0,43,20,23,43,-0.0799999999999999,-0.0649999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,54,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,55,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,56,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,57,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,58,1,0,1,43,21,22,43,-0.0799999999999999,-0.095,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,59,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,60,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,61,1,1,0,43,20,23,43,-0.0799999999999999,-0.11,-0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,62,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,63,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,64,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,65,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,66,1,0,1,43,21,22,43,-0.0799999999999999,-0.095,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,67,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,68,1,1,0,43,20,23,43,-0.0799999999999999,-0.0699999999999999,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,69,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,70,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,71,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,72,1,1,0,43,20,23,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,77,1,0,1,43,21,22,43,-0.0799999999999999,-0.0799999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,78,1,0,1,43,21,22,43,-0.0799999999999999,-0.105,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,P@20,81,1,0,1,43,21,22,43,-0.0799999999999999,-0.0849999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,4,1,0,1,43,18,25,43,-0.0849859171415712,-0.0869310598849393,-0.001945142743368,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,5,1,1,0,43,17,26,43,-0.0849859171415712,-0.0568945716890905,0.0280913454524807,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,8,1,1,0,43,17,26,43,-0.0849859171415712,-0.061273143905033,0.0237127732365382,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,13,1,0,1,43,18,25,43,-0.0849859171415712,-0.0962987334647772,-0.0113128163232059,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,14,1,1,0,43,17,26,43,-0.0849859171415712,-0.0796970732054493,0.0052888439361219,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,21,1,0,1,43,18,25,43,-0.0849859171415712,-0.0847253184659271,0.0002605986756441,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,25,1,1,0,43,17,26,43,-0.0849859171415712,-0.0831838475804425,0.0018020695611287,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,27,1,1,0,43,17,26,43,-0.0849859171415712,-0.1065016570225017,-0.0215157398809305,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,32,1,0,1,43,18,25,43,-0.0849859171415712,-0.0927791928450097,-0.0077932757034384,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,34,1,0,1,43,18,25,43,-0.0849859171415712,-0.0698377773504803,0.0151481397910909,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,39,1,1,0,43,17,26,43,-0.0849859171415712,-0.0835952009329723,0.0013907162085989,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,40,1,1,0,43,17,26,43,-0.0849859171415712,-0.0684950677101299,0.0164908494314412,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,41,1,0,1,43,18,25,43,-0.0849859171415712,-0.0847661288418056,0.0002197882997656,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,44,1,1,0,43,17,26,43,-0.0849859171415712,-0.0948643842237344,-0.0098784670821632,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,45,1,0,1,43,18,25,43,-0.0849859171415712,-0.0800980611232383,0.0048878560183329,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,46,1,0,1,43,18,25,43,-0.0849859171415712,-0.1078316045109742,-0.0228456873694029,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,48,1,0,1,43,18,25,43,-0.0849859171415712,-0.1069625481094604,-0.0219766309678892,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,49,1,0,1,43,18,25,43,-0.0849859171415712,-0.0752659855805742,0.009719931560997,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,50,1,1,0,43,17,26,43,-0.0849859171415712,-0.1072145895978901,-0.0222286724563188,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,51,1,1,0,43,17,26,43,-0.0849859171415712,-0.0886957927790795,-0.0037098756375082,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,52,1,0,1,43,18,25,43,-0.0849859171415712,-0.0806123302513297,0.0043735868902414,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,53,1,1,0,43,17,26,43,-0.0849859171415712,-0.0801795514540747,0.0048063656874965,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,54,1,0,1,43,18,25,43,-0.0849859171415712,-0.0849963457844303,-1.0428642859078296e-05,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,55,1,0,1,43,18,25,43,-0.0849859171415712,-0.0959156634243393,-0.010929746282768,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,56,1,0,1,43,18,25,43,-0.0849859171415712,-0.0858495352936629,-0.0008636181520917,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,57,1,0,1,43,18,25,43,-0.0849859171415712,-0.0849859171415712,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,58,1,0,1,43,18,25,43,-0.0849859171415712,-0.0875492580018474,-0.0025633408602761,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,59,1,0,1,43,18,25,43,-0.0849859171415712,-0.0879150403068888,-0.0029291231653175,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,60,1,1,0,43,17,26,43,-0.0849859171415712,-0.0911105995423326,-0.0061246824007613,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,61,1,1,0,43,17,26,43,-0.0849859171415712,-0.0901709376671502,-0.0051850205255789,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,62,1,1,0,43,17,26,43,-0.0849859171415712,-0.0890697258428063,-0.004083808701235,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,63,1,1,0,43,17,26,43,-0.0849859171415712,-0.0875343369950177,-0.0025484198534464,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,64,1,1,0,43,17,26,43,-0.0849859171415712,-0.0888338742941149,-0.0038479571525436,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,65,1,0,1,43,18,25,43,-0.0849859171415712,-0.0824651116923343,0.0025208054492368,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,66,1,0,1,43,18,25,43,-0.0849859171415712,-0.0818746025871249,0.0031113145544463,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,67,1,0,1,43,18,25,43,-0.0849859171415712,-0.0936327678269925,-0.0086468506854213,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,68,1,1,0,43,17,26,43,-0.0849859171415712,-0.0833501299015327,0.0016357872400385,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,69,1,0,1,43,18,25,43,-0.0849859171415712,-0.0681807916743167,0.0168051254672544,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,70,1,0,1,43,18,25,43,-0.0849859171415712,-0.0768645193157024,0.0081213978258688,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,71,1,0,1,43,18,25,43,-0.0849859171415712,-0.0785926758460908,0.0063932412954803,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,72,1,1,0,43,17,26,43,-0.0849859171415712,-0.0885824181126374,-0.0035965009710662,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,77,1,0,1,43,18,25,43,-0.0849859171415712,-0.0799235949322792,0.0050623222092919,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,78,1,0,1,43,18,25,43,-0.0849859171415712,-0.0634492276285972,0.021536689512974,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),AP,81,1,0,1,43,18,25,43,-0.0849859171415712,-0.0799240317865425,0.0050618853550286,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,4,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,5,1,1,0,43,17,26,43,-0.0699999999999999,0.03,0.0999999999999999,True,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,8,1,1,0,43,17,26,43,-0.0699999999999999,-0.04,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,13,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,14,1,1,0,43,17,26,43,-0.0699999999999999,-0.0599999999999999,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,21,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,25,1,1,0,43,17,26,43,-0.0699999999999999,-0.05,0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,27,1,1,0,43,17,26,43,-0.0699999999999999,-0.0899999999999999,-0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,32,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,34,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,39,1,1,0,43,17,26,43,-0.0699999999999999,-0.06,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,40,1,1,0,43,17,26,43,-0.0699999999999999,0.0099999999999999,0.0799999999999999,True,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,41,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,44,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,45,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,46,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,48,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,49,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,50,1,1,0,43,17,26,43,-0.0699999999999999,-0.12,-0.05,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,51,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,52,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,53,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,54,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,55,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,56,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,57,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,58,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,59,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,60,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,61,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,62,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,63,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,64,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,65,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,66,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,67,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,68,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,69,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,70,1,0,1,43,18,25,43,-0.0699999999999999,-0.0599999999999999,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,71,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,72,1,1,0,43,17,26,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,77,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,78,1,0,1,43,18,25,43,-0.0699999999999999,-0.0399999999999999,0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@10,81,1,0,1,43,18,25,43,-0.0699999999999999,-0.0699999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,4,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,5,1,1,0,43,17,26,43,-0.0349999999999999,-0.06,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,8,1,1,0,43,17,26,43,-0.0349999999999999,-0.06,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,13,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,14,1,1,0,43,17,26,43,-0.0349999999999999,-0.0149999999999999,0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,21,1,0,1,43,18,25,43,-0.0349999999999999,-0.0399999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,25,1,1,0,43,17,26,43,-0.0349999999999999,-0.06,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,27,1,1,0,43,17,26,43,-0.0349999999999999,-0.08,-0.045,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,32,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,34,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,39,1,1,0,43,17,26,43,-0.0349999999999999,-0.06,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,40,1,1,0,43,17,26,43,-0.0349999999999999,-0.0099999999999999,0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,41,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,44,1,1,0,43,17,26,43,-0.0349999999999999,-0.08,-0.045,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,45,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,46,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,48,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,49,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,50,1,1,0,43,17,26,43,-0.0349999999999999,-0.06,-0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,51,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,52,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,53,1,1,0,43,17,26,43,-0.0349999999999999,-0.0199999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,54,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,55,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,56,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,57,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,58,1,0,1,43,18,25,43,-0.0349999999999999,-0.0499999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,59,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,60,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,61,1,1,0,43,17,26,43,-0.0349999999999999,-0.065,-0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,62,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,63,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,64,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,65,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,66,1,0,1,43,18,25,43,-0.0349999999999999,-0.0499999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,67,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,68,1,1,0,43,17,26,43,-0.0349999999999999,-0.0249999999999999,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,69,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,70,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,71,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,72,1,1,0,43,17,26,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,77,1,0,1,43,18,25,43,-0.0349999999999999,-0.0349999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,78,1,0,1,43,18,25,43,-0.0349999999999999,-0.0599999999999999,-0.0249999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),P@20,81,1,0,1,43,18,25,43,-0.0349999999999999,-0.0399999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,4,1,0,1,43,14,29,43,-0.0955235082025588,-0.0957723821425557,-0.0002488739399969,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,5,1,1,0,43,13,30,43,-0.0955235082025588,-0.0588373670187409,0.0366861411838179,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,8,1,1,0,43,13,30,43,-0.0955235082025588,-0.0609528087665356,0.0345706994360231,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,13,1,0,1,43,14,29,43,-0.0955235082025588,-0.1053621244998044,-0.0098386162972455,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,14,1,1,0,43,13,30,43,-0.0955235082025588,-0.0904587634521658,0.0050647447503929,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,21,1,0,1,43,14,29,43,-0.0955235082025588,-0.0955296129189223,-6.104716363503071e-06,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,25,1,1,0,43,13,30,43,-0.0955235082025588,-0.0914553617690886,0.0040681464334701,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,27,1,1,0,43,13,30,43,-0.0955235082025588,-0.1224379978788022,-0.0269144896762433,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,32,1,0,1,43,14,29,43,-0.0955235082025588,-0.1007456879944767,-0.0052221797919179,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,34,1,0,1,43,14,29,43,-0.0955235082025588,-0.0831653573365592,0.0123581508659995,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,39,1,0,1,43,14,29,43,-0.0955235082025588,-0.0957929083569674,-0.0002694001544086,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,40,1,1,0,43,13,30,43,-0.0955235082025588,-0.0765507547920743,0.0189727534104844,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,41,1,0,1,43,14,29,43,-0.0955235082025588,-0.0953534449986045,0.0001700632039543,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,44,1,0,1,43,14,29,43,-0.0955235082025588,-0.0920673261134871,0.0034561820890716,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,45,1,0,1,43,14,29,43,-0.0955235082025588,-0.0910457790143679,0.0044777291881909,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,46,1,0,1,43,14,29,43,-0.0955235082025588,-0.1231851986064005,-0.0276616904038416,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,48,1,0,1,43,14,29,43,-0.0955235082025588,-0.1147499767019532,-0.0192264684993944,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,49,1,0,1,43,14,29,43,-0.0955235082025588,-0.0876192647853996,0.0079042434171591,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,50,1,1,0,43,13,30,43,-0.0955235082025588,-0.1228162354882619,-0.0272927272857031,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,51,1,0,1,43,14,29,43,-0.0955235082025588,-0.0962158110937389,-0.0006923028911801,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,52,1,0,1,43,14,29,43,-0.0955235082025588,-0.0915613363319764,0.0039621718705823,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,53,1,1,0,43,13,30,43,-0.0955235082025588,-0.0911698168103974,0.0043536913921613,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,54,1,0,1,43,14,29,43,-0.0955235082025588,-0.0956026980082905,-7.918980573171086e-05,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,55,1,0,1,43,14,29,43,-0.0955235082025588,-0.1040079572252739,-0.008484449022715,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,56,1,0,1,43,14,29,43,-0.0955235082025588,-0.0963679085404736,-0.0008444003379148,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,57,1,0,1,43,14,29,43,-0.0955235082025588,-0.0955235082025588,2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,58,1,0,1,43,14,29,43,-0.0955235082025588,-0.0963121227423529,-0.0007886145397941,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,59,1,0,1,43,14,29,43,-0.0955235082025588,-0.0980572153523389,-0.0025337071497801,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,60,1,0,1,43,14,29,43,-0.0955235082025588,-0.0948045398339758,0.0007189683685829,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,61,1,1,0,43,13,30,43,-0.0955235082025588,-0.1020051806557139,-0.006481672453155,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,62,1,1,0,43,13,30,43,-0.0955235082025588,-0.1019649434298501,-0.0064414352272912,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,63,1,1,0,43,13,30,43,-0.0955235082025588,-0.1011365479812669,-0.0056130397787081,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,64,1,1,0,43,13,30,43,-0.0955235082025588,-0.1016399989348773,-0.0061164907323184,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,65,1,1,0,43,13,30,43,-0.0955235082025588,-0.1062598778198598,-0.010736369617301,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,66,1,0,1,43,14,29,43,-0.0955235082025588,-0.0928705978550461,0.0026529103475126,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,67,1,0,1,43,14,29,43,-0.0955235082025588,-0.1024232736143806,-0.0068997654118217,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,68,1,0,1,43,14,29,43,-0.0955235082025588,-0.0977691285938782,-0.0022456203913194,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,69,1,0,1,43,14,29,43,-0.0955235082025588,-0.0820175961366092,0.0135059120659495,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,70,1,0,1,43,14,29,43,-0.0955235082025588,-0.0892157453536292,0.0063077628489296,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,71,1,0,1,43,14,29,43,-0.0955235082025588,-0.090307288302296,0.0052162199002627,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,72,1,1,0,43,13,30,43,-0.0955235082025588,-0.102332129599908,-0.0068086213973492,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,77,1,0,1,43,14,29,43,-0.0955235082025588,-0.0911070087061445,0.0044164994964142,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,78,1,0,1,43,14,29,43,-0.0955235082025588,-0.0768761108687413,0.0186473973338174,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,AP,81,1,0,1,43,14,29,43,-0.0955235082025588,-0.0915431878680275,0.0039803203345312,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,4,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,5,1,1,0,43,13,30,43,-0.09,0.01,0.1,True,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,8,1,1,0,43,13,30,43,-0.09,-0.0599999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,13,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,14,1,1,0,43,13,30,43,-0.09,-0.08,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,21,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,25,1,1,0,43,13,30,43,-0.09,-0.0699999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,27,1,1,0,43,13,30,43,-0.09,-0.11,-0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,32,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,34,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,39,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,40,1,1,0,43,13,30,43,-0.09,-0.0099999999999999,0.08,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,41,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,44,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,45,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,46,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,48,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,49,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,50,1,1,0,43,13,30,43,-0.09,-0.14,-0.05,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,51,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,52,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,53,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,54,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,55,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,56,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,57,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,58,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,59,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,60,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,61,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,62,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,63,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,64,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,65,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,66,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,67,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,68,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,69,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,70,1,0,1,43,14,29,43,-0.09,-0.08,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,71,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,72,1,1,0,43,13,30,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,77,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,78,1,0,1,43,14,29,43,-0.09,-0.06,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@10,81,1,0,1,43,14,29,43,-0.09,-0.09,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,4,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,5,1,1,0,43,13,30,43,-0.06,-0.0699999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,8,1,1,0,43,13,30,43,-0.06,-0.0699999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,13,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,14,1,1,0,43,13,30,43,-0.06,-0.03,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,21,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,25,1,1,0,43,13,30,43,-0.06,-0.0699999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,27,1,1,0,43,13,30,43,-0.06,-0.105,-0.045,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,32,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,34,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,39,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,40,1,1,0,43,13,30,43,-0.06,-0.0199999999999999,0.04,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,41,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,44,1,0,1,43,14,29,43,-0.06,-0.065,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,45,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,46,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,48,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,49,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,50,1,1,0,43,13,30,43,-0.06,-0.0699999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,51,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,52,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,53,1,1,0,43,13,30,43,-0.06,-0.0349999999999999,0.025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,54,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,55,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,56,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,57,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,58,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,59,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,60,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,61,1,1,0,43,13,30,43,-0.06,-0.0749999999999999,-0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,62,1,1,0,43,13,30,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,63,1,1,0,43,13,30,43,-0.06,-0.055,0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,64,1,1,0,43,13,30,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,65,1,1,0,43,13,30,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,66,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,67,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,68,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,69,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,70,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,71,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,72,1,1,0,43,13,30,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,77,1,0,1,43,14,29,43,-0.06,-0.06,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,78,1,0,1,43,14,29,43,-0.06,-0.07,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,P@20,81,1,0,1,43,14,29,43,-0.06,-0.065,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,4,1,0,1,43,12,31,43,-0.2136162495117992,-0.2140718402737674,-0.0004555907619682,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,5,1,0,1,43,12,31,43,-0.2136162495117992,-0.2432441319412216,-0.0296278824294224,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,8,1,1,0,43,11,32,43,-0.2136162495117992,-0.178559693857173,0.0350565556546261,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,13,1,0,1,43,12,31,43,-0.2136162495117992,-0.2248686352007943,-0.0112523856889951,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,14,1,0,1,43,12,31,43,-0.2136162495117992,-0.2183132168548202,-0.004696967343021,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,21,1,0,1,43,12,31,43,-0.2136162495117992,-0.2126583238052837,0.0009579257065154,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,25,1,1,0,43,11,32,43,-0.2136162495117992,-0.2089788201853903,0.0046374293264088,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,27,1,0,1,43,12,31,43,-0.2136162495117992,-0.2068455584970615,0.0067706910147376,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,32,1,0,1,43,12,31,43,-0.2136162495117992,-0.221049358116013,-0.0074331086042138,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,34,1,0,1,43,12,31,43,-0.2136162495117992,-0.2015687471408368,0.0120475023709623,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,39,1,1,0,43,11,32,43,-0.2136162495117992,-0.2199764589103017,-0.0063602093985025,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,40,1,1,0,43,11,32,43,-0.2136162495117992,-0.1945962066145667,0.0190200428972324,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,41,1,0,1,43,12,31,43,-0.2136162495117992,-0.2134576871439345,0.0001585623678646,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,44,1,0,1,43,12,31,43,-0.2136162495117992,-0.211330854796882,0.0022853947149171,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,45,1,0,1,43,12,31,43,-0.2136162495117992,-0.2094965504640316,0.0041196990477676,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,46,1,1,0,43,11,32,43,-0.2136162495117992,-0.1921409610748039,0.0214752884369952,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,48,1,0,1,43,12,31,43,-0.2136162495117992,-0.2396469357597863,-0.0260306862479871,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,49,1,0,1,43,12,31,43,-0.2136162495117992,-0.2072461053170985,0.0063701441947006,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,50,1,0,1,43,12,31,43,-0.2136162495117992,-0.2007446997929891,0.01287154971881,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,51,1,0,1,43,12,31,43,-0.2136162495117992,-0.2138314135491731,-0.0002151640373738,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,52,1,0,1,43,12,31,43,-0.2136162495117992,-0.2098151801407796,0.0038010693710195,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,53,1,1,0,43,11,32,43,-0.2136162495117992,-0.2160178450616553,-0.0024015955498561,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,54,1,0,1,43,12,31,43,-0.2136162495117992,-0.2133249344046788,0.0002913151071203,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,55,1,0,1,43,12,31,43,-0.2136162495117992,-0.2248865287660308,-0.0112702792542316,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,56,1,1,0,43,11,32,43,-0.2136162495117992,-0.2299345970686584,-0.0163183475568592,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,57,1,1,0,43,11,32,43,-0.2136162495117992,-0.2328025267181792,-0.0191862772063799,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,58,1,1,0,43,11,32,43,-0.2136162495117992,-0.2188500435072645,-0.0052337939954653,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,59,1,0,1,43,12,31,43,-0.2136162495117992,-0.2145998765036666,-0.0009836269918674,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,60,1,0,1,43,12,31,43,-0.2136162495117992,-0.2122397389945121,0.001376510517287,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,61,1,0,1,43,12,31,43,-0.2136162495117992,-0.212534469212596,0.0010817802992031,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,62,1,0,1,43,12,31,43,-0.2136162495117992,-0.2136281648760968,-1.191536429767659e-05,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,63,1,0,1,43,12,31,43,-0.2136162495117992,-0.2121124018951629,0.0015038476166362,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,64,1,0,1,43,12,31,43,-0.2136162495117992,-0.2137356281085601,-0.0001193785967609,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,65,1,0,1,43,12,31,43,-0.2136162495117992,-0.2113716704144029,0.0022445790973962,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,66,1,0,1,43,12,31,43,-0.2136162495117992,-0.2127300250184459,0.0008862244933532,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,67,1,1,0,43,11,32,43,-0.2136162495117992,-0.2077057412410956,0.0059105082707035,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,68,1,1,0,43,11,32,43,-0.2136162495117992,-0.2212840666044832,-0.007667817092684,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,69,1,0,1,43,12,31,43,-0.2136162495117992,-0.2012830995763069,0.0123331499354922,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,70,1,0,1,43,12,31,43,-0.2136162495117992,-0.2092827089808399,0.0043335405309592,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,71,1,0,1,43,12,31,43,-0.2136162495117992,-0.2086012017719757,0.0050150477398235,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,72,1,1,0,43,11,32,43,-0.2136162495117992,-0.2299913722622357,-0.0163751227504365,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,77,1,0,1,43,12,31,43,-0.2136162495117992,-0.2095111113959313,0.0041051381158679,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,78,1,0,1,43,12,31,43,-0.2136162495117992,-0.1950262387233284,0.0185900107884707,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,81,1,0,1,43,12,31,43,-0.2136162495117992,-0.2112832706229434,0.0023329788888557,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,4,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,5,1,0,1,43,12,31,43,-0.0999999999999999,-0.1299999999999999,-0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,8,1,1,0,43,11,32,43,-0.0999999999999999,-0.1,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,13,1,0,1,43,12,31,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,14,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,21,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,25,1,1,0,43,11,32,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,27,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,32,1,0,1,43,12,31,43,-0.0999999999999999,-0.1099999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,34,1,0,1,43,12,31,43,-0.0999999999999999,-0.1099999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,39,1,1,0,43,11,32,43,-0.0999999999999999,-0.13,-0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,40,1,1,0,43,11,32,43,-0.0999999999999999,-0.05,0.0499999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,41,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,44,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,45,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,46,1,1,0,43,11,32,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,48,1,0,1,43,12,31,43,-0.0999999999999999,-0.1299999999999999,-0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,49,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,50,1,0,1,43,12,31,43,-0.0999999999999999,-0.0899999999999999,0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,51,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,52,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,53,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,54,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,55,1,0,1,43,12,31,43,-0.0999999999999999,-0.1199999999999999,-0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,56,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,57,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,58,1,1,0,43,11,32,43,-0.0999999999999999,-0.09,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,59,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,60,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,61,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,62,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,63,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,64,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,65,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,66,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,67,1,1,0,43,11,32,43,-0.0999999999999999,-0.09,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,68,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,69,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,70,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,71,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,72,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,77,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,78,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,81,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,4,1,0,1,43,12,31,43,-0.175,-0.18,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,5,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,8,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,13,1,0,1,43,12,31,43,-0.175,-0.19,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,14,1,0,1,43,12,31,43,-0.175,-0.185,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,21,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,25,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,27,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,32,1,0,1,43,12,31,43,-0.175,-0.19,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,34,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,39,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,40,1,1,0,43,11,32,43,-0.175,-0.1399999999999999,0.035,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,41,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,44,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,45,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,46,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,48,1,0,1,43,12,31,43,-0.175,-0.19,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,49,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,50,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,51,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,52,1,0,1,43,12,31,43,-0.175,-0.1699999999999999,0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,53,1,1,0,43,11,32,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,54,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,55,1,0,1,43,12,31,43,-0.175,-0.19,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,56,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,57,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,58,1,1,0,43,11,32,43,-0.175,-0.1449999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,59,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,60,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,61,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,62,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,63,1,0,1,43,12,31,43,-0.175,-0.18,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,64,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,65,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,66,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,67,1,1,0,43,11,32,43,-0.175,-0.1399999999999999,0.035,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,68,1,1,0,43,11,32,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,69,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,70,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,71,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,72,1,1,0,43,11,32,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,77,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,78,1,0,1,43,12,31,43,-0.175,-0.175,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,81,1,0,1,43,12,31,43,-0.175,-0.1599999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,4,1,0,1,43,12,31,43,-0.193086918315157,-0.193088391705437,-1.4733902799768384e-06,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,5,1,0,1,43,12,31,43,-0.193086918315157,-0.2209767853107424,-0.0278898669955854,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,8,1,1,0,43,11,32,43,-0.193086918315157,-0.1570436481126045,0.0360432702025524,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,13,1,0,1,43,12,31,43,-0.193086918315157,-0.2030843821621017,-0.0099974638469447,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,14,1,0,1,43,12,31,43,-0.193086918315157,-0.1970810710226467,-0.0039941527074896,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,21,1,0,1,43,12,31,43,-0.193086918315157,-0.1925708768454377,0.0005160414697192,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,25,1,1,0,43,11,32,43,-0.193086918315157,-0.1874627744408218,0.0056241438743352,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,27,1,0,1,43,12,31,43,-0.193086918315157,-0.1862977756452215,0.0067891426699354,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,32,1,0,1,43,12,31,43,-0.193086918315157,-0.1990597892633115,-0.0059728709481545,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,34,1,0,1,43,12,31,43,-0.193086918315157,-0.1793014005103576,0.0137855178047994,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,39,1,1,0,43,11,32,43,-0.193086918315157,-0.1984604131657332,-0.0053734948505762,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,40,1,1,0,43,11,32,43,-0.193086918315157,-0.1732740111373779,0.0198129071777791,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,41,1,0,1,43,12,31,43,-0.193086918315157,-0.1929283559472923,0.0001585623678647,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,44,1,0,1,43,12,31,43,-0.193086918315157,-0.1906724434042754,0.0024144749108816,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,45,1,0,1,43,12,31,43,-0.193086918315157,-0.1892798084403977,0.0038071098747592,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,46,1,1,0,43,11,32,43,-0.193086918315157,-0.1706249153302354,0.0224620029849215,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,48,1,0,1,43,12,31,43,-0.193086918315157,-0.2173795891293071,-0.02429267081415,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,49,1,0,1,43,12,31,43,-0.193086918315157,-0.1868703085187006,0.0062166097964564,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,50,1,0,1,43,12,31,43,-0.193086918315157,-0.1791931182697224,0.0138938000454345,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,51,1,0,1,43,12,31,43,-0.193086918315157,-0.1935486355051501,-0.000461717189993,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,52,1,0,1,43,12,31,43,-0.193086918315157,-0.1896597564621474,0.0034271618530096,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,53,1,0,1,43,12,31,43,-0.193086918315157,-0.1963023978127325,-0.0032154794975754,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,54,1,0,1,43,12,31,43,-0.193086918315157,-0.193210460177638,-0.000123541862481,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,55,1,0,1,43,12,31,43,-0.193086918315157,-0.2026934542686472,-0.0096065359534902,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,56,1,1,0,43,11,32,43,-0.193086918315157,-0.2083068290504909,-0.0152199107353339,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,57,1,1,0,43,11,32,43,-0.193086918315157,-0.2104068926854787,-0.0173199743703217,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,58,1,1,0,43,11,32,43,-0.193086918315157,-0.1977701873900622,-0.0046832690749051,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,59,1,0,1,43,12,31,43,-0.193086918315157,-0.1946105240591748,-0.0015236057440177,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,60,1,1,0,43,11,32,43,-0.193086918315157,-0.2124351273892988,-0.0193482090741417,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,61,1,0,1,43,12,31,43,-0.193086918315157,-0.191362939597632,0.001723978717525,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,62,1,0,1,43,12,31,43,-0.193086918315157,-0.1932697949784648,-0.0001828766633077,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,63,1,0,1,43,12,31,43,-0.193086918315157,-0.1918877361674846,0.0011991821476723,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,64,1,0,1,43,12,31,43,-0.193086918315157,-0.1934099241810939,-0.0003230058659369,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,65,1,0,1,43,12,31,43,-0.193086918315157,-0.1911009415088766,0.0019859768062804,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,66,1,0,1,43,12,31,43,-0.193086918315157,-0.1914932642666563,0.0015936540485006,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,67,1,1,0,43,11,32,43,-0.193086918315157,-0.1862581216939856,0.0068287966211714,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,68,1,1,0,43,11,32,43,-0.193086918315157,-0.2005805107314275,-0.0074935924162704,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,69,1,0,1,43,12,31,43,-0.193086918315157,-0.181115671556892,0.0119712467582649,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,70,1,0,1,43,12,31,43,-0.193086918315157,-0.1888047001824077,0.0042822181327492,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,71,1,0,1,43,12,31,43,-0.193086918315157,-0.186906288062033,0.0061806302531239,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,72,1,1,0,43,11,32,43,-0.193086918315157,-0.2088736992129797,-0.0157867808978227,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,77,1,0,1,43,12,31,43,-0.193086918315157,-0.1894352860404318,0.0036516322747252,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,78,1,0,1,43,12,31,43,-0.193086918315157,-0.173036669870627,0.02005024844453,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),AP,81,1,0,1,43,12,31,43,-0.193086918315157,-0.190536339002046,0.0025505793131109,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,4,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,5,1,0,1,43,12,31,43,-0.0999999999999999,-0.1299999999999999,-0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,8,1,1,0,43,11,32,43,-0.0999999999999999,-0.1,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,13,1,0,1,43,12,31,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,14,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,21,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,25,1,1,0,43,11,32,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,27,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,32,1,0,1,43,12,31,43,-0.0999999999999999,-0.1099999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,34,1,0,1,43,12,31,43,-0.0999999999999999,-0.1099999999999999,-0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,39,1,1,0,43,11,32,43,-0.0999999999999999,-0.13,-0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,40,1,1,0,43,11,32,43,-0.0999999999999999,-0.05,0.0499999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,41,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,44,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,45,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,46,1,1,0,43,11,32,43,-0.0999999999999999,-0.11,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,48,1,0,1,43,12,31,43,-0.0999999999999999,-0.1299999999999999,-0.0299999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,49,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,50,1,0,1,43,12,31,43,-0.0999999999999999,-0.0899999999999999,0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,51,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,52,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,53,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,54,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,55,1,0,1,43,12,31,43,-0.0999999999999999,-0.1199999999999999,-0.0199999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,56,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,57,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,58,1,1,0,43,11,32,43,-0.0999999999999999,-0.09,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,59,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,60,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,61,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,62,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,63,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,64,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,65,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,66,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,67,1,1,0,43,11,32,43,-0.0999999999999999,-0.09,0.0099999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,68,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,69,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,70,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,71,1,0,1,43,12,31,43,-0.0999999999999999,-0.0799999999999999,0.02,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,72,1,1,0,43,11,32,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,77,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,78,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@10,81,1,0,1,43,12,31,43,-0.0999999999999999,-0.0999999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,4,1,0,1,43,12,31,43,-0.1449999999999999,-0.1499999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,5,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,8,1,1,0,43,11,32,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,13,1,0,1,43,12,31,43,-0.1449999999999999,-0.1599999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,14,1,0,1,43,12,31,43,-0.1449999999999999,-0.1549999999999999,-0.01,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,21,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,25,1,1,0,43,11,32,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,27,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,32,1,0,1,43,12,31,43,-0.1449999999999999,-0.1599999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,34,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,39,1,1,0,43,11,32,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,40,1,1,0,43,11,32,43,-0.1449999999999999,-0.1099999999999999,0.0349999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,41,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,44,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,45,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,46,1,1,0,43,11,32,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,48,1,0,1,43,12,31,43,-0.1449999999999999,-0.1599999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,49,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,50,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,51,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,52,1,0,1,43,12,31,43,-0.1449999999999999,-0.1399999999999999,0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,53,1,0,1,43,12,31,43,-0.1449999999999999,-0.1599999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,54,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,55,1,0,1,43,12,31,43,-0.1449999999999999,-0.1599999999999999,-0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,56,1,1,0,43,11,32,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,57,1,1,0,43,11,32,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,58,1,1,0,43,11,32,43,-0.1449999999999999,-0.1149999999999999,0.03,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,59,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,60,1,1,0,43,11,32,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,61,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,62,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,63,1,0,1,43,12,31,43,-0.1449999999999999,-0.1499999999999999,-0.005,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,64,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,65,1,0,1,43,12,31,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,66,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,67,1,1,0,43,11,32,43,-0.1449999999999999,-0.1099999999999999,0.0349999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,68,1,1,0,43,11,32,43,-0.1449999999999999,-0.1299999999999999,0.015,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,69,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,70,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,71,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,72,1,1,0,43,11,32,43,-0.1449999999999999,-0.1449999999999999,0.0,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,77,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,78,1,0,1,43,12,31,43,-0.1449999999999999,-0.145,-2.775557561562892e-17,False,,False,True,10
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),P@20,81,1,0,1,43,12,31,43,-0.1449999999999999,-0.1299999999999999,0.0149999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,1,1,1,0,19,15,4,17,0.0350488650442694,0.034023643023643,-0.0010252220206264,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,3,1,0,1,19,16,3,17,0.0350488650442694,0.0328389579170828,-0.0022099071271865,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,9,1,1,0,19,15,4,17,0.0350488650442694,0.0373854560472207,0.0023365910029512,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,10,2,2,0,18,14,4,17,0.0350488650442694,0.0381670710242137,0.0031182059799443,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,17,1,1,0,19,15,4,17,0.0350488650442694,0.0362782772782772,0.0012294122340077,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,19,1,1,0,19,15,4,17,0.0350488650442694,0.034078033078033,-0.0009708319662364,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,20,1,0,1,19,16,3,17,0.0350488650442694,0.0269791666666666,-0.0080696983776028,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,24,1,1,0,19,15,4,17,0.0350488650442694,0.0384680874680874,0.0034192224238179,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,26,1,1,0,19,15,4,17,0.0350488650442694,0.015023643023643,-0.0200252220206264,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,28,1,1,0,19,15,4,17,0.0350488650442694,0.0338014208014208,-0.0012474442428486,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,29,2,2,0,18,14,4,17,0.0350488650442694,0.0415727130012843,0.0065238479570148,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,30,1,1,0,19,15,4,17,0.0350488650442694,0.0373771783771783,0.0023283133329088,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,31,1,0,1,19,16,3,17,0.0350488650442694,0.0505472912504162,0.0154984262061467,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,43,1,1,0,19,15,4,17,0.0350488650442694,0.0362416472416472,0.0011927821973777,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,47,1,1,0,19,15,4,17,0.0350488650442694,0.0378014208014207,0.0027525557571512,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,76,1,1,0,19,15,4,17,0.0350488650442694,0.0373854560472207,0.0023365910029512,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,80,1,1,0,19,15,4,17,0.0350488650442694,0.0373854560472207,0.0023365910029512,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,AP,82,1,0,1,19,16,3,17,0.0350488650442694,0.0280472912504162,-0.0070015737938532,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,1,1,1,0,19,15,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,3,1,0,1,19,16,3,17,0.0,0.01,0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,9,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,10,2,2,0,18,14,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,17,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,19,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,20,1,0,1,19,16,3,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,24,1,1,0,19,15,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,26,1,1,0,19,15,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,28,1,1,0,19,15,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,29,2,2,0,18,14,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,30,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,31,1,0,1,19,16,3,17,0.0,0.01,0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,43,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,47,1,1,0,19,15,4,17,0.0,0.0099999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,76,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,80,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@10,82,1,0,1,19,16,3,17,0.0,0.01,0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,1,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,3,1,0,1,19,16,3,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,9,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,10,2,2,0,18,14,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,17,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,19,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,20,1,0,1,19,16,3,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,24,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,26,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,28,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,29,2,2,0,18,14,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,30,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,31,1,0,1,19,16,3,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,43,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,47,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,76,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,80,1,1,0,19,15,4,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,P@20,82,1,0,1,19,16,3,17,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,1,1,1,0,23,16,7,20,0.0621981292246271,0.0558624484712912,-0.0063356807533358,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,3,1,0,1,23,17,6,20,0.0621981292246271,0.067413458877673,0.0052153296530458,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,9,1,1,0,23,16,7,20,0.0621981292246271,0.0660855123011662,0.0038873830765391,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,10,3,3,0,21,14,7,20,0.0621981292246271,0.0735701225650362,0.0113719933404091,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,17,1,1,0,23,16,7,20,0.0621981292246271,0.0631449790534542,0.000946849828827,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,19,1,1,0,23,16,7,20,0.0621981292246271,0.0636934414377331,0.001495312213106,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,20,1,0,1,23,17,6,20,0.0621981292246271,0.0570206924088275,-0.0051774368157995,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,23,1,1,0,23,16,7,20,0.0621981292246271,0.0673423810773848,0.0051442518527577,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,24,1,1,0,23,16,7,20,0.0621981292246271,0.0657860144886073,0.0035878852639801,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,26,1,1,0,23,16,7,20,0.0621981292246271,0.0435042684568613,-0.0186938607677658,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,28,1,1,0,23,16,7,20,0.0621981292246271,0.0547303687454615,-0.0074677604791655,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,29,2,0,2,22,17,5,20,0.0621981292246271,0.0481963640782616,-0.0140017651463654,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,30,1,1,0,23,16,7,20,0.0621981292246271,0.0631871376709804,0.0009890084463533,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,31,1,0,1,23,17,6,20,0.0621981292246271,0.0830997333874769,0.0209016041628498,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,33,1,1,0,23,16,7,20,0.0621981292246271,0.0682303236516664,0.0060321944270393,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,43,1,1,0,23,16,7,20,0.0621981292246271,0.0660165111161627,0.0038183818915355,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,47,1,1,0,23,16,7,20,0.0621981292246271,0.0628242540268468,0.0006261248022197,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,80,1,1,0,23,16,7,20,0.0621981292246271,0.0660855123011662,0.0038873830765391,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,82,1,0,1,23,17,6,20,0.0621981292246271,0.0633938510345357,0.0011957218099086,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,83,1,1,0,23,16,7,20,0.0621981292246271,0.0577081375044803,-0.0044899917201468,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,AP,84,1,0,1,23,17,6,20,0.0621981292246271,0.0509540335471404,-0.0112440956774867,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,1,1,1,0,23,16,7,20,0.1299999999999999,0.0999999999999999,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,3,1,0,1,23,17,6,20,0.1299999999999999,0.1199999999999999,-0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,9,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,10,3,3,0,21,14,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,17,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,19,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,20,1,0,1,23,17,6,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,23,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,24,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,-2.775557561562892e-17,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,26,1,1,0,23,16,7,20,0.1299999999999999,0.1099999999999999,-0.02,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,28,1,1,0,23,16,7,20,0.1299999999999999,0.1099999999999999,-0.02,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,29,2,0,2,22,17,5,20,0.1299999999999999,0.0799999999999999,-0.0499999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,30,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,31,1,0,1,23,17,6,20,0.1299999999999999,0.1199999999999999,-0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,33,1,1,0,23,16,7,20,0.1299999999999999,0.1199999999999999,-0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,43,1,1,0,23,16,7,20,0.1299999999999999,0.1399999999999999,0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,47,1,1,0,23,16,7,20,0.1299999999999999,0.0999999999999999,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,80,1,1,0,23,16,7,20,0.1299999999999999,0.1299999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,82,1,0,1,23,17,6,20,0.1299999999999999,0.1199999999999999,-0.01,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,83,1,1,0,23,16,7,20,0.1299999999999999,0.0999999999999999,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@10,84,1,0,1,23,17,6,20,0.1299999999999999,0.0899999999999999,-0.0399999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,1,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,3,1,0,1,23,17,6,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,9,1,1,0,23,16,7,20,0.0099999999999999,0.0099999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,10,3,3,0,21,14,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,17,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,19,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,20,1,0,1,23,17,6,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,23,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,24,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,26,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,28,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,29,2,0,2,22,17,5,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,30,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,31,1,0,1,23,17,6,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,33,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,43,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,47,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,80,1,1,0,23,16,7,20,0.0099999999999999,0.0099999999999999,0.0,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,82,1,0,1,23,17,6,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,83,1,1,0,23,16,7,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,P@20,84,1,0,1,23,17,6,20,0.0099999999999999,0.0,-0.0099999999999999,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,1,1,1,0,11,8,3,10,0.1091217732884399,0.1014434523809524,-0.0076783209074875,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,3,1,0,1,11,9,2,10,0.1091217732884399,0.102204585537919,-0.0069171877505208,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,10,2,2,0,10,7,3,10,0.1091217732884399,0.1382936507936508,0.0291718775052108,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,17,1,1,0,11,8,3,10,0.1091217732884399,0.1180208333333333,0.0088990600448934,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,19,1,1,0,11,8,3,10,0.1091217732884399,0.1180902777777778,0.0089685044893379,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,24,1,0,1,11,9,2,10,0.1091217732884399,0.075352733686067,-0.0337690396023729,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,26,1,1,0,11,8,3,10,0.1091217732884399,0.0743601190476191,-0.0347616542408208,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,28,1,1,0,11,8,3,10,0.1091217732884399,0.103735119047619,-0.0053866542408208,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,30,1,1,0,11,8,3,10,0.1091217732884399,0.1202529761904762,0.0111312029020363,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,43,1,0,1,11,9,2,10,0.1091217732884399,0.0890740740740741,-0.0200476992143658,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,47,1,1,0,11,8,3,10,0.1091217732884399,0.1170684523809524,0.0079466790925124,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,1,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,3,1,0,1,11,9,2,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,10,2,2,0,10,7,3,10,0.03,0.0,-0.03,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,17,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,19,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,24,1,0,1,11,9,2,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,26,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,28,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,30,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,43,1,0,1,11,9,2,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,47,1,1,0,11,8,3,10,0.03,0.0,-0.03,False,,False,True,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,1,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,3,1,0,1,11,9,2,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,10,2,2,0,10,7,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,17,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,19,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,24,1,0,1,11,9,2,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,26,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,28,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,30,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,43,1,0,1,11,9,2,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,47,1,1,0,11,8,3,10,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,10,1,1,0,2,2,0,2,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,28,1,1,0,2,2,0,2,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,AP,43,1,1,0,2,2,0,2,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,10,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,28,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@10,43,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,10,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,28,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,P@20,43,1,1,0,2,2,0,2,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,AP,1,1,1,0,4,4,0,4,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,AP,10,1,1,0,4,4,0,4,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,AP,24,1,1,0,4,4,0,4,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,AP,28,1,1,0,4,4,0,4,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,AP,43,1,1,0,4,4,0,4,,,,False,one_class_endpoint,False,False,0
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@10,1,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@10,10,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@10,24,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@10,28,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@10,43,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@20,1,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@20,10,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@20,24,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@20,28,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,P@20,43,1,1,0,4,4,0,4,0.0,0.0,0.0,False,,True,False,10
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,AP,74,1,1,0,0,0,0,0,,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,P@10,74,1,1,0,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,P@20,74,1,1,0,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,AP,74,1,0,1,0,0,0,0,,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,P@10,74,1,0,1,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,P@20,74,1,0,1,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,AP,74,1,0,1,0,0,0,0,,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,P@10,74,1,0,1,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,P@20,74,1,0,1,0,0,0,0,0.0,,,False,empty_endpoint,False,False,0
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,AP,2,6,6,0,12,9,3,2,0.0598250268250268,0.0187093153759821,-0.0411157114490446,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,AP,6,6,5,1,12,10,2,2,0.0598250268250268,0.0677435064935065,0.0079184796684797,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,AP,12,6,4,2,12,11,1,2,0.0598250268250268,0.0960064935064936,0.0361814666814668,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@10,2,6,6,0,12,9,3,2,0.04,-0.06,-0.1,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@10,6,6,5,1,12,10,2,2,0.04,0.0199999999999999,-0.02,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@10,12,6,4,2,12,11,1,2,0.04,0.0,-0.04,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@20,2,6,6,0,12,9,3,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@20,6,6,5,1,12,10,2,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,P@20,12,6,4,2,12,11,1,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,AP,2,6,6,0,12,10,2,2,-0.0375557602120102,-0.1103888888888889,-0.0728331286768786,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,AP,6,6,6,0,12,10,2,2,-0.0375557602120102,0.0677435064935065,0.1052992667055167,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,AP,12,6,4,2,12,12,0,2,-0.0375557602120102,,,False,one_class_endpoint,False,False,0
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@10,2,6,6,0,12,10,2,2,-0.0599999999999999,-0.0799999999999999,-0.02,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@10,6,6,6,0,12,10,2,2,-0.0599999999999999,0.0199999999999999,0.0799999999999999,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@10,12,6,4,2,12,12,0,2,-0.0599999999999999,0.0,0.0599999999999999,False,,False,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@20,2,6,6,0,12,10,2,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@20,6,6,6,0,12,10,2,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,P@20,12,6,4,2,12,12,0,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,AP,2,6,5,1,12,10,2,2,0.0750752896341131,0.0959588744588745,0.0208835848247613,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,AP,6,6,5,1,12,10,2,2,0.0750752896341131,0.0319559884559884,-0.0431193011781246,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,AP,12,6,5,1,12,10,2,2,0.0750752896341131,0.0598953823953824,-0.0151799072387306,False,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@10,2,6,5,1,12,10,2,2,0.0499999999999999,-0.0399999999999999,-0.0899999999999999,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@10,6,6,5,1,12,10,2,2,0.0499999999999999,-0.0099999999999999,-0.0599999999999999,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@10,12,6,5,1,12,10,2,2,0.0499999999999999,-0.0799999999999999,-0.1299999999999999,True,,False,True,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@20,2,6,5,1,12,10,2,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@20,6,6,5,1,12,10,2,2,0.0,0.0,0.0,False,,True,False,10
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,P@20,12,6,5,1,12,10,2,2,0.0,0.0,0.0,False,,True,False,10

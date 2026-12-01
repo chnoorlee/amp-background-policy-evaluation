@@ -32,3 +32,9 @@ Primary supplement: [publisher supplementary ZIP](https://mdpi-res.com/data/data
 - Other publisher assets, pretrained model weights, fitted estimators, virtual environments, feature caches and local full-reproduction archives: excluded.
 
 `metadata/omitted_inputs.json` publishes only paths, sizes and hashes of relevant omitted local dependencies. Obtain source materials directly from their publishers or repositories under applicable terms. The project's MIT license does not cover them.
+
+## December 2026 computational evidence
+
+The matching sensitivity's public endpoint membership adapts observations from Torres et al., Wan et al., and Szymczak et al. under CC BY 4.0 as described above. It adds project-defined activity labels, alignment groups, and eligibility flags, substitutes SHA-256 identifiers for sequences, and retains rows from these three licensed sources. All released external scores are project-generated and link to identities in this public membership table.
+
+The APEX availability inventory adapts Wan et al.'s supplementary observations under CC BY 4.0. It preserves source and assay identifiers, reported MIC values and qualifiers, and unresolved entries. It adds project-defined reporting status, eligibility and covariates, with SHA-256 identifiers in place of sequences. The study's aggregate results include deepAMP endpoints. The public membership table covers the three sources listed above.

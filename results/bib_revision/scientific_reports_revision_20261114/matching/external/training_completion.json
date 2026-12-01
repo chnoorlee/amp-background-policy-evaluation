@@ -1,0 +1,7 @@
+{
+  "n_models": 40,
+  "n_external_sequences": 112,
+  "n_predictions": 4480,
+  "probabilities_sha256": "68af155e366b9f16aea9178e47400f86ee511570175a5771d11e8deb210f31eb",
+  "training_binding_sha256": "a20ed1cb795f1ad6697da4cd6798c7230701657d39866753f1c36252c0f38f7d"
+}

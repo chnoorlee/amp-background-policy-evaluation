@@ -1,0 +1,7 @@
+assay_id,in_model_scope,outcome_availability,mic_relation,n_cells,interpretation
+apex_selected,True,numeric_or_censored_value_reported,=,157,numeric source MIC; censoring shown by relation
+apex_selected,True,unresolved_nonnumeric_or_absent_reason_unknown,,602,literal N.A.; absent reason unknown
+scoring_function_selected,False,numeric_or_censored_value_reported,=,14,numeric source MIC; censoring shown by relation
+scoring_function_selected,False,unresolved_nonnumeric_or_absent_reason_unknown,,360,literal N.A.; absent reason unknown
+scoring_function_selected,True,numeric_or_censored_value_reported,=,9,numeric source MIC; censoring shown by relation
+scoring_function_selected,True,unresolved_nonnumeric_or_absent_reason_unknown,,156,literal N.A.; absent reason unknown

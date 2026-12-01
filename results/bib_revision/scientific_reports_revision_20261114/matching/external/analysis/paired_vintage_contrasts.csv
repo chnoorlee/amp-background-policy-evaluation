@@ -1,0 +1,661 @@
+study_id,assay_id,species,strain,threshold_uM,filter,model,metric,baseline1769,expanded1848,expanded_minus_baseline_policy_contrast,same_direction,direction_undefined_reason
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AP,-0.12294531033523279,-0.12224564898314098,0.0006996613520918044,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AUROC,-0.11448275862068964,-0.11655172413793105,-0.0020689655172414084,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AP,-0.12294531033523279,-0.12224564898314098,0.0006996613520918044,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.11448275862068964,-0.11655172413793105,-0.0020689655172414084,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AP,-0.12294531033523279,-0.12224564898314098,0.0006996613520918044,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AUROC,-0.11448275862068964,-0.11655172413793105,-0.0020689655172414084,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AP,-0.12294531033523279,-0.12224564898314098,0.0006996613520918044,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.11448275862068964,-0.11655172413793105,-0.0020689655172414084,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AP,-0.13205076343812902,-0.13106246102169386,0.0009883024164351606,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AUROC,-0.1508684863523573,-0.1498759305210918,0.000992555831265507,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AP,-0.13205076343812902,-0.13106246102169386,0.0009883024164351606,True,
+AmpDiffusion2025,Figure2A,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.1508684863523573,-0.1498759305210918,0.000992555831265507,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),16.0,exact_disjoint,ESM_LR,AP,-0.051321658534463424,-0.04619183402471207,0.005129824509751357,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),16.0,exact_disjoint,ESM_LR,AUROC,-0.20731707317073172,-0.19837398373983742,0.008943089430894308,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),16.0,sequence70_disjoint,ESM_LR,AP,-0.051321658534463424,-0.04619183402471207,0.005129824509751357,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),16.0,sequence70_disjoint,ESM_LR,AUROC,-0.20731707317073172,-0.19837398373983742,0.008943089430894308,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),32.0,exact_disjoint,ESM_LR,AP,-0.044265187432778644,-0.04201123039130239,0.002253957041476254,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),32.0,exact_disjoint,ESM_LR,AUROC,-0.19846153846153847,-0.19487179487179487,0.0035897435897435936,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),32.0,sequence70_disjoint,ESM_LR,AP,-0.044265187432778644,-0.04201123039130239,0.002253957041476254,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),32.0,sequence70_disjoint,ESM_LR,AUROC,-0.19846153846153847,-0.19487179487179487,0.0035897435897435936,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),64.0,exact_disjoint,ESM_LR,AP,-0.040581416753692624,-0.04177350149713349,-0.0011920847434408674,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),64.0,exact_disjoint,ESM_LR,AUROC,-0.06000000000000002,-0.058823529411764705,0.0011764705882353135,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),64.0,sequence70_disjoint,ESM_LR,AP,-0.040581416753692624,-0.04177350149713349,-0.0011920847434408674,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecalis,Enterococcus faecalis ATCC 700802 (VRE),64.0,sequence70_disjoint,ESM_LR,AUROC,-0.06000000000000002,-0.058823529411764705,0.0011764705882353135,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),16.0,exact_disjoint,ESM_LR,AP,-0.13637928202446642,-0.1318733172169461,0.00450596480752033,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),16.0,exact_disjoint,ESM_LR,AUROC,-0.15071428571428572,-0.14238095238095236,0.00833333333333336,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),16.0,sequence70_disjoint,ESM_LR,AP,-0.13637928202446642,-0.1318733172169461,0.00450596480752033,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),16.0,sequence70_disjoint,ESM_LR,AUROC,-0.15071428571428572,-0.14238095238095236,0.00833333333333336,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),32.0,exact_disjoint,ESM_LR,AP,-0.13271017183557846,-0.13028661719253717,0.0024235546430412813,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),32.0,exact_disjoint,ESM_LR,AUROC,-0.20358126721763084,-0.20165289256198346,0.0019283746556473802,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),32.0,sequence70_disjoint,ESM_LR,AP,-0.13271017183557846,-0.13028661719253717,0.0024235546430412813,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),32.0,sequence70_disjoint,ESM_LR,AUROC,-0.20358126721763084,-0.20165289256198346,0.0019283746556473802,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),64.0,exact_disjoint,ESM_LR,AP,-0.13271017183557846,-0.13028661719253717,0.0024235546430412813,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),64.0,exact_disjoint,ESM_LR,AUROC,-0.20358126721763084,-0.20165289256198346,0.0019283746556473802,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),64.0,sequence70_disjoint,ESM_LR,AP,-0.13271017183557846,-0.13028661719253717,0.0024235546430412813,True,
+AmpDiffusion2025,Figure2A,Enterococcus faecium,Enterococcus faecium ATCC 700221 (VRE),64.0,sequence70_disjoint,ESM_LR,AUROC,-0.20358126721763084,-0.20165289256198346,0.0019283746556473802,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AP,-0.09199717985788049,-0.09307734923386983,-0.0010801693759893427,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AUROC,-0.06495535714285713,-0.06450892857142859,0.0004464285714285421,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AP,-0.09199717985788049,-0.09307734923386983,-0.0010801693759893427,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.06495535714285713,-0.06450892857142859,0.0004464285714285421,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AP,-0.12087133697144818,-0.12039836430525594,0.0004729726661922423,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AUROC,-0.11097308488612836,-0.11325051759834368,-0.0022774327122153104,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AP,-0.12087133697144818,-0.12039836430525594,0.0004729726661922423,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.11097308488612836,-0.11325051759834368,-0.0022774327122153104,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AP,-0.11787012088577284,-0.11699889649501842,0.0008712243907544187,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AUROC,-0.11900826446280992,-0.12004132231404958,-0.001033057851239666,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AP,-0.11787012088577284,-0.11699889649501842,0.0008712243907544187,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.11900826446280992,-0.12004132231404958,-0.001033057851239666,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),16.0,exact_disjoint,ESM_LR,AP,-0.09220088014285929,-0.09447286740964225,-0.00227198726678296,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),16.0,exact_disjoint,ESM_LR,AUROC,-0.07886710239651418,-0.0823529411764706,-0.003485838779956424,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),16.0,sequence70_disjoint,ESM_LR,AP,-0.09220088014285929,-0.09447286740964225,-0.00227198726678296,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),16.0,sequence70_disjoint,ESM_LR,AUROC,-0.07886710239651418,-0.0823529411764706,-0.003485838779956424,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,exact_disjoint,ESM_LR,AP,-0.08488674392937115,-0.08688621722551589,-0.0019994732961447353,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,exact_disjoint,ESM_LR,AUROC,-0.06923076923076923,-0.07200854700854703,-0.0027777777777777957,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,ESM_LR,AP,-0.08488674392937115,-0.08688621722551589,-0.0019994732961447353,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),32.0,sequence70_disjoint,ESM_LR,AUROC,-0.06923076923076923,-0.07200854700854703,-0.0027777777777777957,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),64.0,exact_disjoint,ESM_LR,AP,-0.11226670294461809,-0.11217569268609548,9.101025852260858e-05,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),64.0,exact_disjoint,ESM_LR,AUROC,-0.10559006211180125,-0.110351966873706,-0.004761904761904759,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),64.0,sequence70_disjoint,ESM_LR,AP,-0.11226670294461809,-0.11217569268609548,9.101025852260858e-05,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli AIC222 (CRE),64.0,sequence70_disjoint,ESM_LR,AUROC,-0.10559006211180125,-0.110351966873706,-0.004761904761904759,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AP,-0.12428798076699481,-0.1257165654468934,-0.0014285846798986063,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AUROC,-0.07961432506887053,-0.0840220385674931,-0.0044077134986225674,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AP,-0.12428798076699481,-0.1257165654468934,-0.0014285846798986063,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.07961432506887053,-0.0840220385674931,-0.0044077134986225674,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AP,-0.09535315003035343,-0.09734260675241178,-0.001989456722058358,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AUROC,-0.062142857142857166,-0.0688095238095238,-0.00666666666666664,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AP,-0.09535315003035343,-0.09734260675241178,-0.001989456722058358,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.062142857142857166,-0.0688095238095238,-0.00666666666666664,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AP,-0.09938465795573957,-0.10094420914033093,-0.0015595511845913623,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AUROC,-0.0794642857142857,-0.08348214285714287,-0.00401785714285717,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AP,-0.09938465795573957,-0.10094420914033093,-0.0015595511845913623,True,
+AmpDiffusion2025,Figure2A,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.0794642857142857,-0.08348214285714287,-0.00401785714285717,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AP,-0.16867241747107128,-0.17857668701147897,-0.009904269540407684,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AUROC,-0.05876068376068375,-0.07115384615384615,-0.012393162393162398,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AP,-0.16867241747107128,-0.17857668701147897,-0.009904269540407684,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.05876068376068375,-0.07115384615384615,-0.012393162393162398,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AP,-0.17853763080478696,-0.18702227617456443,-0.008484645369777472,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AUROC,-0.14772727272727268,-0.15723140495867766,-0.009504132231404977,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AP,-0.17853763080478696,-0.18702227617456443,-0.008484645369777472,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.14772727272727268,-0.15723140495867766,-0.009504132231404977,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AP,-0.15408534369187582,-0.16114602247500506,-0.007060678783129243,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AUROC,-0.13157894736842107,-0.14210526315789476,-0.01052631578947369,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AP,-0.15408534369187582,-0.16114602247500506,-0.007060678783129243,True,
+AmpDiffusion2025,Figure2A,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.13157894736842107,-0.14210526315789476,-0.01052631578947369,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AP,-0.1147117360090876,-0.11580415936049468,-0.0010924233514070791,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AUROC,-0.07217630853994492,-0.07961432506887053,-0.007438016528925617,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AP,-0.1147117360090876,-0.11580415936049468,-0.0010924233514070791,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.07217630853994492,-0.07961432506887053,-0.007438016528925617,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AP,-0.15295808755211768,-0.15076596981183651,0.002192117740281163,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AUROC,-0.10459770114942528,-0.10965517241379308,-0.005057471264367799,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AP,-0.15295808755211768,-0.15076596981183651,0.002192117740281163,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.10459770114942528,-0.10965517241379308,-0.005057471264367799,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AP,-0.1317240944452259,-0.1310072280057674,0.0007168664394585078,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AUROC,-0.10568421052631578,-0.10863157894736841,-0.002947368421052629,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AP,-0.1317240944452259,-0.1310072280057674,0.0007168664394585078,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.10568421052631578,-0.10863157894736841,-0.002947368421052629,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AP,-0.0790263281056452,-0.08157917296062406,-0.002552844854978864,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AUROC,2.2204460492503132e-17,-0.005714285714285716,-0.005714285714285739,False,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AP,-0.0790263281056452,-0.08157917296062406,-0.002552844854978864,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AUROC,2.2204460492503132e-17,-0.005714285714285716,-0.005714285714285739,False,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AP,-0.10015402786395078,-0.10079562856288782,-0.0006416006989370393,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AUROC,-0.07518610421836229,-0.08014888337468984,-0.004962779156327549,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AP,-0.10015402786395078,-0.10079562856288782,-0.0006416006989370393,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.07518610421836229,-0.08014888337468984,-0.004962779156327549,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AP,-0.1317240944452259,-0.1310072280057674,0.0007168664394585078,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AUROC,-0.10568421052631578,-0.10863157894736841,-0.002947368421052629,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AP,-0.1317240944452259,-0.1310072280057674,0.0007168664394585078,True,
+AmpDiffusion2025,Figure2A,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.10568421052631578,-0.10863157894736841,-0.002947368421052629,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AP,-0.18189269182712334,-0.18153335102708268,0.0003593408000406584,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AUROC,-0.18494208494208494,-0.18841698841698845,-0.003474903474903507,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AP,-0.18189269182712334,-0.18153335102708268,0.0003593408000406584,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.18494208494208494,-0.18841698841698845,-0.003474903474903507,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AP,-0.21382233389181762,-0.21397874403311778,-0.00015641014130016173,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AUROC,-0.19947916666666668,-0.19869791666666667,0.0007812500000000111,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AP,-0.21382233389181762,-0.21397874403311778,-0.00015641014130016173,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.19947916666666668,-0.19869791666666667,0.0007812500000000111,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AP,-0.2378384238386449,-0.2432381330689138,-0.00539970923026889,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AUROC,-0.18551724137931033,-0.1875862068965517,-0.002068965517241367,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AP,-0.2378384238386449,-0.2432381330689138,-0.00539970923026889,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.18551724137931033,-0.1875862068965517,-0.002068965517241367,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),16.0,exact_disjoint,ESM_LR,AP,-0.09378221566255261,-0.09582816927094656,-0.0020459536083939495,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),16.0,exact_disjoint,ESM_LR,AUROC,-0.13552631578947372,-0.13333333333333336,0.0021929824561403577,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),16.0,sequence70_disjoint,ESM_LR,AP,-0.09378221566255261,-0.09582816927094656,-0.0020459536083939495,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),16.0,sequence70_disjoint,ESM_LR,AUROC,-0.13552631578947372,-0.13333333333333336,0.0021929824561403577,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,exact_disjoint,ESM_LR,AP,-0.19329300269517552,-0.19299920935979614,0.0002937933353793776,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,exact_disjoint,ESM_LR,AUROC,-0.1466145833333333,-0.14505208333333336,0.001562499999999939,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,ESM_LR,AP,-0.19329300269517552,-0.19299920935979614,0.0002937933353793776,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),32.0,sequence70_disjoint,ESM_LR,AUROC,-0.1466145833333333,-0.14505208333333336,0.001562499999999939,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),64.0,exact_disjoint,ESM_LR,AP,-0.2206064306119644,-0.22558523256893287,-0.004978801956968482,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),64.0,exact_disjoint,ESM_LR,AUROC,-0.17165178571428572,-0.17299107142857142,-0.0013392857142857095,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),64.0,sequence70_disjoint,ESM_LR,AP,-0.2206064306119644,-0.22558523256893287,-0.004978801956968482,True,
+AmpDiffusion2025,Figure2A,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556 (MRSA),64.0,sequence70_disjoint,ESM_LR,AUROC,-0.17165178571428572,-0.17299107142857142,-0.0013392857142857095,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AP,0.059534970868102687,0.055049045026561785,-0.004485925841540901,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AUROC,0.05601851851851854,0.05694444444444442,0.0009259259259258856,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AP,0.059534970868102687,0.055049045026561785,-0.004485925841540901,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AUROC,0.05601851851851854,0.05694444444444442,0.0009259259259258856,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AP,0.04973782850499161,0.05284612966712789,0.0031083011621362844,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AUROC,0.1,0.10625,0.006249999999999992,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AP,0.04973782850499161,0.05284612966712789,0.0031083011621362844,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AUROC,0.1,0.10625,0.006249999999999992,True,
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,exact_disjoint,ESM_LR,AP,-0.003835978835978812,-0.0038359788359788234,-1.1275702593849246e-17,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,exact_disjoint,ESM_LR,AUROC,-0.009523809523809523,-0.009523809523809523,0.0,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,sequence70_disjoint,ESM_LR,AP,-0.003835978835978812,-0.0038359788359788234,-1.1275702593849246e-17,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.009523809523809523,-0.009523809523809523,0.0,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,exact_disjoint,ESM_LR,AP,-0.048928571428571446,-0.03499338624338623,0.013935185185185217,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,exact_disjoint,ESM_LR,AUROC,0.025000000000000005,0.05,0.024999999999999998,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,sequence70_disjoint,ESM_LR,AP,-0.048928571428571446,-0.03499338624338623,0.013935185185185217,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,sequence70_disjoint,ESM_LR,AUROC,0.025000000000000005,0.05,0.024999999999999998,True,
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,exact_disjoint,ESM_LR,AP,0.11831145661233741,0.11203289164856098,-0.006278564963776434,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,exact_disjoint,ESM_LR,AUROC,0.10523809523809521,0.09619047619047619,-0.009047619047619027,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,sequence70_disjoint,ESM_LR,AP,0.11831145661233741,0.11203289164856098,-0.006278564963776434,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,sequence70_disjoint,ESM_LR,AUROC,0.10523809523809521,0.09619047619047619,-0.009047619047619027,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,exact_disjoint,ESM_LR,AP,0.030685864510181647,0.02903648713140693,-0.001649377378774717,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,exact_disjoint,ESM_LR,AUROC,0.05454545454545454,0.05064935064935063,-0.0038961038961039113,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,sequence70_disjoint,ESM_LR,AP,0.030685864510181647,0.02903648713140693,-0.001649377378774717,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,sequence70_disjoint,ESM_LR,AUROC,0.05454545454545454,0.05064935064935063,-0.0038961038961039113,True,
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AP,0.08755197100644613,0.076806304759443,-0.010745666247003127,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AUROC,0.1373737373737374,0.13737373737373737,-2.7755575615628914e-17,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AP,0.08755197100644613,0.076806304759443,-0.010745666247003127,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AUROC,0.1373737373737374,0.13737373737373737,-2.7755575615628914e-17,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AP,0.03504886504426948,0.025547952354018567,-0.009500912690250916,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AUROC,0.0796875,0.0671875,-0.012499999999999997,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AP,0.03504886504426948,0.025547952354018567,-0.009500912690250916,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AUROC,0.0796875,0.0671875,-0.012499999999999997,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,16.0,exact_disjoint,ESM_LR,AP,0.054197596934506306,0.04144688656641811,-0.012750710368088197,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,16.0,exact_disjoint,ESM_LR,AUROC,0.09703703703703706,0.0837037037037037,-0.013333333333333364,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,16.0,sequence70_disjoint,ESM_LR,AP,0.054197596934506306,0.04144688656641811,-0.012750710368088197,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,16.0,sequence70_disjoint,ESM_LR,AUROC,0.09703703703703706,0.0837037037037037,-0.013333333333333364,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,32.0,exact_disjoint,ESM_LR,AP,0.0621981292246271,0.05339495390988739,-0.00880317531473971,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,32.0,exact_disjoint,ESM_LR,AUROC,0.12521008403361344,0.1218487394957983,-0.003361344537815142,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,32.0,sequence70_disjoint,ESM_LR,AP,0.0621981292246271,0.05339495390988739,-0.00880317531473971,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,32.0,sequence70_disjoint,ESM_LR,AUROC,0.12521008403361344,0.1218487394957983,-0.003361344537815142,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli AIC222,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AP,0.02737229437229437,0.024528138528138503,-0.0028441558441558677,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AUROC,0.08857142857142858,0.08285714285714287,-0.005714285714285713,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AP,0.02737229437229437,0.024528138528138503,-0.0028441558441558677,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AUROC,0.08857142857142858,0.08285714285714287,-0.005714285714285713,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AP,0.1091217732884399,0.0966097482764149,-0.012512025012025002,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AUROC,0.19999999999999998,0.19999999999999998,0.0,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AP,0.1091217732884399,0.0966097482764149,-0.012512025012025002,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AUROC,0.19999999999999998,0.19999999999999998,0.0,True,
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AP,0.3286904761904762,0.3488095238095238,0.020119047619047592,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AUROC,0.25,0.24999999999999994,-5.551115123125783e-17,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AP,0.3286904761904762,0.3488095238095238,0.020119047619047592,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AUROC,0.25,0.24999999999999994,-5.551115123125783e-17,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AP,0.08976190476190479,0.10404761904761908,0.01428571428571429,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AUROC,0.1375,0.14375,0.006249999999999978,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AP,0.08976190476190479,0.10404761904761908,0.01428571428571429,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AUROC,0.1375,0.14375,0.006249999999999978,True,
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AP,0.0806746031746032,0.09250992063492067,0.011835317460317463,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AUROC,0.040625,0.040625,0.0,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AP,0.0806746031746032,0.09250992063492067,0.011835317460317463,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AUROC,0.040625,0.040625,0.0,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AP,0.09462256493506496,0.0917640692640693,-0.0028584956709956644,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AUROC,0.096875,0.09375,-0.0031250000000000028,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AP,0.09462256493506496,0.0917640692640693,-0.0028584956709956644,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AUROC,0.096875,0.09375,-0.0031250000000000028,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AP,0.2166666666666667,0.2,-0.01666666666666669,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AUROC,0.25,0.225,-0.024999999999999994,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AP,0.2166666666666667,0.2,-0.01666666666666669,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AUROC,0.25,0.225,-0.024999999999999994,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AP,0.2166666666666667,0.2,-0.01666666666666669,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AUROC,0.25,0.225,-0.024999999999999994,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AP,0.2166666666666667,0.2,-0.01666666666666669,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AUROC,0.25,0.225,-0.024999999999999994,True,
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AP,-0.05,-0.075,-0.024999999999999994,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AUROC,-0.1,-0.15,-0.04999999999999999,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AP,-0.05,-0.075,-0.024999999999999994,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.1,-0.15,-0.04999999999999999,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,exact_disjoint,ESM_LR,AP,-0.13749999999999993,-0.1041666666666666,0.033333333333333326,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,exact_disjoint,ESM_LR,AUROC,-0.35,-0.275,0.07499999999999996,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,sequence70_disjoint,ESM_LR,AP,-0.13749999999999993,-0.1041666666666666,0.033333333333333326,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.35,-0.275,0.07499999999999996,True,
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,apex_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Acinetobacter baumannii,Acinetobacter baumannii ATCC 19606,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecalis,Enterococcus faecalis ATCC 700802,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,exact_disjoint,ESM_LR,AP,-0.4583333333333333,-0.5583333333333333,-0.10000000000000003,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,exact_disjoint,ESM_LR,AUROC,-0.5333333333333334,-0.6,-0.06666666666666654,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,sequence70_disjoint,ESM_LR,AP,-0.4583333333333333,-0.5583333333333333,-0.10000000000000003,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.5333333333333334,-0.6,-0.06666666666666654,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,exact_disjoint,ESM_LR,AP,-0.0416666666666667,-0.0416666666666667,0.0,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,exact_disjoint,ESM_LR,AUROC,-0.075,-0.075,0.0,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,sequence70_disjoint,ESM_LR,AP,-0.0416666666666667,-0.0416666666666667,0.0,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.075,-0.075,0.0,True,
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Enterococcus faecium,Enterococcus faecium ATCC 700221,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC221,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli AIC222,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Escherichia coli,Escherichia coli ATCC 11775,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 13883,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PA14,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Pseudomonas aeruginosa,Pseudomonas aeruginosa PAO1,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC 12600,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+apex_2024,scoring_function_selected,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1556,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,reference_round_unspecified,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round1_T1,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Escherichia coli,Escherichia coli ATCC BAA-1025,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Klebsiella pneumoniae,Klebsiella pneumoniae ATCC 27736,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 47085,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC 25904,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+deepamp_2024,round2_T2,Staphylococcus aureus,Staphylococcus aureus ATCC BAA-1717,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 25922,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,16.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,16.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,16.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,16.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,32.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,32.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,32.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,32.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,64.0,exact_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,64.0,exact_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round1_initial_validation,Escherichia coli,Escherichia coli ATCC 43927,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,16.0,exact_disjoint,ESM_LR,AP,-0.06042994749600612,-0.06879976589520263,-0.00836981839919651,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,16.0,exact_disjoint,ESM_LR,AUROC,-0.09666666666666665,-0.10833333333333335,-0.0116666666666667,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,16.0,sequence70_disjoint,ESM_LR,AP,-0.06462032715183973,-0.0770522107444376,-0.012431883592597878,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.19464285714285712,-0.23214285714285715,-0.03750000000000003,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,32.0,exact_disjoint,ESM_LR,AP,-0.06713946487197288,-0.07679680247831543,-0.009657337606342548,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,32.0,exact_disjoint,ESM_LR,AUROC,-0.2539473684210526,-0.28157894736842104,-0.02763157894736845,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,32.0,sequence70_disjoint,ESM_LR,AP,-0.06462032715183973,-0.0770522107444376,-0.012431883592597878,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.19464285714285712,-0.23214285714285715,-0.03750000000000003,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,64.0,exact_disjoint,ESM_LR,AP,-0.04298087558408588,-0.054050658442341304,-0.011069782858255425,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,64.0,exact_disjoint,ESM_LR,AUROC,-0.25999999999999995,-0.29833333333333334,-0.038333333333333386,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,64.0,sequence70_disjoint,ESM_LR,AP,-0.031087239013709567,-0.04660263374969255,-0.015515394735982981,True,
+hydramp_2023,round2_targeted_preselection,Acinetobacter baumannii,Acinetobacter baumannii ATCC BAA 1605,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.16,-0.21777777777777776,-0.05777777777777776,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,16.0,exact_disjoint,ESM_LR,AP,0.11804578683865415,0.1118998983300266,-0.006145888508627545,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,16.0,exact_disjoint,ESM_LR,AUROC,0.07,0.06076923076923078,-0.00923076923076923,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,16.0,sequence70_disjoint,ESM_LR,AP,0.11846130857160267,0.11046254807284214,-0.007998760498760527,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,16.0,sequence70_disjoint,ESM_LR,AUROC,0.08055555555555557,0.06388888888888888,-0.01666666666666669,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,32.0,exact_disjoint,ESM_LR,AP,0.0755163526274208,0.08033127350053634,0.0048149208731155385,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,32.0,exact_disjoint,ESM_LR,AUROC,0.12410714285714289,0.12410714285714289,0.0,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,32.0,sequence70_disjoint,ESM_LR,AP,0.059825026825026786,0.06308642283642282,0.0032613960113960366,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,32.0,sequence70_disjoint,ESM_LR,AUROC,0.13777777777777778,0.1288888888888889,-0.00888888888888889,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,64.0,exact_disjoint,ESM_LR,AP,0.01996460684500443,0.02279706841056035,0.0028324615655559195,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,64.0,exact_disjoint,ESM_LR,AUROC,0.10131578947368416,0.11052631578947365,0.009210526315789488,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 25922,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,16.0,exact_disjoint,ESM_LR,AP,-0.05718046874006616,-0.06705879137538842,-0.009878322635322262,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,16.0,exact_disjoint,ESM_LR,AUROC,-0.07750000000000001,-0.09083333333333334,-0.013333333333333322,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,16.0,sequence70_disjoint,ESM_LR,AP,-0.07078788625007108,-0.08288770869653225,-0.01209982244646117,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.22499999999999995,-0.2535714285714286,-0.028571428571428664,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,32.0,exact_disjoint,ESM_LR,AP,-0.015717185897936137,-0.013253270864589295,0.0024639150333468415,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,32.0,exact_disjoint,ESM_LR,AUROC,0.021568627450980392,0.0264705882352941,0.004901960784313708,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,32.0,sequence70_disjoint,ESM_LR,AP,-0.03755576021201025,-0.036912861444111454,0.000642898767898796,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.171875,-0.16875,0.003124999999999989,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,64.0,exact_disjoint,ESM_LR,AP,0.01996460684500443,0.02279706841056035,0.0028324615655559195,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,64.0,exact_disjoint,ESM_LR,AUROC,0.10131578947368416,0.11052631578947365,0.009210526315789488,True,
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,64.0,sequence70_disjoint,ESM_LR,AP,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round2_targeted_preselection,Escherichia coli,Escherichia coli ATCC 43827,64.0,sequence70_disjoint,ESM_LR,AUROC,,,,,undefined_contrast_in_at_least_one_vintage
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,16.0,exact_disjoint,ESM_LR,AP,-0.21749608417468322,-0.2126296015968036,0.004866482577879611,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,16.0,exact_disjoint,ESM_LR,AUROC,-0.21785714285714283,-0.2196428571428571,-0.0017857142857142794,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,16.0,sequence70_disjoint,ESM_LR,AP,-0.22233128799305266,-0.2202592148456119,0.0020720731474407617,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,16.0,sequence70_disjoint,ESM_LR,AUROC,-0.3225,-0.3350000000000001,-0.012500000000000067,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,32.0,exact_disjoint,ESM_LR,AP,-0.06014645768747925,-0.06958473060021042,-0.009438272912731173,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,32.0,exact_disjoint,ESM_LR,AUROC,-0.1,-0.11333333333333333,-0.013333333333333322,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,32.0,sequence70_disjoint,ESM_LR,AP,-0.07078788625007108,-0.08288770869653225,-0.01209982244646117,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,32.0,sequence70_disjoint,ESM_LR,AUROC,-0.22499999999999995,-0.2535714285714286,-0.028571428571428664,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,64.0,exact_disjoint,ESM_LR,AP,-0.015612588432429941,-0.022391657240956042,-0.006779068808526101,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,64.0,exact_disjoint,ESM_LR,AUROC,-0.03294117647058823,-0.04352941176470587,-0.010588235294117641,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,64.0,sequence70_disjoint,ESM_LR,AP,-0.026644881364550475,-0.037075377135119804,-0.010430495770569329,True,
+hydramp_2023,round2_targeted_preselection,Pseudomonas aeruginosa,Pseudomonas aeruginosa ATCC 9027,64.0,sequence70_disjoint,ESM_LR,AUROC,-0.190625,-0.240625,-0.05000000000000002,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,16.0,exact_disjoint,ESM_LR,AP,0.145791351594898,0.13239588389532106,-0.013395467699576946,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,16.0,exact_disjoint,ESM_LR,AUROC,0.13636363636363638,0.11616161616161617,-0.020202020202020207,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,16.0,sequence70_disjoint,ESM_LR,AP,0.1590450285009109,0.14378235653235655,-0.015262671968554353,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,16.0,sequence70_disjoint,ESM_LR,AUROC,0.16375,0.13875,-0.024999999999999994,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,32.0,exact_disjoint,ESM_LR,AP,0.07386316136993387,0.06668016070831476,-0.0071830006616191155,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,32.0,exact_disjoint,ESM_LR,AUROC,0.1046875,0.0765625,-0.028124999999999997,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,32.0,sequence70_disjoint,ESM_LR,AP,0.07507528963411321,0.06582133607133608,-0.009253953562777126,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,32.0,sequence70_disjoint,ESM_LR,AUROC,0.12444444444444447,0.07777777777777779,-0.046666666666666676,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,64.0,exact_disjoint,ESM_LR,AP,0.07386316136993387,0.06668016070831476,-0.0071830006616191155,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,64.0,exact_disjoint,ESM_LR,AUROC,0.1046875,0.0765625,-0.028124999999999997,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,64.0,sequence70_disjoint,ESM_LR,AP,0.07507528963411321,0.06582133607133608,-0.009253953562777126,True,
+hydramp_2023,round2_targeted_preselection,Staphylococcus aureus,Staphylococcus aureus ATCC 33591,64.0,sequence70_disjoint,ESM_LR,AUROC,0.12444444444444447,0.07777777777777779,-0.046666666666666676,True,

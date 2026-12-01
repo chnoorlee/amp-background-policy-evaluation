@@ -1,0 +1,20 @@
+{
+  "original_sampled": 3000,
+  "candidate_pool": 35861,
+  "eligible_positives": 2821,
+  "edges": 51439,
+  "maximum_cardinality": 1848,
+  "archived_retained": 1769,
+  "added": 79,
+  "old_positives_lost": 0,
+  "old_partners_unchanged": 1547,
+  "old_partners_changed": 222,
+  "zero_degree": 179,
+  "eligible_but_not_simultaneously_allocated": 973,
+  "minimum_vertex_cover_size": 1848,
+  "maximum_verified_by_scipy": true,
+  "minimum_vertex_cover_verified": true,
+  "all_original_positives_retained": true,
+  "n_expanded_universe": 8295,
+  "fitting_performed": false
+}

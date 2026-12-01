@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "analysis": "post-review sensitivity, not a public preregistration",
+    "sample": "original seed-42 draw of 3000 from 3127 APD3 sequences",
+    "candidate_pool": "original 35861 curated UniProt annotation-defined backgrounds",
+    "calipers": {
+      "length": 2.0,
+      "net_charge": 0.5,
+      "mean_hydrophobicity": 0.1
+    },
+    "matching": "initialize archived greedy assignment, augment unmatched left vertices to maximum cardinality",
+    "traversal": "seed42 positive and candidate permutations; no activity outcomes used",
+    "cohort": "all original 1769 positives retained; additions fixed before model fitting",
+    "other_policies": "random seed45; complete maximum-cardinality length and covariate assignments seeds43 and44",
+    "nested_internal": {
+      "models": [
+        "covariates_LR",
+        "descriptors35_LR"
+      ],
+      "schemes": [
+        "random",
+        "sequence70",
+        "sequence40"
+      ],
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "outer_folds": 5,
+      "inner_folds": 3,
+      "selection": "AP",
+      "C": [
+        0.01,
+        0.1,
+        1.0
+      ]
+    },
+    "interpretation": "joint cohort-and-allocation sensitivity, not a causal matching estimator or a general APD3 population analysis"
+  },
+  "source_sha256": {
+    "data/apd3_natural_amps.fasta": "b2d30bbbe57a383220d5fa68fda5a73728d2345f88585a78aa5f9e9546cd3d66",
+    "data/uniprot_non_amps_curated.fasta": "7a89d4a9954df2bfe47dc2b466e018afb7a71c37fc3be10dd0001cd7f942bde5",
+    "code/reproducibility_data.py": "40721d36bec54c6b51d1e471a8b3567f456cad737121d71b1a7a55d6da30f599",
+    "code/feature_extraction.py": "a475c2edd17f2b7d62cee9ac9630464e8f2b9ddc36b1782c684b0aba3c092136",
+    "code/real_data_pipeline.py": "1099f5aced5dccc5ac0cbaaf281dff89bcc2714baf9ee308189e41e6e296918d"
+  },
+  "archived_sha256": {
+    "results/reproducibility/original_unmatched_pairs.csv": "43a3f4893721b93ad9feb40f71c9d8cd1b2b9e79b37da2df61d40bd86094ddfd",
+    "results/reproducibility/length_only_matched_pairs.csv": "33c1f6e270e13220c262754720d03422b7d09a77084704d7559ace03c6aba77d",
+    "results/reproducibility/covariate_only_matched_pairs.csv": "cf9fb210d164b0d11999fd356297427e2356fe029244bd1e16e806fd471adc7c",
+    "results/reproducibility/fully_matched_pairs.csv": "987a45e20e0e18d9ea22046fec8be1e325fa96751b7ef5cb4f3e4ded97a2529b"
+  },
+  "runner_sha256": "30994ef6ed0acebe8d1a4be32c07ba2b88c39d87ebf99fdb9c35536c8398d7e4",
+  "software": {
+    "python": "3.13.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "threadpoolctl": "3.6.0"
+  }
+}

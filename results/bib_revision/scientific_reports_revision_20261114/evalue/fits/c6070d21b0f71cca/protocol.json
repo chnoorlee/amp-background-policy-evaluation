@@ -1,0 +1,68 @@
+{
+  "thresholds": [
+    1000000.0,
+    1000.0,
+    1.0,
+    0.001
+  ],
+  "models": [
+    "covariates_LR"
+  ],
+  "identity": 0.4,
+  "coverage": 0.8,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "threads": 2,
+  "features_manifest_sha256": "3bf1b71f58d4c661f3a5069c99f186f76c301d7ddfe5ae7ffc20ba3478644755",
+  "raw_sha256": "4732315d4816de20cacc91ceb8acbaf1da6cb01f57448cd6877973bb65b0997f",
+  "benchmark_protocol": {
+    "version": 1,
+    "selection_metric": "average_precision",
+    "threshold": 0.5,
+    "coverage": 0.8,
+    "model_parameters": {
+      "LR": {
+        "C": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "max_iter": 5000
+      },
+      "RF": {
+        "n_estimators": 200,
+        "max_depth": 15,
+        "min_samples_leaf": [
+          1,
+          3,
+          8
+        ]
+      },
+      "LGBM": {
+        "n_estimators": 200,
+        "max_depth": -1,
+        "num_leaves": [
+          7,
+          15,
+          31
+        ],
+        "learning_rate": 0.05
+      }
+    }
+  },
+  "runner_sha256": "1604855f77581c6014954234171f4420ce5b57e144e2a809ba92493d6144ecd4",
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "threadpoolctl": "3.6.0"
+  }
+}

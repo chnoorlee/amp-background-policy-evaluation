@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "n_common_training_sequences": 20859,
+  "n_inner_split_projections": 40,
+  "all_inner_splits_feasible": true,
+  "n_external": 112,
+  "exact_disjoint": 112,
+  "sequence70_disjoint": 107,
+  "archived_sequence70_disjoint": 107,
+  "n_additional_neighbor_exclusions": 0,
+  "cohorts_sha256": "916e9aa98a3546c62efaefca314ae0c93896d88105b96ee79a80153b9e27560a",
+  "common_split_sha256": "d6da4c321605f777b43e9575cd73dfc857517ddf504e14473749aa8f18ef1626",
+  "source_binding_sha256": "7b0d9f9ee7ee21edceec946d15f05225bd4f1da6b26316a8229abda91f52f643"
+}

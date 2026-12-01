@@ -1,0 +1,25 @@
+{
+  "status": "specified_before_score_extension",
+  "source": "results\\bib_revision\\endpoint_influence_20261011\\outcome_availability_records.csv",
+  "source_sha256": "62754f461bb848833b147a8b86999cc41b420a139afc8cc144f8ccb8fd67bc79",
+  "definition": "reported numeric/censored source MIC versus literal N.A.; unknown reason",
+  "grouping": [
+    "study_id",
+    "assay_id",
+    "species",
+    "strain"
+  ],
+  "model_scope": "canonical uppercase 10-100 residues; shorter candidates separately inventoried",
+  "covariates": [
+    "length",
+    "net_charge",
+    "mean_hydrophobicity"
+  ],
+  "frozen_models": "40 archived ESM_LR models; 4 policies x 10 construction seeds; no refitting",
+  "score_comparison": "per-construction probability and percentile rank; means descriptive only",
+  "effect": "reported minus unresolved pooled-SD standardized mean difference and rank-biserial effect",
+  "inference": "no pooled-cell independence, missingness mechanism, causal claim, or outcome imputation",
+  "n_candidate_peptides": 118,
+  "n_model_scope_peptides": 84,
+  "n_additional_pinned_vectors_required": 39
+}

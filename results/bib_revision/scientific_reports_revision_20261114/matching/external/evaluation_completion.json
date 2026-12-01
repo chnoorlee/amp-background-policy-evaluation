@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "n_models": 40,
+  "n_metric_rows": 13200,
+  "n_studies": 4,
+  "common_external_membership": true,
+  "n_constructions_per_vintage_policy": 10,
+  "uncertainty": "conditional component resampling; fixed constructions and source studies; no independent biological replication",
+  "output_sha256": {
+    "endpoint_metrics": "012631cab5e100ef249567c8a71c2f2ffb4aa02d72ddd2e4f0b06550927dcdd7",
+    "individual_contrasts": "6539067ab4c95dca001f5303278dafe5f35776140707b95f59375faa71ac639d",
+    "construction_summary": "3a1056ad7ee3ef8cc6b283a2d7c15166369e9c04b76654d7e3c1a7f5bef5e76e",
+    "endpoint_membership": "2eb2af569185f51ff076df0b7595ba3a83ceaf043484e319825940e7e58ccd0c",
+    "top10_stability": "9f0c099ac4fe53a138116b3d4a9f07d12b644268d9a6fdd5e373f0d79498a520",
+    "paired_vintage_contrasts": "5d3ba216c454568444a8353cca32b6f88e0496987987ca2f01742d2d5b5e2e86",
+    "fixed_budget_summary": "7bf11c166d35dace8a5b678caeefd79c51af841cf384dc9f65f43cf22ede1ddc"
+  },
+  "training_completion_sha256": "b5acec707270f1079e3e7b55be383f93da84446a09a62b36f496c0a7db7c4a82"
+}

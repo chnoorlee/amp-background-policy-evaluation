@@ -1,0 +1,55 @@
+{
+  "fingerprint": "5b1a0777ec9382542803beb6f7eea9703cfa05f24b24b20d21d0f026d54481ba",
+  "prepared_manifest_sha256": "39ab8ed4cda55b62f9789b80efc89dfa3d98dd3404e62d2fef8887a630e8fac2",
+  "edges_sha256": "41d1fb6c616009fca0ca73482b8fb211efa3e2675fe2583fb39b3ae75425fbef",
+  "alignment_manifest_sha256": "229ff2f8c0e358a33bd5ee0083d9293436ea4b2a68dc0fb4c6aa19ef693be5db",
+  "runner_sha256": "3111a4afd371b55897f80911166e9dba9211fd18f30871ab3112f299b00758db",
+  "protocol": {
+    "version": 1,
+    "selection_metric": "average_precision",
+    "threshold": 0.5,
+    "coverage": 0.8,
+    "model_parameters": {
+      "LR": {
+        "C": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "max_iter": 5000
+      },
+      "RF": {
+        "n_estimators": 200,
+        "max_depth": 15,
+        "min_samples_leaf": [
+          1,
+          3,
+          8
+        ]
+      },
+      "LGBM": {
+        "n_estimators": 200,
+        "max_depth": -1,
+        "num_leaves": [
+          7,
+          15,
+          31
+        ],
+        "learning_rate": 0.05
+      }
+    }
+  },
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "threads": 2,
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "smoke": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "n_rows": 85151,
+  "all_permissive_edges_reproduced": true,
+  "comparison": "sorted endpoints and all six edge fields; numeric tolerance 1e-14",
+  "invalid_coordinate_rows": 2,
+  "archived_edges_sha256": "f483553e5c0b7ddc8ae91a2e55dad55ba6f206a47691b7918f1013f44b38ab89"
+}

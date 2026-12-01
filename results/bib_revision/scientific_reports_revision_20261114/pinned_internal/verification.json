@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "run_id": "7ec2da5b98f21c6b",
+  "n_outer_fits": 180,
+  "n_seed_evaluations": 36,
+  "n_identical_outer_split_files": 36,
+  "all_seed_evaluations_complete": true,
+  "maximum_absolute_seed_AP_change": 0.0009578098162806858,
+  "maximum_absolute_mean_AP_change": 0.0003007888570332555,
+  "n_changed_outer_hyperparameter_selections": 1,
+  "minimum_embedding_cosine": 0.99999999966909,
+  "maximum_relative_L2_error": 2.5905823514110508e-05,
+  "limitations": "Same data, splits, learner and hyperparameter grid; reconstruction sensitivity, not independent validation.",
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "lightgbm": "4.7.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "script_sha256": "ba1f00bbe66f9ba416d2fb313363972678fbb2cec3e56f0968ab4a89eb444953",
+  "outputs_sha256": {
+    "embedding_comparison.csv": "0b21657e63a62bca89a9438f3aae9662d91c46d82105c85b1f17b45b2a5dbca6",
+    "extra_features_request.csv": "77e5eebc35b0f6453fd214017c736ee7f2e433963450f66d47eedf888274261b",
+    "paired_fold_metrics.csv": "c7a1be015f7d9a0af1c78d1f1a90da68b140fe72af63684ea9a1377fdc0e8da0",
+    "paired_seed_metrics.csv": "34531a7c0244d49dfcfdeb5f0111372ae754f9cfa6c2e79d7bccd809aff0f571",
+    "paired_summary.csv": "d610f5de8b8cf58e4cba9996ee9992ffe95e2c291e920a2dd354cfefdc972cc2",
+    "policy_contrast_summary.csv": "1514ac1cf5ccc9efb842d10aa5d940bc984c484efef45ca7697954162f1976be",
+    "policy_contrasts.csv": "3e76af1dc99224089862bbd15b88f446eae1c4ee397883d3bf9dbb74749c8e96",
+    "split_identity.csv": "c1862a1bbd6afc7cc50f272c2c7f437a1b0e1ea23379854c10704802ac35a3d0"
+  },
+  "run_outputs_sha256": {
+    "runs/7ec2da5b98f21c6b/aggregate_metrics.csv": "6a9084057b4accb53321b814baf33a589a58cd534eb703dbc8fd7a77ad3ae8b1",
+    "runs/7ec2da5b98f21c6b/fold_metrics.csv": "f1a8251a4a7b9fa1de0dc4d9c9dc603abc09388c450bc8e26436f6018a5a7103",
+    "runs/7ec2da5b98f21c6b/manifest.json": "633c76d12c91fa41d72e62c2464ae2c8913c7c08265dad6bff51a50ffcb82385",
+    "runs/7ec2da5b98f21c6b/oof_predictions.csv": "bfdaf753d4bec8c1d79f9651f3d9af247ee47a021c55d236e5bd6c30db34fe28",
+    "runs/7ec2da5b98f21c6b/preflight.json": "9e5be19a33e834205119bb618e8b2da5b56032aeb924fd60a35e942d40aa9ef6",
+    "runs/7ec2da5b98f21c6b/seed_metrics.csv": "7ed4f6451777ab492cbc49635c8115f9e2c8545adcfc585bb61e0c450bc43855"
+  },
+  "summary_sha256": "10388849ddd9fdb60ebc47d3150b21fc556cd5170e4382c1c8b45a2898fb20c8"
+}

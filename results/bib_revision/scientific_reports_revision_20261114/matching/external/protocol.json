@@ -1,0 +1,41 @@
+{
+  "analysis": "post-review expanded-cohort transfer sensitivity",
+  "matching_protocol_sha256": "66fc7e977ffeb83bfc2e0cd1413e8da0044046556c59fdf927cdcfc2323d8f15",
+  "membership_sha256": "787b836600b695ae8d2885c7d2b420a45c84c74172888fac713baca9d786d2eb",
+  "construction_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051
+  ],
+  "policies": [
+    "original_unmatched",
+    "fully_matched"
+  ],
+  "construction": "existing randomized maximum-cardinality approach on fixed expanded1848 positives",
+  "features": "exact pinned ESM revision08e4846e537177426273712802403f7ba8261b6c; residue mean excluding specials; float32; TF32 disabled",
+  "selection": {
+    "inner_scheme": "sequence70",
+    "folds": 3,
+    "seed": 42,
+    "common_union_split_projected_to_constructions": true,
+    "C": [
+      0.01,
+      0.1,
+      1.0
+    ]
+  },
+  "outcomes": "unchanged source-resolved measurements, censoring and 16/32/64uM thresholds",
+  "membership": "intersection of archived120-model and expanded20-model disjoint cohorts; fixed across all comparisons",
+  "uncertainty": "2000 component bootstrap draws conditional on fixed fits and selected source; no biological replication",
+  "models": [
+    "ESM_LR"
+  ],
+  "external_outcomes_used_for_tuning": false
+}

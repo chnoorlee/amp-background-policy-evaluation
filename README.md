@@ -1,6 +1,8 @@
 # AMP background policy evaluation
 
-Research code and public evidence for **Evaluating negative-set construction in antimicrobial peptide prediction: annotation difficulty, assay transfer and candidate stability**. This is a retrospective methodological evaluation. The manuscript is under revision; this repository does not claim journal acceptance, prospective validation, or a clinically validated peptide predictor.
+Research code and public evidence for **The choice of negative training examples affects how models rank antimicrobial peptide candidates**. This is a retrospective methodological evaluation of benchmark design and experimental transfer.
+
+The December 2026 update adds [computational evidence](docs/scientific-reports-computational-evidence.md) for maximum-cardinality matching, APEX outcome availability, pinned ESM-2 reconstruction, and MMseqs2 E-value sensitivity. The original saved-score replay remains documented below and is also available at [v1.0.0](https://github.com/chnoorlee/amp-background-policy-evaluation/tree/v1.0.0).
 
 The experiments compare four ways to construct unlabelled background sequences for AMP annotation models. Background sequences are not experimentally confirmed inactive peptides. The public results show that annotation discrimination, transfer to selected measured-MIC panels, and stability of top-ranked candidates answer different questions. More stable candidate lists need not yield more active peptides.
 

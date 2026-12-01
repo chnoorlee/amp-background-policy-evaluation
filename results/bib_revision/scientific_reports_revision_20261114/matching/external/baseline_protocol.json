@@ -1,0 +1,12 @@
+{
+  "expanded_protocol_sha256": "2f2fca6bdca8e2a7497b1b0e16140b5a94142ba20c6ed8086a0c45aa4e622b5b",
+  "baseline": "rerun original1769 constructions using independently regenerated pinned vectors",
+  "vintages": [
+    "baseline1769",
+    "expanded1848"
+  ],
+  "n_final_models": 40,
+  "inner_splits": "one sequence70 union split projected to both vintages, both policies and all ten seeds",
+  "external_membership": "intersection with archived120-model exclusions; no source-outcome changes",
+  "interpretation": "joint cohort-and-background-allocation sensitivity, conditional on common split and selected sources"
+}

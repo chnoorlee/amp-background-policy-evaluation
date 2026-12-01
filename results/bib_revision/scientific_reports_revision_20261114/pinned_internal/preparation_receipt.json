@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "n_universe": 7923,
+  "feature_receipt": {
+    "status": "complete",
+    "n_requested": 7923,
+    "n_reused_pinned": 7923,
+    "n_newly_inferred": 0,
+    "n_inherited_historical": 0,
+    "model": "facebook/esm2_t33_650M_UR50D",
+    "revision": "08e4846e537177426273712802403f7ba8261b6c",
+    "regenerated_source": {
+      "metadata": {
+        "all_vectors_regenerated": true,
+        "assets_sha256": {
+          "config.json": "539095c22efc52a09d6147074ba4ca119f76a890df5901213b2b55f7d2f96b2b",
+          "model.safetensors": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "batch_size": 4,
+        "cuda": "12.8",
+        "dtype": "float32",
+        "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+        "inherited_vectors": 0,
+        "model": "facebook/esm2_t33_650M_UR50D",
+        "n_sequences": 26685,
+        "pooling": "mean_residues_excluding_BOS_EOS_padding",
+        "revision": "08e4846e537177426273712802403f7ba8261b6c",
+        "tf32": false,
+        "torch": "2.11.0+cu128",
+        "transformers": "5.8.0"
+      },
+      "source_receipt_sha256": "196a9ecd970fa0210774dd55b9b4c3ec79a0e6400f06eb5aadcf8f8885c41e93",
+      "source_output_sha256": {
+        "features/embedding_metadata.json": "9ecdc99397a5522a76e369f7e1786be2e46f20812a440a09bd1488841a340f29",
+        "features/external.npz": "40210a0e0afdc667f466a5f01b9dcbc5afc8bcf3b4665f090eff9817823e198a",
+        "features/training.npz": "9f2a23aeb9abc1d5972f76f424a4e0c2b400e6d2264d34f2fa057258befd57a3"
+      },
+      "pooling_source_sha256": "3fc336e6545850d9df70f5a1bd619a7abdd092d7d779d47f6d598f6738cd7455",
+      "revision_caches": [
+        {
+          "path": "results\\bib_revision\\scientific_reports_revision_20261114\\pinned_internal\\extra_features\\revision_union",
+          "receipt_sha256": "dbb5be47fa7d14a363dfec666fb3c0cbd8960a6c5d6dd3936a68628f9522ec90",
+          "vectors_sha256": "794f05828cac150475fcea1139f2f6feb437c076a23338e35812722cef74f102"
+        }
+      ]
+    },
+    "new_inference": null,
+    "vectors_sha256": "b0264dad94971ff3cf9918fdd435286b2f67e42b65f944848f8bf105180b255d",
+    "script_sha256": "61f6906d0591b96774268c6a175c07031ab825977e2c5e4579feb428109d6d99"
+  },
+  "minimum_embedding_cosine": 0.9999999996690899,
+  "maximum_relative_L2_error": 2.5905823514110508e-05,
+  "median_relative_L2_error": 5.067222228375503e-07,
+  "prepared_manifest_sha256": "dcec21c479907454dbac9deeb6b89b54ad860442d368cdf5e9224c7cba5c98d4",
+  "historic_runner_sha256": "3111a4afd371b55897f80911166e9dba9211fd18f30871ab3112f299b00758db",
+  "current_runner_sha256": "3111a4afd371b55897f80911166e9dba9211fd18f30871ab3112f299b00758db"
+}

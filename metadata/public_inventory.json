@@ -13,13 +13,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9009,
-      "sha256": "c7ed362c08659f34937f3d540f68044af1c1c372fe67fb7fc0c02b4d4fc1a6b0"
+      "bytes": 9262,
+      "sha256": "62c85608173595de0d00b0073b6b2cbdf424bacac656e3bac7fba0c90fd45d82"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 6244,
-      "sha256": "72f2ffd4c01bea4d4ca87c37b2945f82ce44b89a2cd9b2b4d62790f5e8030675"
+      "bytes": 7184,
+      "sha256": "3a6e50fc985eba777b93e2688bda24137044d7e9b8dbdcb8df61ff34edced7c5"
     },
     {
       "path": "code/bib_alignments.py",

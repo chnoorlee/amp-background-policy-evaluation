@@ -1,0 +1,60 @@
+{
+  "status": "internal_complete",
+  "matching": {
+    "original_sampled": 3000,
+    "candidate_pool": 35861,
+    "eligible_positives": 2821,
+    "edges": 51439,
+    "maximum_cardinality": 1848,
+    "archived_retained": 1769,
+    "added": 79,
+    "old_positives_lost": 0,
+    "old_partners_unchanged": 1547,
+    "old_partners_changed": 222,
+    "zero_degree": 179,
+    "eligible_but_not_simultaneously_allocated": 973,
+    "minimum_vertex_cover_size": 1848,
+    "maximum_verified_by_scipy": true,
+    "minimum_vertex_cover_verified": true,
+    "all_original_positives_retained": true,
+    "n_expanded_universe": 8295,
+    "fitting_performed": false
+  },
+  "nested_evaluations": 540,
+  "expected_nested_evaluations": 540,
+  "models_completed": [
+    "ESM_LR",
+    "covariates_LR",
+    "descriptors35_LR"
+  ],
+  "intended_models": [
+    "ESM_LR",
+    "covariates_LR",
+    "descriptors35_LR"
+  ],
+  "protocol_sha256": "66fc7e977ffeb83bfc2e0cd1413e8da0044046556c59fdf927cdcfc2323d8f15",
+  "summary_sha256": "004248dd3273f1838975183e75f6d9a2bb34b0277013226a3e42ac97ea34acec",
+  "outputs_sha256": {
+    "internal_summary.csv": "004248dd3273f1838975183e75f6d9a2bb34b0277013226a3e42ac97ea34acec",
+    "group_summary.csv": "2e09f684dc524175c4c9258dc77d77d23b02a5b90bbb192f6b9d9d08281181d9",
+    "matching_verification.json": "7d12c629fe6d9891c380a9ce46f15a938b62a08d24ef08ef7b1591e74a9f1d68",
+    "membership.csv": "787b836600b695ae8d2885c7d2b420a45c84c74172888fac713baca9d786d2eb"
+  },
+  "run_outputs_sha256": {
+    "runs/5b1a0777ec938254/aggregate_metrics.csv": "3511931d30ec7e90c998ea802431b219fd3f15b5fe38b0c1d88f2dc6278c21d8",
+    "runs/5b1a0777ec938254/fold_metrics.csv": "33c387632e4b4ad37819bebac291ce3b02fd1faf136acc69ebdeca4ee39f8ac5",
+    "runs/5b1a0777ec938254/manifest.json": "1bf9e0ee040ae9e0e288fea17332db1ed8ca47fb9b7f0c6a1a675bfe9ecdc712",
+    "runs/5b1a0777ec938254/oof_predictions.csv": "059186988d1a416e1158fd5c52219cb7320fd7c908f88b697278bc7d6f5ab961",
+    "runs/5b1a0777ec938254/preflight.json": "7d19abeefb5d1cbd7b10ac64f6a213d8851f1d691c86fc72062fcad2888e024e",
+    "runs/5b1a0777ec938254/seed_metrics.csv": "af273f1a5523133d5faf13ead77866c2d37dd0f62f499ea97d1aa86ea009d77b",
+    "runs/79b58a82bcf0cafb/aggregate_metrics.csv": "9a06ff5b0c74f59aed5f9ffeadc93c697ae22623093765463422aa9c5477ca4d",
+    "runs/79b58a82bcf0cafb/fold_metrics.csv": "2d3a2b15b93579aa31f1371b1f9c42625a808e3ba1e24ed107338596aa32ec1e",
+    "runs/79b58a82bcf0cafb/manifest.json": "d2d4c63f06e42e655ee19a022707e47f4b9d6c32e957c65e6c7a3a42e20bc96a",
+    "runs/79b58a82bcf0cafb/oof_predictions.csv": "998d6e74d6a6b8a62252e46d25579520b0a5021f958db6f0773d92d1b83ad5da",
+    "runs/79b58a82bcf0cafb/preflight.json": "7d19abeefb5d1cbd7b10ac64f6a213d8851f1d691c86fc72062fcad2888e024e",
+    "runs/79b58a82bcf0cafb/seed_metrics.csv": "6e36dfafc5fdd247cac899ff16c217ddb45fd93723085caab3b51940c21939f0"
+  },
+  "completed_utc": "2026-11-14T13:01:14.111034+00:00",
+  "interpretation": "joint cohort-and-allocation sensitivity, not a causal matching estimator or a general APD3 population analysis",
+  "original_report_found": false
+}
